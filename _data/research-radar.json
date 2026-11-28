@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-11-28T17:55:40+09:00",
+  "updated_at": "2026-11-29T05:56:25+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,46 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-11-28T17:55:40+09:00",
+      "last_success_at": "2026-11-29T05:56:25+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g009891",
+          "url": "https://doi.org/10.2514/1.g009891",
+          "title": "Low-Complexity Distributed Control with Collision Avoidance for Large-Scale Satellite Swarms",
+          "authors": [
+            "Junyu Chen",
+            "Baolin Wu",
+            "Yuyang Dong"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-11-28",
+          "date_type": "published-online",
+          "topics": [
+            "cubesat"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009665",
+          "url": "https://doi.org/10.2514/1.g009665",
+          "title": "Non-Gaussian Distribution Steering in Nonlinear Dynamics with Conjugate Unscented Transformation",
+          "authors": [
+            "Daniel C. Qi",
+            "Kenshiro Oguri",
+            "Puneet Singla",
+            "Maruthi R. Akella"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-11-28",
+          "date_type": "published-online",
+          "topics": [
+            "astrodynamics"
+          ]
+        },
         {
           "doi": "10.2514/1.g009999",
           "url": "https://doi.org/10.2514/1.g009999",
@@ -199,47 +236,6 @@
           "topics": [
             "entry"
           ]
-        },
-        {
-          "doi": "10.2514/1.g009958",
-          "url": "https://doi.org/10.2514/1.g009958",
-          "title": "Language-Conditioned Safe Trajectory Generation for Spacecraft Rendezvous",
-          "authors": [
-            "Yuji Takubo",
-            "Arpit Dwivedi",
-            "Sukeerth Ramkumar",
-            "Luis A. Pabon",
-            "Daniele Gammelli",
-            "Marco Pavone",
-            "Simone D’Amico"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11",
-          "date_type": "published-print",
-          "topics": [
-            "control"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g009916",
-          "url": "https://doi.org/10.2514/1.g009916",
-          "title": "Fixed-Time Optimal Periodic Orbit Control in the Hill Three-Body Problem",
-          "authors": [
-            "Shanshan Pan",
-            "Mai Bando",
-            "Ayano Tsuruta",
-            "Daniel J. Scheeres"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
         }
       ]
     },
@@ -253,9 +249,50 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-11-28T17:55:40+09:00",
+      "last_success_at": "2026-11-29T05:56:25+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.a36827",
+          "url": "https://doi.org/10.2514/1.a36827",
+          "title": "Theoretical Analysis of Residual Thrust in Hybrid Thrusters",
+          "authors": [
+            "Hinata Kariya",
+            "Kotaka Nagayama",
+            "Koichi Utsugi",
+            "Toshinori Kuwahara",
+            "Shota Kameyama",
+            "Kazuhisa Fujita",
+            "Yuji Saito"
+          ],
+          "journal_id": "jsr",
+          "journal": "Journal of Spacecraft and Rockets",
+          "journal_short": "JSR",
+          "date": "2026-11-28",
+          "date_type": "published-online",
+          "topics": [
+            "cubesat"
+          ]
+        },
+        {
+          "doi": "10.2514/1.a36688",
+          "url": "https://doi.org/10.2514/1.a36688",
+          "title": "Numerical Simulation for Dynamic Stability of Lifting Reentry Capsules at Subsonic Speed",
+          "authors": [
+            "Yasuhito Okano",
+            "Shintaro Sato",
+            "Hiroki Nagai",
+            "Naofumi Ohnishi"
+          ],
+          "journal_id": "jsr",
+          "journal": "Journal of Spacecraft and Rockets",
+          "journal_short": "JSR",
+          "date": "2026-11-28",
+          "date_type": "published-online",
+          "topics": [
+            "entry"
+          ]
+        },
         {
           "doi": "10.2514/1.a36820",
           "url": "https://doi.org/10.2514/1.a36820",
@@ -447,45 +484,6 @@
             "planetary",
             "entry"
           ]
-        },
-        {
-          "doi": "10.2514/1.a36772",
-          "url": "https://doi.org/10.2514/1.a36772",
-          "title": "Local Constant-Direction Low-Thrust Optimal Control for Spacecraft Close-Range Operations",
-          "authors": [
-            "Chuncheng Zhao",
-            "Michele Maestrini",
-            "Pierluigi Di Lizia"
-          ],
-          "journal_id": "jsr",
-          "journal": "Journal of Spacecraft and Rockets",
-          "journal_short": "JSR",
-          "date": "2026-10-25",
-          "date_type": "published-online",
-          "topics": [
-            "astrodynamics",
-            "control",
-            "cubesat"
-          ]
-        },
-        {
-          "doi": "10.2514/1.a36655",
-          "url": "https://doi.org/10.2514/1.a36655",
-          "title": "Adaptive Tracking Control for Underactuated Lunar Hopping Vehicles",
-          "authors": [
-            "Andrew J. Miller",
-            "Chris J. Busic",
-            "Wyatt Johnson",
-            "Maruthi R. Akella"
-          ],
-          "journal_id": "jsr",
-          "journal": "Journal of Spacecraft and Rockets",
-          "journal_short": "JSR",
-          "date": "2026-10-16",
-          "date_type": "published-online",
-          "topics": [
-            "planetary"
-          ]
         }
       ]
     },
@@ -498,7 +496,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-11-28T17:55:40+09:00",
+      "last_success_at": "2026-11-29T05:56:25+09:00",
       "status": "ok",
       "items": [
         {
@@ -739,6 +737,84 @@
   ],
   "pinned": [],
   "items": [
+    {
+      "doi": "10.2514/1.g009891",
+      "url": "https://doi.org/10.2514/1.g009891",
+      "title": "Low-Complexity Distributed Control with Collision Avoidance for Large-Scale Satellite Swarms",
+      "authors": [
+        "Junyu Chen",
+        "Baolin Wu",
+        "Yuyang Dong"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-11-28",
+      "date_type": "published-online",
+      "topics": [
+        "cubesat"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009665",
+      "url": "https://doi.org/10.2514/1.g009665",
+      "title": "Non-Gaussian Distribution Steering in Nonlinear Dynamics with Conjugate Unscented Transformation",
+      "authors": [
+        "Daniel C. Qi",
+        "Kenshiro Oguri",
+        "Puneet Singla",
+        "Maruthi R. Akella"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-11-28",
+      "date_type": "published-online",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.2514/1.a36827",
+      "url": "https://doi.org/10.2514/1.a36827",
+      "title": "Theoretical Analysis of Residual Thrust in Hybrid Thrusters",
+      "authors": [
+        "Hinata Kariya",
+        "Kotaka Nagayama",
+        "Koichi Utsugi",
+        "Toshinori Kuwahara",
+        "Shota Kameyama",
+        "Kazuhisa Fujita",
+        "Yuji Saito"
+      ],
+      "journal_id": "jsr",
+      "journal": "Journal of Spacecraft and Rockets",
+      "journal_short": "JSR",
+      "date": "2026-11-28",
+      "date_type": "published-online",
+      "topics": [
+        "cubesat"
+      ]
+    },
+    {
+      "doi": "10.2514/1.a36688",
+      "url": "https://doi.org/10.2514/1.a36688",
+      "title": "Numerical Simulation for Dynamic Stability of Lifting Reentry Capsules at Subsonic Speed",
+      "authors": [
+        "Yasuhito Okano",
+        "Shintaro Sato",
+        "Hiroki Nagai",
+        "Naofumi Ohnishi"
+      ],
+      "journal_id": "jsr",
+      "journal": "Journal of Spacecraft and Rockets",
+      "journal_short": "JSR",
+      "date": "2026-11-28",
+      "date_type": "published-online",
+      "topics": [
+        "entry"
+      ]
+    },
     {
       "doi": "10.2514/1.g009999",
       "url": "https://doi.org/10.2514/1.g009999",
@@ -1095,47 +1171,6 @@
       ]
     },
     {
-      "doi": "10.2514/1.g009958",
-      "url": "https://doi.org/10.2514/1.g009958",
-      "title": "Language-Conditioned Safe Trajectory Generation for Spacecraft Rendezvous",
-      "authors": [
-        "Yuji Takubo",
-        "Arpit Dwivedi",
-        "Sukeerth Ramkumar",
-        "Luis A. Pabon",
-        "Daniele Gammelli",
-        "Marco Pavone",
-        "Simone D’Amico"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "control"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g009916",
-      "url": "https://doi.org/10.2514/1.g009916",
-      "title": "Fixed-Time Optimal Periodic Orbit Control in the Hill Three-Body Problem",
-      "authors": [
-        "Shanshan Pan",
-        "Mai Bando",
-        "Ayano Tsuruta",
-        "Daniel J. Scheeres"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
       "doi": "10.1016/j.actaastro.2026.11.036",
       "url": "https://doi.org/10.1016/j.actaastro.2026.11.036",
       "title": "Cislunar Dispute Resolution: Fact-Finding and Access to Data Networks",
@@ -1385,45 +1420,6 @@
         "control",
         "planetary",
         "entry"
-      ]
-    },
-    {
-      "doi": "10.2514/1.a36772",
-      "url": "https://doi.org/10.2514/1.a36772",
-      "title": "Local Constant-Direction Low-Thrust Optimal Control for Spacecraft Close-Range Operations",
-      "authors": [
-        "Chuncheng Zhao",
-        "Michele Maestrini",
-        "Pierluigi Di Lizia"
-      ],
-      "journal_id": "jsr",
-      "journal": "Journal of Spacecraft and Rockets",
-      "journal_short": "JSR",
-      "date": "2026-10-25",
-      "date_type": "published-online",
-      "topics": [
-        "astrodynamics",
-        "control",
-        "cubesat"
-      ]
-    },
-    {
-      "doi": "10.2514/1.a36655",
-      "url": "https://doi.org/10.2514/1.a36655",
-      "title": "Adaptive Tracking Control for Underactuated Lunar Hopping Vehicles",
-      "authors": [
-        "Andrew J. Miller",
-        "Chris J. Busic",
-        "Wyatt Johnson",
-        "Maruthi R. Akella"
-      ],
-      "journal_id": "jsr",
-      "journal": "Journal of Spacecraft and Rockets",
-      "journal_short": "JSR",
-      "date": "2026-10-16",
-      "date_type": "published-online",
-      "topics": [
-        "planetary"
       ]
     }
   ]
