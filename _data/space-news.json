@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:27:23+09:00",
+  "updated_at": "2026-11-30T06:28:16+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-11-29T18:27:23+09:00",
-      "last_success_at": "2026-11-29T18:27:23+09:00",
+      "last_retrieved_at": "2026-11-30T06:28:16+09:00",
+      "last_success_at": "2026-11-30T06:28:16+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-11-29T18:27:23+09:00",
-      "last_success_at": "2026-11-29T18:27:23+09:00",
+      "last_retrieved_at": "2026-11-30T06:28:16+09:00",
+      "last_success_at": "2026-11-30T06:28:16+09:00",
       "items": [
         {
           "title": "누리호 1·2·3단 모사체 이송 점검 완료",
@@ -276,8 +276,8 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-11-29T18:27:23+09:00",
-      "last_success_at": "2026-11-29T18:27:23+09:00",
+      "last_retrieved_at": "2026-11-30T06:28:16+09:00",
+      "last_success_at": "2026-11-30T06:28:16+09:00",
       "items": [
         {
           "title": "Artemis III Astronaut Andre Douglas Visits VAB",
@@ -301,7 +301,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
@@ -443,8 +444,8 @@
       "region": "international",
       "url": "https://www.nasa.gov/centers-and-facilities/jpl/",
       "status": "ok",
-      "last_retrieved_at": "2026-11-29T18:27:23+09:00",
-      "last_success_at": "2026-11-29T18:27:23+09:00",
+      "last_retrieved_at": "2026-11-30T06:28:16+09:00",
+      "last_success_at": "2026-11-30T06:28:16+09:00",
       "items": [
         {
           "title": "NASA-funded Study Details One of Oldest Mars Meteorites Ever Found",
@@ -751,8 +752,9 @@
       "name": "JAXA",
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
-      "status": "stale",
-      "last_success_at": "2026-11-29T06:21:27+09:00",
+      "status": "ok",
+      "last_retrieved_at": "2026-11-30T06:28:16+09:00",
+      "last_success_at": "2026-11-30T06:28:16+09:00",
       "items": [
         {
           "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
@@ -764,8 +766,7 @@
           "language": "en",
           "topics": [
             "exploration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Launch result of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle flight No.10",
@@ -778,8 +779,7 @@
           "topics": [
             "exploration",
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Launch time of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle Flight No.10",
@@ -792,8 +792,7 @@
           "topics": [
             "exploration",
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Japan Meteorological Agency Begins Operational Use of Data from AMSR3, the Latest Sensor aboard \"IBUKI GW\" (GOSAT-GW)",
@@ -805,8 +804,7 @@
           "language": "en",
           "topics": [
             "satellites"
-          ],
-          "stale": true
+          ]
         }
       ]
     }
@@ -859,7 +857,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
@@ -1228,8 +1227,7 @@
       "language": "en",
       "topics": [
         "exploration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "MMX lifts off to Mars’s moon Phobos",
@@ -1255,8 +1253,7 @@
       "topics": [
         "exploration",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "항우연, 누리호 단조립 치공구 대여... 체계종합기업 지원 본격화",
@@ -1294,8 +1291,7 @@
       "topics": [
         "exploration",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "NASA Satellites Observe Historic 2026 El Niño",
@@ -1552,8 +1548,7 @@
       "language": "en",
       "topics": [
         "satellites"
-      ],
-      "stale": true
+      ]
     }
   ]
 }
