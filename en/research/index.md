@@ -68,6 +68,24 @@ For formation flying that requires precise relative positioning, we address [gui
 
 We assess the feasibility of storing and processing data in space by integrating power, thermal management, and communications requirements. We compare candidate orbits and data processing and transfer plans against sunlight and eclipse periods and inter-satellite and ground contact opportunities.
 
+##### Mass-penalty-based altitude selection {#odc-altitude}
+
+An orbital datacenter needs uninterrupted power and must keep rejecting the heat its computing produces. SEARCH Lab compared altitudes by the extra spacecraft mass needed per kilowatt of continuous computing load (kg/kW). We first computed eclipse durations for sun-synchronous orbits at 400–1,600 km across the local time of the ascending node (LTAN) and selected the dawn-dusk orbits, where eclipses are shortest. For the LTAN 18 hr orbit, we then summed the mass of the eclipse battery and recharge array, radiation shielding and the allowance for solar array degradation, propellant for drag make-up and end-of-mission disposal, and the radiator over 500–1,500 km.
+
+- A dawn-dusk sun-synchronous orbit is eclipse-free all year above about 1,400 km. At 600 km it spends up to 20.7 minutes per orbit and 394 hours per year in eclipse, while a noon-midnight orbit at the same altitude spends 3,222 hours per year.
+- For the LTAN 18 hr orbit, the longest eclipse from the analytical model agreed with a one-year numerical orbit propagation to within 0.4 minutes.
+- Raising the altitude reduces the battery, recharge array, and drag make-up propellant but increases radiation shielding and disposal propellant. Under the baseline assumptions the total was smallest, about 14.0 kg/kW, at about 1,400 km where eclipses vanish, and rose by less than 5% up to 1,500 km.
+- The radiator is the largest term at about 11.7 kg/kW, but it hardly changes with altitude and so has little effect on the choice of altitude.
+- Considering the calculation together with the model uncertainties, we proposed 1,400–1,500 km as an initial candidate band ahead of detailed design.
+
+{% include research-figure.html image="odc-altitude-mass-penalty.png" width="2400" height="930" caption="Eclipse duration and mass penalty versus altitude for sun-synchronous orbits. (a) Longest eclipse per orbit. The solid line is the dawn-dusk orbit (LTAN 18 hr), the dashed line is a noon-midnight orbit (LTAN 12 hr) for comparison, and the dots are one-year numerical orbit propagations. The dawn-dusk orbit is eclipse-free above about 1,400 km (vertical dotted line). (b) Breakdown of the extra mass per kilowatt of continuous computing load for the LTAN 18 hr baseline design: radiator, eclipse power (battery and recharge array), radiation (shielding and the allowance for array degradation), and propellant (drag make-up and disposal), stacked, with the total as the black line. The total is smallest, about 14.0 kg/kW, at the altitude where eclipses vanish; the light gray band marks the initial candidate band of 1,400–1,500 km. The radiation environment was computed with SPENVIS and atmospheric density with NRLMSISE-00." alt="(a) A plot of the longest eclipse per orbit in minutes against altitude from 500 to 1,500 km. The solid dawn-dusk curve falls from about 23 minutes at 500 km to zero at about 1,400 km, and numerical propagation points at 600, 1,000, 1,300, 1,400, and 1,500 km lie on it. The dashed noon-midnight curve stays near 35 minutes at all altitudes. (b) A stacked area chart of mass penalty per kilowatt over the same altitude range. The radiator is nearly constant at about 12 kg/kW, eclipse power falls from about 11 kg/kW at 500 km to zero at about 1,400 km, and radiation and propellant are each about 1–2 kg/kW at high altitude. The total falls from 24.4 kg/kW at 500 km to 14.0 kg/kW at about 1,400 km and then rises to 14.7 kg/kW at 1,500 km." credit="SEARCH Lab" %}
+
+These results hold for a baseline design that assumes LTAN 18 hr, a 10-year mission, electric propulsion (specific impulse 1,500 s), and a total ionizing dose limit of 25 krad(Si) for the electronics. Lowering the dose limit to 10 krad(Si) moves the most favorable altitude down to 1,200 km, and a tenfold larger shielded electronics area moves it down to 1,050 km. Debris collision risk, single-event effects, link availability, launch performance, and cost were not included in this analysis.
+
+Related publications:
+
+- Jae-ik Park, Jeongheum Im, Choon Woo Lee, "[Mass-Penalty-Based Altitude Selection for Orbital Data Centers]({{ '/en/publications/' | relative_url }})," *Journal of Astronomy and Space Sciences*, accepted (2026).
+
 {% include section.html %}
 
 ### {% include icon.html icon="fa-solid fa-moon" %}{% include research-title.html id="planetary" %} {#planetary}
