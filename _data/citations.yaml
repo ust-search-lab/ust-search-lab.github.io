@@ -1,5 +1,17 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.2514/1.a36820
+  title: Design-Metric Bias Assessment of Atmospheric Representations for Mars Entry,
+    Descent, and Landing
+  authors:
+  - Jae-ik Park
+  publisher: Journal of Spacecraft and Rockets
+  date: '2026-11-23'
+  link: https://doi.org/hct67b
+  category: journal
+  orcid: 0000-0001-6227-0442
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.5139/jksas.2018.46.5.402
   title: Analysis of Optimal Landing Trajectory in Attitude Angular Velocity Influence
     at Powered Descent Phase of Robotic Lunar Lander
