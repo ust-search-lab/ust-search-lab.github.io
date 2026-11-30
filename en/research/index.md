@@ -117,6 +117,14 @@ SEARCH Lab is interested in whether cyclers that are stable in the idealized mod
 
 {% include research-figure.html image="earth-moon-cyclers.png" width="2400" height="885" caption="Three periodic cycler orbits in the Earth–Moon rotating frame. The large dot is the Earth and the small dot is the Moon; distances are in units of the Earth–Moon distance. In the circular restricted three-body problem these orbits repeat the same path without propulsion; the families were reported in earlier work and recomputed independently here. The numbers in parentheses label the orbit family, and T is the period in days." alt="Three cycler orbits in the x–y plane of the Earth–Moon rotating frame. The (1,1) orbit, with a period of 44.8 days, encloses the Earth and makes a small loop around the Moon; the (3,1) orbit, 64.3 days, and the (3,3) orbit, 78.9 days, circle the Earth several times in a star-like pattern before passing near the Moon." credit="SEARCH Lab" %}
 
+The video below shows the (3,3) cycler flying two periods (about 158 days). The left panel is the Earth-centered inertial frame and the right panel is the Earth–Moon rotating frame, where the orbit retraces the same path every period (78.9 days).
+
+<div class="research-video-grid research-video-grid--single">
+{% include research-video.html id="earth-moon-cycler-33" file="earth-moon-cycler-33.mp4" poster="earth-moon-cycler-33.jpg" title="Earth–Moon (3,3) cycler orbit in the circular restricted three-body problem (38 s)" %}
+</div>
+
+<p class="research-video-credit">Video: SEARCH Lab</p>
+
 {% include section.html %}
 
 ### {% include icon.html icon="fa-solid fa-parachute-box" %}{% include research-title.html id="entry-systems" %} {#entry-systems}
