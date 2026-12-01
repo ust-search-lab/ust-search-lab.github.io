@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-11-30T18:53:27+09:00",
+  "updated_at": "2026-12-01T12:53:39+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,165 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-11-30T18:53:27+09:00",
+      "last_success_at": "2026-12-01T12:53:39+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010121",
+          "url": "https://doi.org/10.2514/1.g010121",
+          "title": "Chance-Constrained Autonomous Spacecraft Formation Reconfiguration and Rendezvous with Passive Abort Safety",
+          "authors": [
+            "Abdullah K. Alkhenani",
+            "Kenshiro Oguri"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "control"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g010037",
+          "url": "https://doi.org/10.2514/1.g010037",
+          "title": "Orbital Maneuver Strategy for Multitarget Overflight with Field-of-View Capability",
+          "authors": [
+            "Yangyuxi Sun",
+            "Changxuan Wen",
+            "Zhengfan Zhu",
+            "Chen Zhang"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g010007",
+          "url": "https://doi.org/10.2514/1.g010007",
+          "title": "Areostationary Satellite Station Keeping via a Natural Motion Trajectory and Predictive Control",
+          "authors": [
+            "Nathan A. Gall",
+            "Robert D. Halverson",
+            "Ryan J. Caverly"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009961",
+          "url": "https://doi.org/10.2514/1.g009961",
+          "title": "Analytical Optimality Criteria for Low-Energy Capture via the Weak Stability Boundary",
+          "authors": [
+            "Zhenyu Li",
+            "Dong Qiao",
+            "Xiangyu Li"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics",
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009862",
+          "url": "https://doi.org/10.2514/1.g009862",
+          "title": "Enhanced Energy-Saving Capture via Short-Term Stays and Planetary Moon Flybys",
+          "authors": [
+            "Zhenyu Li",
+            "Xiangyu Li",
+            "Dong Qiao"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009818",
+          "url": "https://doi.org/10.2514/1.g009818",
+          "title": "Artificial Frozen Orbits Around Small Bodies via Solar Sailing",
+          "authors": [
+            "Yuki Takao",
+            "Shota Kikuchi"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary",
+            "sail"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009481",
+          "url": "https://doi.org/10.2514/1.g009481",
+          "title": "Deep-Learning-Based Optical Navigation Framework Using Direction of Motion Measurements",
+          "authors": [
+            "Anna Maria Gargiulo",
+            "Shyam Bhaskaran",
+            "Nicholas Bradley",
+            "Andrew T. Vaughan",
+            "Daniel P. Lubey",
+            "Declan M. Mages",
+            "Simone Andolfo",
+            "Maria Antonietta Marsella",
+            "Antonio Genova"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009357",
+          "url": "https://doi.org/10.2514/1.g009357",
+          "title": "Successive Convexification for Passively Safe Spacecraft Rendezvous on Near-Rectilinear Halo Orbit",
+          "authors": [
+            "Purnanand Elango",
+            "Abraham P. Vinod",
+            "Kenji Kitamura",
+            "Behçet Açıkmeşe",
+            "Stefano Di Cairano",
+            "Avishai Weiss"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics",
+            "control",
+            "planetary"
+          ]
+        },
         {
           "doi": "10.2514/1.g009535",
           "url": "https://doi.org/10.2514/1.g009535",
@@ -91,151 +247,6 @@
           "topics": [
             "planetary"
           ]
-        },
-        {
-          "doi": "10.2514/1.g009773",
-          "url": "https://doi.org/10.2514/1.g009773",
-          "title": "Achieving Subarcsecond Pointing on a CubeSat: Frequency-Domain Analysis and Error Budgeting",
-          "authors": [
-            "Christopher M. Pong"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-17",
-          "date_type": "published-online",
-          "topics": [
-            "control",
-            "cubesat"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g010314",
-          "url": "https://doi.org/10.2514/1.g010314",
-          "title": "Integrated Identification of Atmospheric Density and Aerodynamic Parameters via Morphing",
-          "authors": [
-            "Qian Pan",
-            "Dong Qiao",
-            "Hongwei Han"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-16",
-          "date_type": "published-online",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g010259",
-          "url": "https://doi.org/10.2514/1.g010259",
-          "title": "Approximating Anisotropic Solar Radiation Pressure",
-          "authors": [
-            "Yasuhiro Yoshimura",
-            "Toshiya Hanada"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-15",
-          "date_type": "published-online",
-          "topics": [
-            "sail"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g010075",
-          "url": "https://doi.org/10.2514/1.g010075",
-          "title": "Establishing a Well-Posed Parameterization for Solar-Sail In-Flight Calibration",
-          "authors": [
-            "Andrea Minervino Amodio",
-            "Daniel J. Scheeres",
-            "Dominic Dirkx",
-            "Jeannette Heiligers"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-15",
-          "date_type": "published-online",
-          "topics": [
-            "sail"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g010126",
-          "url": "https://doi.org/10.2514/1.g010126",
-          "title": "Analytical Solution for Low-Thrust Transfers Between Elliptical Orbits under J2 Perturbation",
-          "authors": [
-            "Zhengqing Fang",
-            "Roberto Armellin",
-            "Yingkai Cai",
-            "Zhaokui Wang"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-09",
-          "date_type": "published-online",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g009942",
-          "url": "https://doi.org/10.2514/1.g009942",
-          "title": "Polynomial Updates for the Unscented Kalman Filter",
-          "authors": [
-            "Chiran Binnu Cherian",
-            "Simone Servadio"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-09",
-          "date_type": "published-online",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g010294",
-          "url": "https://doi.org/10.2514/1.g010294",
-          "title": "Station-Keeping Approach for Extremely Low Lunar Orbits with Solar Sailing",
-          "authors": [
-            "Jack Yarndley",
-            "Gregory Lantoine",
-            "Roberto Armellin"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-02",
-          "date_type": "published-online",
-          "topics": [
-            "astrodynamics",
-            "planetary",
-            "sail"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g010081",
-          "url": "https://doi.org/10.2514/1.g010081",
-          "title": "Low-Thrust Optimization for Lengthy Cislunar Transfers Using Nested B-Spline Control",
-          "authors": [
-            "Adrian Arustei",
-            "Atri Dutta"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-02",
-          "date_type": "published-online",
-          "topics": [
-            "astrodynamics",
-            "control"
-          ]
         }
       ]
     },
@@ -249,7 +260,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-11-30T18:53:27+09:00",
+      "last_success_at": "2026-12-01T12:53:39+09:00",
       "status": "ok",
       "items": [
         {
@@ -496,237 +507,251 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-11-30T18:53:27+09:00",
+      "last_success_at": "2026-12-01T12:53:39+09:00",
       "status": "ok",
       "items": [
         {
-          "doi": "10.1016/j.actaastro.2026.11.036",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.036",
-          "title": "Cislunar Dispute Resolution: Fact-Finding and Access to Data Networks",
+          "doi": "10.1016/j.actaastro.2026.08.066",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.066",
+          "title": "Academy transaction note ”two-stage automatic mass balancing and attitude control for 3-DoF spacecraft attitude simulators”",
           "authors": [
-            "Berna Akcali Gur"
+            "Yong-Hwan Kim",
+            "Kyungryeung Min",
+            "Yangchan Cho"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "control"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.061",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.061",
+          "title": "A two-stage framework for generalized asteroid trajectory prediction with a physics-informed base solver",
+          "authors": [
+            "Minghu Tan",
+            "Yu Lei",
+            "Yitao Chen",
+            "Jingyu Wang"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.059",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.059",
+          "title": "Ballistic capture dynamics in circular restricted three-body problem via physically motivated Lagrangian descriptor",
+          "authors": [
+            "Yongjie Chen",
+            "Yue Wang",
+            "Haichao Gui"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
             "astrodynamics"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.11.028",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.028",
-          "title": "A branch merge and bound optimization algorithm for interplanetary mission design",
+          "doi": "10.1016/j.actaastro.2026.08.056",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.056",
+          "title": "The concept study of the moon electric power system",
           "authors": [
-            "William Brandenburg",
-            "Ryan P. Russell",
-            "Matthew J. Shaw"
+            "Koichi Ijichi",
+            "Noriaki Oka",
+            "Hiroki Yanagawa",
+            "Osamu Kashimura",
+            "Atsushi Uchida",
+            "Koji Tanaka",
+            "Tomohiko Mitani",
+            "Kazuhiko Honjo",
+            "Ryo Ishikawa",
+            "Kosei Ishimura",
+            "Yoshiyuki Fujino",
+            "Kazuhisa Fujita",
+            "Kenji Itoh",
+            "Yoshihiro Kawakami",
+            "Yoji Ishikawa",
+            "Hiroshi Yamaguchi",
+            "Takunori Ishikawa",
+            "Akihito Ogawa",
+            "Emi Habuta",
+            "Yoshiyuki Chiba",
+            "Takeshi Kai"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics",
-            "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.11.022",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.022",
-          "title": "Dual-response calibration of DEM parameters for a planetary regolith simulant based on angle of repose and flow time with wheel-terrain validation",
-          "authors": [
-            "Kaiquan Ding",
-            "Liang Ding",
-            "Huaiguang Yang",
-            "Ruyi Zhou",
-            "Xinrui Wu",
-            "Haibo Gao",
-            "Zongquan Deng",
-            "Yunfeng Yu"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.11.021",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.021",
-          "title": "Influence of lunar regolith simulant type on Plume-regolith ejecta kinematics under hypersonic jet impingement in near vacuum",
+          "doi": "10.1016/j.actaastro.2026.08.052",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.052",
+          "title": "Order-adaptive differential algebra-based uncertainty propagation for distant retrograde orbits in cislunar space",
           "authors": [
-            "Bradley Craig",
-            "Konstantinos Kontis",
-            "Jannis Petersen",
-            "Theodor Heutling",
-            "Christian Bach",
-            "Tobias Lamping",
-            "Jeroen Van den Eynde",
-            "Advenit Makaya"
+            "Wenxuan Song",
+            "Tinglei Zhu",
+            "Zhipeng Shi",
+            "Yuhui Zhao",
+            "Xin Wang",
+            "Xin Liu",
+            "Roberto Armellin"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.051",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.051",
+          "title": "A data-driven machine learning model for predicting forces required for lunar regolith excavations",
+          "authors": [
+            "Shiva dhahini Srinivasan",
+            "Chathuranga Balasooriya Arachchilage",
+            "Lindsey Westover",
+            "Wei Victor Liu"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.11.017",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.017",
-          "title": "Funding Moonshots: Venture Capital & IPOs for Lunar Technology Start-Ups",
+          "doi": "10.1016/j.actaastro.2026.08.046",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.046",
+          "title": "Reinforcement learning-based landing control of an asteroid-hopping rover",
           "authors": [
-            "Jonas Tobiassen"
+            "Tino Train",
+            "Sajjad Keshtkar",
+            "Hirohisa Kojima"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.11.014",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.014",
-          "title": "Emissivity of oxidizing titanium in simulated atmospheric entry flows",
+          "doi": "10.1016/j.actaastro.2026.08.041",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
+          "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
           "authors": [
-            "Andrea Fagnani",
-            "Bernd Helber",
-            "Annick Hubin",
-            "Olivier Chazot"
+            "Minduli C. Wijayatunga",
+            "Julian Guinane",
+            "Nathan D. Wallace",
+            "Xiaofeng Wu",
+            "Salah Sukkarieh"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
-            "entry"
+            "astrodynamics"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.11.004",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.004",
-          "title": "Numerical Investigation on Drag Reduction and Thermal Protection Characteristics of Dual-Jet Combustion in a Supersonic Turbulent Boundary Layer",
+          "doi": "10.1016/j.actaastro.2026.08.038",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.038",
+          "title": "A multivariate normal crossover method for pareto optimal cislunar space domain awareness constellations",
           "authors": [
-            "Hongpeng Liu",
-            "Rui Xia",
-            "Wei Liu",
-            "Xiaogang Deng"
+            "Connor B. Segal",
+            "Kevin K. Schroeder"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
-            "entry"
+            "astrodynamics"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.10.072",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.10.072",
-          "title": "Feasibility study for a Planetary Sunshade Power Plant",
+          "doi": "10.1016/j.actaastro.2026.08.035",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.035",
+          "title": "A robust blade element momentum theory solver and control authority analysis for variable-pitch quadrotors on mars",
           "authors": [
-            "A. Rose",
-            "C. Cappelletti"
+            "Hongming Li",
+            "Yang Zhao",
+            "Wenlai Ma",
+            "Shengyu Lin"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.10.071",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.10.071",
-          "title": "Sustained Agglomerate Flow and Low-Gravity Prediction of Chang’e-6 Lunar Regolith",
-          "authors": [
-            "Charun Bao",
-            "Qinyu Wang",
-            "Daobo Zhang",
-            "Yifei Cui",
-            "Guodong Wang",
-            "Peng Feng"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.07.008",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.07.008",
-          "title": "Vibration-induced friction reduction in lunar regolith simulant: Mechanisms and key parameters",
+          "doi": "10.1016/j.actaastro.2026.08.026",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.026",
+          "title": "Collaborative mission planning for heterogeneous lunar exploration vehicles via adaptive multi-objective optimization with orbital-guided pathfinding",
           "authors": [
-            "Shiyue Zou",
-            "Keyan Huo",
-            "Zihao Yuan",
-            "Tianyue Gan",
-            "Haifeng Zhao"
+            "Hang Wu",
+            "Yixin Huang",
+            "Xuelin Li",
+            "Yongchun Xie",
+            "Shufan Wu",
+            "Vladimir Yu. Razoumny"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.07.005",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.07.005",
-          "title": "Design of crewed lunar rover wheel with high anti partial load performance based on deformation mechanism analysis of leaf-spring tread",
+          "doi": "10.1016/j.actaastro.2026.08.024",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.024",
+          "title": "Chang'e-5 lunar regolith simulant with artificial lunar glass guided by agglutinate samples",
           "authors": [
-            "Xinju Dong",
-            "Jingfu Jin",
-            "Zhicheng Jia",
-            "Wenkai Yan",
-            "Lezi Hu",
-            "Lianbin He",
-            "Yingchun Qi",
-            "Meng Zou"
+            "Jiayuan Liu",
+            "Siqi Zhou",
+            "Feng Li",
+            "Yutong Deng",
+            "Jingdong Zhao"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-11",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.07.001",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.07.001",
-          "title": "Strength assessment of testing samples produced from lunar regolith simulant by selective laser melting",
-          "authors": [
-            "Artem Lysenko",
-            "Tatiana Tomilina"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-11",
+          "date": "2026-12",
           "date_type": "published-print",
           "topics": [
             "planetary"
@@ -737,6 +762,409 @@
   ],
   "pinned": [],
   "items": [
+    {
+      "doi": "10.2514/1.g010121",
+      "url": "https://doi.org/10.2514/1.g010121",
+      "title": "Chance-Constrained Autonomous Spacecraft Formation Reconfiguration and Rendezvous with Passive Abort Safety",
+      "authors": [
+        "Abdullah K. Alkhenani",
+        "Kenshiro Oguri"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "control"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g010037",
+      "url": "https://doi.org/10.2514/1.g010037",
+      "title": "Orbital Maneuver Strategy for Multitarget Overflight with Field-of-View Capability",
+      "authors": [
+        "Yangyuxi Sun",
+        "Changxuan Wen",
+        "Zhengfan Zhu",
+        "Chen Zhang"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g010007",
+      "url": "https://doi.org/10.2514/1.g010007",
+      "title": "Areostationary Satellite Station Keeping via a Natural Motion Trajectory and Predictive Control",
+      "authors": [
+        "Nathan A. Gall",
+        "Robert D. Halverson",
+        "Ryan J. Caverly"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009961",
+      "url": "https://doi.org/10.2514/1.g009961",
+      "title": "Analytical Optimality Criteria for Low-Energy Capture via the Weak Stability Boundary",
+      "authors": [
+        "Zhenyu Li",
+        "Dong Qiao",
+        "Xiangyu Li"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics",
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009862",
+      "url": "https://doi.org/10.2514/1.g009862",
+      "title": "Enhanced Energy-Saving Capture via Short-Term Stays and Planetary Moon Flybys",
+      "authors": [
+        "Zhenyu Li",
+        "Xiangyu Li",
+        "Dong Qiao"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009818",
+      "url": "https://doi.org/10.2514/1.g009818",
+      "title": "Artificial Frozen Orbits Around Small Bodies via Solar Sailing",
+      "authors": [
+        "Yuki Takao",
+        "Shota Kikuchi"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary",
+        "sail"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009481",
+      "url": "https://doi.org/10.2514/1.g009481",
+      "title": "Deep-Learning-Based Optical Navigation Framework Using Direction of Motion Measurements",
+      "authors": [
+        "Anna Maria Gargiulo",
+        "Shyam Bhaskaran",
+        "Nicholas Bradley",
+        "Andrew T. Vaughan",
+        "Daniel P. Lubey",
+        "Declan M. Mages",
+        "Simone Andolfo",
+        "Maria Antonietta Marsella",
+        "Antonio Genova"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009357",
+      "url": "https://doi.org/10.2514/1.g009357",
+      "title": "Successive Convexification for Passively Safe Spacecraft Rendezvous on Near-Rectilinear Halo Orbit",
+      "authors": [
+        "Purnanand Elango",
+        "Abraham P. Vinod",
+        "Kenji Kitamura",
+        "Behçet Açıkmeşe",
+        "Stefano Di Cairano",
+        "Avishai Weiss"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics",
+        "control",
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.066",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.066",
+      "title": "Academy transaction note ”two-stage automatic mass balancing and attitude control for 3-DoF spacecraft attitude simulators”",
+      "authors": [
+        "Yong-Hwan Kim",
+        "Kyungryeung Min",
+        "Yangchan Cho"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "control"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.061",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.061",
+      "title": "A two-stage framework for generalized asteroid trajectory prediction with a physics-informed base solver",
+      "authors": [
+        "Minghu Tan",
+        "Yu Lei",
+        "Yitao Chen",
+        "Jingyu Wang"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.059",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.059",
+      "title": "Ballistic capture dynamics in circular restricted three-body problem via physically motivated Lagrangian descriptor",
+      "authors": [
+        "Yongjie Chen",
+        "Yue Wang",
+        "Haichao Gui"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.056",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.056",
+      "title": "The concept study of the moon electric power system",
+      "authors": [
+        "Koichi Ijichi",
+        "Noriaki Oka",
+        "Hiroki Yanagawa",
+        "Osamu Kashimura",
+        "Atsushi Uchida",
+        "Koji Tanaka",
+        "Tomohiko Mitani",
+        "Kazuhiko Honjo",
+        "Ryo Ishikawa",
+        "Kosei Ishimura",
+        "Yoshiyuki Fujino",
+        "Kazuhisa Fujita",
+        "Kenji Itoh",
+        "Yoshihiro Kawakami",
+        "Yoji Ishikawa",
+        "Hiroshi Yamaguchi",
+        "Takunori Ishikawa",
+        "Akihito Ogawa",
+        "Emi Habuta",
+        "Yoshiyuki Chiba",
+        "Takeshi Kai"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.052",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.052",
+      "title": "Order-adaptive differential algebra-based uncertainty propagation for distant retrograde orbits in cislunar space",
+      "authors": [
+        "Wenxuan Song",
+        "Tinglei Zhu",
+        "Zhipeng Shi",
+        "Yuhui Zhao",
+        "Xin Wang",
+        "Xin Liu",
+        "Roberto Armellin"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.051",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.051",
+      "title": "A data-driven machine learning model for predicting forces required for lunar regolith excavations",
+      "authors": [
+        "Shiva dhahini Srinivasan",
+        "Chathuranga Balasooriya Arachchilage",
+        "Lindsey Westover",
+        "Wei Victor Liu"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.046",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.046",
+      "title": "Reinforcement learning-based landing control of an asteroid-hopping rover",
+      "authors": [
+        "Tino Train",
+        "Sajjad Keshtkar",
+        "Hirohisa Kojima"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.041",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
+      "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
+      "authors": [
+        "Minduli C. Wijayatunga",
+        "Julian Guinane",
+        "Nathan D. Wallace",
+        "Xiaofeng Wu",
+        "Salah Sukkarieh"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.038",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.038",
+      "title": "A multivariate normal crossover method for pareto optimal cislunar space domain awareness constellations",
+      "authors": [
+        "Connor B. Segal",
+        "Kevin K. Schroeder"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.035",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.035",
+      "title": "A robust blade element momentum theory solver and control authority analysis for variable-pitch quadrotors on mars",
+      "authors": [
+        "Hongming Li",
+        "Yang Zhao",
+        "Wenlai Ma",
+        "Shengyu Lin"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.026",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.026",
+      "title": "Collaborative mission planning for heterogeneous lunar exploration vehicles via adaptive multi-objective optimization with orbital-guided pathfinding",
+      "authors": [
+        "Hang Wu",
+        "Yixin Huang",
+        "Xuelin Li",
+        "Yongchun Xie",
+        "Shufan Wu",
+        "Vladimir Yu. Razoumny"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.024",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.024",
+      "title": "Chang'e-5 lunar regolith simulant with artificial lunar glass guided by agglutinate samples",
+      "authors": [
+        "Jiayuan Liu",
+        "Siqi Zhou",
+        "Feng Li",
+        "Yutong Deng",
+        "Jingdong Zhao"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
     {
       "doi": "10.2514/1.g009535",
       "url": "https://doi.org/10.2514/1.g009535",
@@ -870,23 +1298,6 @@
       ]
     },
     {
-      "doi": "10.2514/1.g009773",
-      "url": "https://doi.org/10.2514/1.g009773",
-      "title": "Achieving Subarcsecond Pointing on a CubeSat: Frequency-Domain Analysis and Error Budgeting",
-      "authors": [
-        "Christopher M. Pong"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-17",
-      "date_type": "published-online",
-      "topics": [
-        "control",
-        "cubesat"
-      ]
-    },
-    {
       "doi": "10.2514/1.a36801",
       "url": "https://doi.org/10.2514/1.a36801",
       "title": "Conceptual Framework for Aerothermodynamic Optimization of Space Vehicles",
@@ -904,24 +1315,6 @@
       "date_type": "published-online",
       "topics": [
         "entry"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g010314",
-      "url": "https://doi.org/10.2514/1.g010314",
-      "title": "Integrated Identification of Atmospheric Density and Aerodynamic Parameters via Morphing",
-      "authors": [
-        "Qian Pan",
-        "Dong Qiao",
-        "Hongwei Han"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-16",
-      "date_type": "published-online",
-      "topics": [
-        "astrodynamics"
       ]
     },
     {
@@ -986,78 +1379,6 @@
       ]
     },
     {
-      "doi": "10.2514/1.g010259",
-      "url": "https://doi.org/10.2514/1.g010259",
-      "title": "Approximating Anisotropic Solar Radiation Pressure",
-      "authors": [
-        "Yasuhiro Yoshimura",
-        "Toshiya Hanada"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-15",
-      "date_type": "published-online",
-      "topics": [
-        "sail"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g010075",
-      "url": "https://doi.org/10.2514/1.g010075",
-      "title": "Establishing a Well-Posed Parameterization for Solar-Sail In-Flight Calibration",
-      "authors": [
-        "Andrea Minervino Amodio",
-        "Daniel J. Scheeres",
-        "Dominic Dirkx",
-        "Jeannette Heiligers"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-15",
-      "date_type": "published-online",
-      "topics": [
-        "sail"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g010126",
-      "url": "https://doi.org/10.2514/1.g010126",
-      "title": "Analytical Solution for Low-Thrust Transfers Between Elliptical Orbits under J2 Perturbation",
-      "authors": [
-        "Zhengqing Fang",
-        "Roberto Armellin",
-        "Yingkai Cai",
-        "Zhaokui Wang"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-09",
-      "date_type": "published-online",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g009942",
-      "url": "https://doi.org/10.2514/1.g009942",
-      "title": "Polynomial Updates for the Unscented Kalman Filter",
-      "authors": [
-        "Chiran Binnu Cherian",
-        "Simone Servadio"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-09",
-      "date_type": "published-online",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
       "doi": "10.2514/1.a36758",
       "url": "https://doi.org/10.2514/1.a36758",
       "title": "Trajectory-Scale Fluid–Thermal Analysis of a High-Speed Control Surface Gap",
@@ -1096,44 +1417,6 @@
       ]
     },
     {
-      "doi": "10.2514/1.g010294",
-      "url": "https://doi.org/10.2514/1.g010294",
-      "title": "Station-Keeping Approach for Extremely Low Lunar Orbits with Solar Sailing",
-      "authors": [
-        "Jack Yarndley",
-        "Gregory Lantoine",
-        "Roberto Armellin"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-02",
-      "date_type": "published-online",
-      "topics": [
-        "astrodynamics",
-        "planetary",
-        "sail"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g010081",
-      "url": "https://doi.org/10.2514/1.g010081",
-      "title": "Low-Thrust Optimization for Lengthy Cislunar Transfers Using Nested B-Spline Control",
-      "authors": [
-        "Adrian Arustei",
-        "Atri Dutta"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-02",
-      "date_type": "published-online",
-      "topics": [
-        "astrodynamics",
-        "control"
-      ]
-    },
-    {
       "doi": "10.2514/1.a36792",
       "url": "https://doi.org/10.2514/1.a36792",
       "title": "Reduced-Order Model for Multijet Supersonic Retropropulsion",
@@ -1166,239 +1449,6 @@
       "journal_short": "JSR",
       "date": "2026-11-02",
       "date_type": "published-online",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.036",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.036",
-      "title": "Cislunar Dispute Resolution: Fact-Finding and Access to Data Networks",
-      "authors": [
-        "Berna Akcali Gur"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.028",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.028",
-      "title": "A branch merge and bound optimization algorithm for interplanetary mission design",
-      "authors": [
-        "William Brandenburg",
-        "Ryan P. Russell",
-        "Matthew J. Shaw"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics",
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.022",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.022",
-      "title": "Dual-response calibration of DEM parameters for a planetary regolith simulant based on angle of repose and flow time with wheel-terrain validation",
-      "authors": [
-        "Kaiquan Ding",
-        "Liang Ding",
-        "Huaiguang Yang",
-        "Ruyi Zhou",
-        "Xinrui Wu",
-        "Haibo Gao",
-        "Zongquan Deng",
-        "Yunfeng Yu"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.021",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.021",
-      "title": "Influence of lunar regolith simulant type on Plume-regolith ejecta kinematics under hypersonic jet impingement in near vacuum",
-      "authors": [
-        "Bradley Craig",
-        "Konstantinos Kontis",
-        "Jannis Petersen",
-        "Theodor Heutling",
-        "Christian Bach",
-        "Tobias Lamping",
-        "Jeroen Van den Eynde",
-        "Advenit Makaya"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.017",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.017",
-      "title": "Funding Moonshots: Venture Capital & IPOs for Lunar Technology Start-Ups",
-      "authors": [
-        "Jonas Tobiassen"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.014",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.014",
-      "title": "Emissivity of oxidizing titanium in simulated atmospheric entry flows",
-      "authors": [
-        "Andrea Fagnani",
-        "Bernd Helber",
-        "Annick Hubin",
-        "Olivier Chazot"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "entry"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.004",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.004",
-      "title": "Numerical Investigation on Drag Reduction and Thermal Protection Characteristics of Dual-Jet Combustion in a Supersonic Turbulent Boundary Layer",
-      "authors": [
-        "Hongpeng Liu",
-        "Rui Xia",
-        "Wei Liu",
-        "Xiaogang Deng"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "entry"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.10.072",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.10.072",
-      "title": "Feasibility study for a Planetary Sunshade Power Plant",
-      "authors": [
-        "A. Rose",
-        "C. Cappelletti"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.10.071",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.10.071",
-      "title": "Sustained Agglomerate Flow and Low-Gravity Prediction of Chang’e-6 Lunar Regolith",
-      "authors": [
-        "Charun Bao",
-        "Qinyu Wang",
-        "Daobo Zhang",
-        "Yifei Cui",
-        "Guodong Wang",
-        "Peng Feng"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.07.008",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.07.008",
-      "title": "Vibration-induced friction reduction in lunar regolith simulant: Mechanisms and key parameters",
-      "authors": [
-        "Shiyue Zou",
-        "Keyan Huo",
-        "Zihao Yuan",
-        "Tianyue Gan",
-        "Haifeng Zhao"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.07.005",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.07.005",
-      "title": "Design of crewed lunar rover wheel with high anti partial load performance based on deformation mechanism analysis of leaf-spring tread",
-      "authors": [
-        "Xinju Dong",
-        "Jingfu Jin",
-        "Zhicheng Jia",
-        "Wenkai Yan",
-        "Lezi Hu",
-        "Lianbin He",
-        "Yingchun Qi",
-        "Meng Zou"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.07.001",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.07.001",
-      "title": "Strength assessment of testing samples produced from lunar regolith simulant by selective laser melting",
-      "authors": [
-        "Artem Lysenko",
-        "Tatiana Tomilina"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-11",
-      "date_type": "published-print",
       "topics": [
         "planetary"
       ]
