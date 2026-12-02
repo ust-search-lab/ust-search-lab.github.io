@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T13:14:09+09:00",
+  "updated_at": "2026-12-02T20:59:20+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-01T13:14:09+09:00",
-      "last_success_at": "2026-12-01T13:14:09+09:00",
+      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
+      "last_success_at": "2026-12-02T20:59:20+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-01T13:14:09+09:00",
-      "last_success_at": "2026-12-01T13:14:09+09:00",
+      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
+      "last_success_at": "2026-12-02T20:59:20+09:00",
       "items": [
         {
           "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -277,9 +277,21 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-01T13:14:09+09:00",
-      "last_success_at": "2026-12-01T13:14:09+09:00",
+      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
+      "last_success_at": "2026-12-02T20:59:20+09:00",
       "items": [
+        {
+          "title": "NASA Launches Foundation Model to Support Medical Research",
+          "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+          "date": "2026-12-01",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "demonstration"
+          ]
+        },
         {
           "title": "Artemis III Astronaut Andre Douglas Visits VAB",
           "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
@@ -422,20 +434,6 @@
             "exploration"
           ],
           "stale": false
-        },
-        {
-          "title": "NASA Announces Mid-Power Electric Rocket Challenge for US Companies",
-          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies/",
-          "date": "2026-11-18",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "satellites",
-            "demonstration"
-          ],
-          "stale": false
         }
       ]
     },
@@ -445,8 +443,8 @@
       "region": "international",
       "url": "https://www.nasa.gov/centers-and-facilities/jpl/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-01T13:14:09+09:00",
-      "last_success_at": "2026-12-01T13:14:09+09:00",
+      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
+      "last_success_at": "2026-12-02T20:59:20+09:00",
       "items": [
         {
           "title": "NASA-funded Study Details One of Oldest Mars Meteorites Ever Found",
@@ -754,8 +752,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-01T13:14:09+09:00",
-      "last_success_at": "2026-12-01T13:14:09+09:00",
+      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
+      "last_success_at": "2026-12-02T20:59:20+09:00",
       "items": [
         {
           "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
@@ -794,23 +792,23 @@
             "exploration",
             "demonstration"
           ]
-        },
-        {
-          "title": "Japan Meteorological Agency Begins Operational Use of Data from AMSR3, the Latest Sensor aboard \"IBUKI GW\" (GOSAT-GW)",
-          "url": "https://global.jaxa.jp/press/2026/09/20260902-1_e.html",
-          "date": "2026-09-02",
-          "source_id": "jaxa",
-          "source": "JAXA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "satellites"
-          ]
         }
       ]
     }
   ],
   "items": [
+    {
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "date": "2026-12-01",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "demonstration"
+      ]
+    },
     {
       "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791442",
@@ -1040,20 +1038,6 @@
       "language": "en",
       "topics": [
         "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "NASA Announces Mid-Power Electric Rocket Challenge for US Companies",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies/",
-      "date": "2026-11-18",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "satellites",
-        "demonstration"
       ],
       "stale": false
     },
@@ -1539,18 +1523,6 @@
         "satellites"
       ],
       "stale": false
-    },
-    {
-      "title": "Japan Meteorological Agency Begins Operational Use of Data from AMSR3, the Latest Sensor aboard \"IBUKI GW\" (GOSAT-GW)",
-      "url": "https://global.jaxa.jp/press/2026/09/20260902-1_e.html",
-      "date": "2026-09-02",
-      "source_id": "jaxa",
-      "source": "JAXA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "satellites"
-      ]
     }
   ]
 }
