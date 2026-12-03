@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-02T20:49:28+09:00",
+  "updated_at": "2026-12-04T00:53:10+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,92 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-02T20:49:28+09:00",
+      "last_success_at": "2026-12-04T00:53:10+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010336",
+          "url": "https://doi.org/10.2514/1.g010336",
+          "title": "Formulation and Analysis of Targeting Modes for Optimal Aerocapture",
+          "authors": [
+            "Ping Lu"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-03",
+          "date_type": "published-online",
+          "topics": [
+            "control",
+            "entry"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g010170",
+          "url": "https://doi.org/10.2514/1.g010170",
+          "title": "Rapid Indirect Powered Descent Guidance via Dimensionality Reduction and Analytical Integration",
+          "authors": [
+            "Jiaxuan Yue",
+            "Zibin Sun",
+            "Di Wu",
+            "Lin Cheng",
+            "Shengping Gong"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-03",
+          "date_type": "published-online",
+          "topics": [
+            "control",
+            "planetary",
+            "entry"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g010034",
+          "url": "https://doi.org/10.2514/1.g010034",
+          "title": "Physics-Informed Learning for Orbital Uncertainty Propagation with Error Bounds",
+          "authors": [
+            "Chun-Wei Kong",
+            "Morteza Lahijanian",
+            "Jay McMahon"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-03",
+          "date_type": "published-online",
+          "topics": [
+            "astrodynamics"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009547",
+          "url": "https://doi.org/10.2514/1.g009547",
+          "title": "Onboard Dual Quaternion Guidance for Rocket Landing",
+          "authors": [
+            "Abhinav G. Kamath",
+            "Javier A. Doll",
+            "Purnanand Elango",
+            "Taewan Kim",
+            "Skye Mceowen",
+            "Yue Yu",
+            "Taylor P. Reynolds",
+            "Gavin F. Mendeck",
+            "John M. Carson",
+            "Mehran Mesbahi",
+            "Behçet Açıkmeşe"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-03",
+          "date_type": "published-online",
+          "topics": [
+            "entry"
+          ]
+        },
         {
           "doi": "10.2514/1.g010121",
           "url": "https://doi.org/10.2514/1.g010121",
@@ -173,80 +256,6 @@
             "control",
             "planetary"
           ]
-        },
-        {
-          "doi": "10.2514/1.g009535",
-          "url": "https://doi.org/10.2514/1.g009535",
-          "title": "Launch Vehicle Mission Replanning via Convex Optimization and Deep Neural Network Assistance",
-          "authors": [
-            "Keshu Li",
-            "Yiheng Liu",
-            "Zhiguo Zhang",
-            "Ying Ma",
-            "Xinfu Liu"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-29",
-          "date_type": "published-online",
-          "topics": [
-            "control"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g009891",
-          "url": "https://doi.org/10.2514/1.g009891",
-          "title": "Low-Complexity Distributed Control with Collision Avoidance for Large-Scale Satellite Swarms",
-          "authors": [
-            "Junyu Chen",
-            "Baolin Wu",
-            "Yuyang Dong"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-28",
-          "date_type": "published-online",
-          "topics": [
-            "cubesat"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g009665",
-          "url": "https://doi.org/10.2514/1.g009665",
-          "title": "Non-Gaussian Distribution Steering in Nonlinear Dynamics with Conjugate Unscented Transformation",
-          "authors": [
-            "Daniel C. Qi",
-            "Kenshiro Oguri",
-            "Puneet Singla",
-            "Maruthi R. Akella"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-28",
-          "date_type": "published-online",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g009999",
-          "url": "https://doi.org/10.2514/1.g009999",
-          "title": "Automated Planetary Moon Tour Design with Multi-Objective Graph Search",
-          "authors": [
-            "Fabrizio Maccari",
-            "Michelle Lavagna"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-11-23",
-          "date_type": "published-online",
-          "topics": [
-            "planetary"
-          ]
         }
       ]
     },
@@ -260,9 +269,26 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-02T20:49:28+09:00",
+      "last_success_at": "2026-12-04T00:53:10+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.a36341",
+          "url": "https://doi.org/10.2514/1.a36341",
+          "title": "On-Orbit Heading Estimation of Space Objects with Binary X-Ray Sensing",
+          "authors": [
+            "Andrea López",
+            "Hanspeter Schaub"
+          ],
+          "journal_id": "jsr",
+          "journal": "Journal of Spacecraft and Rockets",
+          "journal_short": "JSR",
+          "date": "2026-12-03",
+          "date_type": "published-online",
+          "topics": [
+            "control"
+          ]
+        },
         {
           "doi": "10.2514/1.a36827",
           "url": "https://doi.org/10.2514/1.a36827",
@@ -476,25 +502,6 @@
           "topics": [
             "planetary"
           ]
-        },
-        {
-          "doi": "10.2514/1.a36830",
-          "url": "https://doi.org/10.2514/1.a36830",
-          "title": "Switching-Curve Guidance Strategies for Two-Stage Discrete-Event Drag-Modulated Aerocapture",
-          "authors": [
-            "Ibrahim H. Cihan",
-            "Azat Murat"
-          ],
-          "journal_id": "jsr",
-          "journal": "Journal of Spacecraft and Rockets",
-          "journal_short": "JSR",
-          "date": "2026-10-25",
-          "date_type": "published-online",
-          "topics": [
-            "control",
-            "planetary",
-            "entry"
-          ]
         }
       ]
     },
@@ -507,31 +514,9 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-02T20:49:28+09:00",
+      "last_success_at": "2026-12-04T00:53:10+09:00",
       "status": "ok",
       "items": [
-        {
-          "doi": "10.1016/j.actaastro.2026.11.038",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.038",
-          "title": "Dust-aware switchable thermal routing for full-lunation thermal autonomy of lunar-rover batteries",
-          "authors": [
-            "Tianhaolin Shen",
-            "Qianshuo Yu",
-            "Jiachen Liu",
-            "Yichen Huang",
-            "Qianqi Zhang",
-            "Zeling Xu",
-            "Yuntao Zou"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
         {
           "doi": "10.1016/j.actaastro.2026.08.066",
           "url": "https://doi.org/10.1016/j.actaastro.2026.08.066",
@@ -758,12 +743,132 @@
           "topics": [
             "planetary"
           ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.024",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.024",
+          "title": "Chang'e-5 lunar regolith simulant with artificial lunar glass guided by agglutinate samples",
+          "authors": [
+            "Jiayuan Liu",
+            "Siqi Zhou",
+            "Feng Li",
+            "Yutong Deng",
+            "Jingdong Zhao"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
         }
       ]
     }
   ],
   "pinned": [],
   "items": [
+    {
+      "doi": "10.2514/1.g010336",
+      "url": "https://doi.org/10.2514/1.g010336",
+      "title": "Formulation and Analysis of Targeting Modes for Optimal Aerocapture",
+      "authors": [
+        "Ping Lu"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-03",
+      "date_type": "published-online",
+      "topics": [
+        "control",
+        "entry"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g010170",
+      "url": "https://doi.org/10.2514/1.g010170",
+      "title": "Rapid Indirect Powered Descent Guidance via Dimensionality Reduction and Analytical Integration",
+      "authors": [
+        "Jiaxuan Yue",
+        "Zibin Sun",
+        "Di Wu",
+        "Lin Cheng",
+        "Shengping Gong"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-03",
+      "date_type": "published-online",
+      "topics": [
+        "control",
+        "planetary",
+        "entry"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g010034",
+      "url": "https://doi.org/10.2514/1.g010034",
+      "title": "Physics-Informed Learning for Orbital Uncertainty Propagation with Error Bounds",
+      "authors": [
+        "Chun-Wei Kong",
+        "Morteza Lahijanian",
+        "Jay McMahon"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-03",
+      "date_type": "published-online",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009547",
+      "url": "https://doi.org/10.2514/1.g009547",
+      "title": "Onboard Dual Quaternion Guidance for Rocket Landing",
+      "authors": [
+        "Abhinav G. Kamath",
+        "Javier A. Doll",
+        "Purnanand Elango",
+        "Taewan Kim",
+        "Skye Mceowen",
+        "Yue Yu",
+        "Taylor P. Reynolds",
+        "Gavin F. Mendeck",
+        "John M. Carson",
+        "Mehran Mesbahi",
+        "Behçet Açıkmeşe"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-03",
+      "date_type": "published-online",
+      "topics": [
+        "entry"
+      ]
+    },
+    {
+      "doi": "10.2514/1.a36341",
+      "url": "https://doi.org/10.2514/1.a36341",
+      "title": "On-Orbit Heading Estimation of Space Objects with Binary X-Ray Sensing",
+      "authors": [
+        "Andrea López",
+        "Hanspeter Schaub"
+      ],
+      "journal_id": "jsr",
+      "journal": "Journal of Spacecraft and Rockets",
+      "journal_short": "JSR",
+      "date": "2026-12-03",
+      "date_type": "published-online",
+      "topics": [
+        "control"
+      ]
+    },
     {
       "doi": "10.2514/1.g010121",
       "url": "https://doi.org/10.2514/1.g010121",
@@ -917,28 +1022,6 @@
       "topics": [
         "astrodynamics",
         "control",
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.038",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.038",
-      "title": "Dust-aware switchable thermal routing for full-lunation thermal autonomy of lunar-rover batteries",
-      "authors": [
-        "Tianhaolin Shen",
-        "Qianshuo Yu",
-        "Jiachen Liu",
-        "Yichen Huang",
-        "Qianqi Zhang",
-        "Zeling Xu",
-        "Yuntao Zou"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
         "planetary"
       ]
     },
@@ -1170,60 +1253,23 @@
       ]
     },
     {
-      "doi": "10.2514/1.g009535",
-      "url": "https://doi.org/10.2514/1.g009535",
-      "title": "Launch Vehicle Mission Replanning via Convex Optimization and Deep Neural Network Assistance",
+      "doi": "10.1016/j.actaastro.2026.08.024",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.024",
+      "title": "Chang'e-5 lunar regolith simulant with artificial lunar glass guided by agglutinate samples",
       "authors": [
-        "Keshu Li",
-        "Yiheng Liu",
-        "Zhiguo Zhang",
-        "Ying Ma",
-        "Xinfu Liu"
+        "Jiayuan Liu",
+        "Siqi Zhou",
+        "Feng Li",
+        "Yutong Deng",
+        "Jingdong Zhao"
       ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-29",
-      "date_type": "published-online",
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
       "topics": [
-        "control"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g009891",
-      "url": "https://doi.org/10.2514/1.g009891",
-      "title": "Low-Complexity Distributed Control with Collision Avoidance for Large-Scale Satellite Swarms",
-      "authors": [
-        "Junyu Chen",
-        "Baolin Wu",
-        "Yuyang Dong"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-28",
-      "date_type": "published-online",
-      "topics": [
-        "cubesat"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g009665",
-      "url": "https://doi.org/10.2514/1.g009665",
-      "title": "Non-Gaussian Distribution Steering in Nonlinear Dynamics with Conjugate Unscented Transformation",
-      "authors": [
-        "Daniel C. Qi",
-        "Kenshiro Oguri",
-        "Puneet Singla",
-        "Maruthi R. Akella"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-28",
-      "date_type": "published-online",
-      "topics": [
-        "astrodynamics"
+        "planetary"
       ]
     },
     {
@@ -1265,23 +1311,6 @@
       "date_type": "published-online",
       "topics": [
         "entry"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g009999",
-      "url": "https://doi.org/10.2514/1.g009999",
-      "title": "Automated Planetary Moon Tour Design with Multi-Objective Graph Search",
-      "authors": [
-        "Fabrizio Maccari",
-        "Michelle Lavagna"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-11-23",
-      "date_type": "published-online",
-      "topics": [
-        "planetary"
       ]
     },
     {
@@ -1455,25 +1484,6 @@
       "date_type": "published-online",
       "topics": [
         "planetary"
-      ]
-    },
-    {
-      "doi": "10.2514/1.a36830",
-      "url": "https://doi.org/10.2514/1.a36830",
-      "title": "Switching-Curve Guidance Strategies for Two-Stage Discrete-Event Drag-Modulated Aerocapture",
-      "authors": [
-        "Ibrahim H. Cihan",
-        "Azat Murat"
-      ],
-      "journal_id": "jsr",
-      "journal": "Journal of Spacecraft and Rockets",
-      "journal_short": "JSR",
-      "date": "2026-10-25",
-      "date_type": "published-online",
-      "topics": [
-        "control",
-        "planetary",
-        "entry"
       ]
     }
   ]
