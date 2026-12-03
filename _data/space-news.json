@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:59:20+09:00",
+  "updated_at": "2026-12-04T01:05:04+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
-      "last_success_at": "2026-12-02T20:59:20+09:00",
+      "last_retrieved_at": "2026-12-04T01:05:04+09:00",
+      "last_success_at": "2026-12-04T01:05:04+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
-      "last_success_at": "2026-12-02T20:59:20+09:00",
+      "last_retrieved_at": "2026-12-04T01:05:04+09:00",
+      "last_success_at": "2026-12-04T01:05:04+09:00",
       "items": [
         {
           "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -277,9 +277,45 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
-      "last_success_at": "2026-12-02T20:59:20+09:00",
+      "last_retrieved_at": "2026-12-04T01:05:04+09:00",
+      "last_success_at": "2026-12-04T01:05:04+09:00",
       "items": [
+        {
+          "title": "Astronaut Installs IROSA",
+          "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+          "date": "2026-12-03",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "mission"
+          ]
+        },
+        {
+          "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+          "date": "2026-12-03",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+          "date": "2026-12-03",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
         {
           "title": "NASA Launches Foundation Model to Support Medical Research",
           "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
@@ -290,7 +326,8 @@
           "language": "en",
           "topics": [
             "demonstration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Artemis III Astronaut Andre Douglas Visits VAB",
@@ -395,45 +432,6 @@
             "exploration"
           ],
           "stale": false
-        },
-        {
-          "title": "NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center",
-          "url": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/",
-          "date": "2026-11-20",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Curiosity Spots Drifting Twilight Clouds",
-          "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
-          "date": "2026-11-20",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "NASA Conducts Latest RS-25 Engine Test in Support of Future Artemis Missions",
-          "url": "https://www.nasa.gov/image-article/latest-rs-25-engine-test-in-support-of-future-artemis-missions/",
-          "date": "2026-11-19",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
         }
       ]
     },
@@ -443,8 +441,8 @@
       "region": "international",
       "url": "https://www.nasa.gov/centers-and-facilities/jpl/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
-      "last_success_at": "2026-12-02T20:59:20+09:00",
+      "last_retrieved_at": "2026-12-04T01:05:04+09:00",
+      "last_success_at": "2026-12-04T01:05:04+09:00",
       "items": [
         {
           "title": "NASA-funded Study Details One of Oldest Mars Meteorites Ever Found",
@@ -531,7 +529,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "US-India Satellite Captures Time-lapse Video of Volcanic Eruption",
@@ -752,9 +751,21 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-02T20:59:20+09:00",
-      "last_success_at": "2026-12-02T20:59:20+09:00",
+      "last_retrieved_at": "2026-12-04T01:05:04+09:00",
+      "last_success_at": "2026-12-04T01:05:04+09:00",
       "items": [
+        {
+          "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
+          "url": "https://global.jaxa.jp/press/2026/12/20261203-1_e.html",
+          "date": "2026-12-03",
+          "source_id": "jaxa",
+          "source": "JAXA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "satellites"
+          ]
+        },
         {
           "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
           "url": "https://global.jaxa.jp/press/2026/10/20261021-1_e.html",
@@ -798,6 +809,54 @@
   ],
   "items": [
     {
+      "title": "Astronaut Installs IROSA",
+      "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "date": "2026-12-03",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "mission"
+      ]
+    },
+    {
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "date": "2026-12-03",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "date": "2026-12-03",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
+      "url": "https://global.jaxa.jp/press/2026/12/20261203-1_e.html",
+      "date": "2026-12-03",
+      "source_id": "jaxa",
+      "source": "JAXA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "satellites"
+      ]
+    },
+    {
       "title": "NASA Launches Foundation Model to Support Medical Research",
       "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
       "date": "2026-12-01",
@@ -807,7 +866,8 @@
       "language": "en",
       "topics": [
         "demonstration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -993,45 +1053,6 @@
       "title": "New NASA Seed Funding Primes Small Businesses for Innovation",
       "url": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/",
       "date": "2026-11-20",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center",
-      "url": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/",
-      "date": "2026-11-20",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "Curiosity Spots Drifting Twilight Clouds",
-      "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
-      "date": "2026-11-20",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "NASA Conducts Latest RS-25 Engine Test in Support of Future Artemis Missions",
-      "url": "https://www.nasa.gov/image-article/latest-rs-25-engine-test-in-support-of-future-artemis-missions/",
-      "date": "2026-11-19",
       "source_id": "nasa",
       "source": "NASA",
       "region": "international",
@@ -1459,7 +1480,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "누리호 5호기, 발사대로 이송 시작",
