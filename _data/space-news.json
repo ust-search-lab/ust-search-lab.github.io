@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:37:06+09:00",
+  "updated_at": "2026-12-05T06:39:37+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -8,8 +8,9 @@
       "name": "KARI",
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
-      "status": "stale",
-      "last_success_at": "2026-12-04T01:05:04+09:00",
+      "status": "ok",
+      "last_retrieved_at": "2026-12-05T06:39:37+09:00",
+      "last_success_at": "2026-12-05T06:39:37+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -21,8 +22,7 @@
           "language": "ko",
           "topics": [
             "satellites"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "항우연, 누리호 단조립 치공구 대여... 체계종합기업 지원 본격화",
@@ -34,8 +34,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "누리호 5차 발사 부탑재위성 9기 모두 교신 성공",
@@ -47,8 +46,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "초소형군집위성 양산기 5기 모두 초기 교신 성공",
@@ -60,8 +58,7 @@
           "language": "ko",
           "topics": [
             "satellites"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "국내 최초 초소형군집위성 2~6호 실은 누리호, 5차 발사 성공",
@@ -74,8 +71,7 @@
           "topics": [
             "satellites",
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "누리호 5차, 발사 시각 확정",
@@ -87,8 +83,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "누리호 5호기, 발사대로 이송 시작",
@@ -100,8 +95,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "항우연, 재사용 발사체 기술 개발 본격화",
@@ -113,8 +107,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         }
       ]
     },
@@ -124,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-04T22:37:06+09:00",
-      "last_success_at": "2026-12-04T22:37:06+09:00",
+      "last_retrieved_at": "2026-12-05T06:39:37+09:00",
+      "last_success_at": "2026-12-05T06:39:37+09:00",
       "items": [
         {
           "title": "차세대발사체의 심장, '80톤급 메탄 엔진' 개발 가속",
@@ -283,10 +276,36 @@
       "name": "NASA",
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
-      "status": "ok",
-      "last_retrieved_at": "2026-12-04T22:37:06+09:00",
+      "status": "partial",
+      "last_retrieved_at": "2026-12-05T06:39:37+09:00",
       "last_success_at": "2026-12-04T22:37:06+09:00",
       "items": [
+        {
+          "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+          "date": "2026-12-04",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "Artemis III Crew Inspects Orion",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+          "date": "2026-12-04",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "mission",
+            "exploration",
+            "control"
+          ]
+        },
         {
           "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
           "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
@@ -297,7 +316,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Astronaut Installs IROSA",
@@ -309,7 +329,8 @@
           "language": "en",
           "topics": [
             "mission"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "I Am Artemis: Patricia Ortiz",
@@ -333,7 +354,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
@@ -345,7 +367,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA Launches Foundation Model to Support Medical Research",
@@ -358,7 +381,7 @@
           "topics": [
             "demonstration"
           ],
-          "stale": false
+          "stale": true
         },
         {
           "title": "Artemis III Astronaut Andre Douglas Visits VAB",
@@ -383,7 +406,7 @@
           "topics": [
             "exploration"
           ],
-          "stale": false
+          "stale": true
         },
         {
           "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
@@ -397,7 +420,7 @@
             "exploration",
             "demonstration"
           ],
-          "stale": false
+          "stale": true
         },
         {
           "title": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes",
@@ -410,33 +433,7 @@
           "topics": [
             "exploration"
           ],
-          "stale": false
-        },
-        {
-          "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-          "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-          "date": "2026-11-23",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ]
-        },
-        {
-          "title": "65 Years of Human Spaceflight at NASA Johnson",
-          "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
-          "date": "2026-11-22",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
-            "control"
-          ],
-          "stale": false
+          "stale": true
         }
       ]
     },
@@ -445,8 +442,7 @@
       "name": "NASA/JPL",
       "region": "international",
       "url": "https://www.nasa.gov/centers-and-facilities/jpl/",
-      "status": "ok",
-      "last_retrieved_at": "2026-12-04T22:37:06+09:00",
+      "status": "stale",
       "last_success_at": "2026-12-04T22:37:06+09:00",
       "items": [
         {
@@ -459,7 +455,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Caltech Names Artemis II Commander Reid Wiseman as NASA JPL Deputy",
@@ -472,7 +469,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA’s Perseverance Offers Clues to Protect Crews From Mars Dust",
@@ -484,7 +482,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA JPL Looks to Next 90 Years of Innovation, Exploration",
@@ -497,7 +496,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA Satellites Observe Historic 2026 El Niño",
@@ -509,7 +509,8 @@
           "language": "en",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission",
@@ -522,7 +523,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA’s Curiosity Rover Catches Stunning Martian Dawn",
@@ -535,7 +537,7 @@
           "topics": [
             "exploration"
           ],
-          "stale": false
+          "stale": true
         },
         {
           "title": "US-India Satellite Captures Time-lapse Video of Volcanic Eruption",
@@ -548,7 +550,7 @@
           "topics": [
             "satellites"
           ],
-          "stale": false
+          "stale": true
         },
         {
           "title": "NASA Watches Earth’s Weight, Finds Center of Mass",
@@ -561,7 +563,7 @@
           "topics": [
             "satellites"
           ],
-          "stale": false
+          "stale": true
         },
         {
           "title": "How 2 US, European Satellites Are Studying Hurricanes During El Niño",
@@ -574,7 +576,7 @@
           "topics": [
             "satellites"
           ],
-          "stale": false
+          "stale": true
         }
       ]
     },
@@ -755,8 +757,9 @@
       "name": "JAXA",
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
-      "status": "stale",
-      "last_success_at": "2026-12-04T01:05:04+09:00",
+      "status": "ok",
+      "last_retrieved_at": "2026-12-05T06:39:37+09:00",
+      "last_success_at": "2026-12-05T06:39:37+09:00",
       "items": [
         {
           "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
@@ -768,8 +771,7 @@
           "language": "en",
           "topics": [
             "satellites"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
@@ -781,8 +783,7 @@
           "language": "en",
           "topics": [
             "exploration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Launch result of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle flight No.10",
@@ -795,8 +796,7 @@
           "topics": [
             "exploration",
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Launch time of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle Flight No.10",
@@ -809,13 +809,38 @@
           "topics": [
             "exploration",
             "demonstration"
-          ],
-          "stale": true
+          ]
         }
       ]
     }
   ],
   "items": [
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "date": "2026-12-04",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "date": "2026-12-04",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "mission",
+        "exploration",
+        "control"
+      ]
+    },
     {
       "title": "차세대발사체의 심장, '80톤급 메탄 엔진' 개발 가속",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792392",
@@ -838,7 +863,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Astronaut Installs IROSA",
@@ -850,7 +876,8 @@
       "language": "en",
       "topics": [
         "mission"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "I Am Artemis: Patricia Ortiz",
@@ -874,7 +901,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
@@ -886,7 +914,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
@@ -898,8 +927,7 @@
       "language": "en",
       "topics": [
         "satellites"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "NASA Launches Foundation Model to Support Medical Research",
@@ -912,7 +940,7 @@
       "topics": [
         "demonstration"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -988,7 +1016,7 @@
       "topics": [
         "exploration"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
@@ -1002,7 +1030,7 @@
         "exploration",
         "demonstration"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "'지구 저궤도에서 심우주까지' 우주 광통신 워크숍 개최",
@@ -1029,19 +1057,7 @@
       "topics": [
         "exploration"
       ],
-      "stale": false
-    },
-    {
-      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-      "date": "2026-11-23",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ]
+      "stale": true
     },
     {
       "title": "한반도 해양영역인식 역량 강화를 위한 초소형위성체계 활용 협력",
@@ -1066,20 +1082,6 @@
       "topics": [
         "satellites"
       ]
-    },
-    {
-      "title": "65 Years of Human Spaceflight at NASA Johnson",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
-      "date": "2026-11-22",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "control"
-      ],
-      "stale": false
     },
     {
       "title": "누리호 5차 발사 결과 검토회의 개최",
@@ -1139,7 +1141,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Caltech Names Artemis II Commander Reid Wiseman as NASA JPL Deputy",
@@ -1152,7 +1155,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "First light: Hera resolves two asteroids instead of one",
@@ -1177,7 +1181,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -1189,8 +1194,7 @@
       "language": "ko",
       "topics": [
         "satellites"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Help a lost lunar rover find its way in new ESA competition",
@@ -1230,7 +1234,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
@@ -1242,8 +1247,7 @@
       "language": "en",
       "topics": [
         "exploration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "MMX lifts off to Mars’s moon Phobos",
@@ -1269,8 +1273,7 @@
       "topics": [
         "exploration",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "항우연, 누리호 단조립 치공구 대여... 체계종합기업 지원 본격화",
@@ -1282,8 +1285,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "A Mars-velous decade: Celebrating ten years of TGO",
@@ -1309,8 +1311,7 @@
       "topics": [
         "exploration",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "NASA Satellites Observe Historic 2026 El Niño",
@@ -1322,7 +1323,8 @@
       "language": "en",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Earth today, Jupiter tomorrow: An insight into Juice’s recent Earth flyby",
@@ -1348,7 +1350,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "누리호 5차 발사 부탑재위성 9기 모두 교신 성공",
@@ -1360,8 +1363,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Mars moon lander set to launch on 19 October",
@@ -1387,8 +1389,7 @@
       "language": "ko",
       "topics": [
         "satellites"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "국내 최초 초소형군집위성 2~6호 실은 누리호, 5차 발사 성공",
@@ -1401,8 +1402,7 @@
       "topics": [
         "satellites",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "누리호 5차, 발사 시각 확정",
@@ -1414,8 +1414,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Finding Hera’s way: Flight Dynamics team in action",
@@ -1497,7 +1496,7 @@
       "topics": [
         "exploration"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "누리호 5호기, 발사대로 이송 시작",
@@ -1509,8 +1508,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "항우연, 재사용 발사체 기술 개발 본격화",
@@ -1522,8 +1520,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "US-India Satellite Captures Time-lapse Video of Volcanic Eruption",
@@ -1536,7 +1533,7 @@
       "topics": [
         "satellites"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "NASA Watches Earth’s Weight, Finds Center of Mass",
@@ -1549,7 +1546,7 @@
       "topics": [
         "satellites"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "How 2 US, European Satellites Are Studying Hurricanes During El Niño",
@@ -1562,7 +1559,7 @@
       "topics": [
         "satellites"
       ],
-      "stale": false
+      "stale": true
     }
   ]
 }
