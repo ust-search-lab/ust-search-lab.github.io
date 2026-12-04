@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-04T00:53:10+09:00",
+  "updated_at": "2026-12-04T22:33:28+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-04T00:53:10+09:00",
+      "last_success_at": "2026-12-04T22:33:28+09:00",
       "status": "ok",
       "items": [
         {
@@ -269,9 +269,26 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-04T00:53:10+09:00",
+      "last_success_at": "2026-12-04T22:33:28+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.a36876",
+          "url": "https://doi.org/10.2514/1.a36876",
+          "title": "Base Flowfield Characteristics and Heating Mechanism of Multicluster Rockets",
+          "authors": [
+            "Shuai Yuan",
+            "Changhui Wang"
+          ],
+          "journal_id": "jsr",
+          "journal": "Journal of Spacecraft and Rockets",
+          "journal_short": "JSR",
+          "date": "2026-12-03",
+          "date_type": "published-online",
+          "topics": [
+            "entry"
+          ]
+        },
         {
           "doi": "10.2514/1.a36341",
           "url": "https://doi.org/10.2514/1.a36341",
@@ -483,25 +500,6 @@
           "topics": [
             "planetary"
           ]
-        },
-        {
-          "doi": "10.2514/1.a36754",
-          "url": "https://doi.org/10.2514/1.a36754",
-          "title": "Assessment of Radiation Scattering by Dust in Mars Entry",
-          "authors": [
-            "Andrew Hinkle",
-            "Christopher Johnston",
-            "Kyle Thompson",
-            "Serhat Hosder"
-          ],
-          "journal_id": "jsr",
-          "journal": "Journal of Spacecraft and Rockets",
-          "journal_short": "JSR",
-          "date": "2026-11-02",
-          "date_type": "published-online",
-          "topics": [
-            "planetary"
-          ]
         }
       ]
     },
@@ -514,9 +512,54 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-04T00:53:10+09:00",
+      "last_success_at": "2026-12-04T22:33:28+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.1016/j.actaastro.2026.12.012",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.012",
+          "title": "3D Printing of Flexible Lunar Regolith Composites Under Lunar Gravity",
+          "authors": [
+            "Constantin Schuler",
+            "Sebastian Uhl",
+            "Achim Frick",
+            "Tim Schubert",
+            "Markus Rettenberger",
+            "Jochen Hoffmann",
+            "Matthias Haag",
+            "Miranda Fateri"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.12.003",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.003",
+          "title": "Multi-rate cooperative attitude control for variable-center-of-mass satellites in very low Earth orbit",
+          "authors": [
+            "Dezhi Zhang",
+            "Yutong Wang",
+            "Guangqing Xia",
+            "Kaicheng Zhu",
+            "Bangchu Yang",
+            "Xinyang Fan",
+            "Guocai Yang"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "control"
+          ]
+        },
         {
           "doi": "10.1016/j.actaastro.2026.08.066",
           "url": "https://doi.org/10.1016/j.actaastro.2026.08.066",
@@ -722,47 +765,6 @@
           "topics": [
             "planetary"
           ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.026",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.026",
-          "title": "Collaborative mission planning for heterogeneous lunar exploration vehicles via adaptive multi-objective optimization with orbital-guided pathfinding",
-          "authors": [
-            "Hang Wu",
-            "Yixin Huang",
-            "Xuelin Li",
-            "Yongchun Xie",
-            "Shufan Wu",
-            "Vladimir Yu. Razoumny"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.024",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.024",
-          "title": "Chang'e-5 lunar regolith simulant with artificial lunar glass guided by agglutinate samples",
-          "authors": [
-            "Jiayuan Liu",
-            "Siqi Zhou",
-            "Feng Li",
-            "Yutong Deng",
-            "Jingdong Zhao"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
         }
       ]
     }
@@ -846,6 +848,23 @@
       "journal_id": "jgcd",
       "journal": "Journal of Guidance, Control, and Dynamics",
       "journal_short": "JGCD",
+      "date": "2026-12-03",
+      "date_type": "published-online",
+      "topics": [
+        "entry"
+      ]
+    },
+    {
+      "doi": "10.2514/1.a36876",
+      "url": "https://doi.org/10.2514/1.a36876",
+      "title": "Base Flowfield Characteristics and Heating Mechanism of Multicluster Rockets",
+      "authors": [
+        "Shuai Yuan",
+        "Changhui Wang"
+      ],
+      "journal_id": "jsr",
+      "journal": "Journal of Spacecraft and Rockets",
+      "journal_short": "JSR",
       "date": "2026-12-03",
       "date_type": "published-online",
       "topics": [
@@ -1023,6 +1042,51 @@
         "astrodynamics",
         "control",
         "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.12.012",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.012",
+      "title": "3D Printing of Flexible Lunar Regolith Composites Under Lunar Gravity",
+      "authors": [
+        "Constantin Schuler",
+        "Sebastian Uhl",
+        "Achim Frick",
+        "Tim Schubert",
+        "Markus Rettenberger",
+        "Jochen Hoffmann",
+        "Matthias Haag",
+        "Miranda Fateri"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.12.003",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.003",
+      "title": "Multi-rate cooperative attitude control for variable-center-of-mass satellites in very low Earth orbit",
+      "authors": [
+        "Dezhi Zhang",
+        "Yutong Wang",
+        "Guangqing Xia",
+        "Kaicheng Zhu",
+        "Bangchu Yang",
+        "Xinyang Fan",
+        "Guocai Yang"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "control"
       ]
     },
     {
@@ -1232,47 +1296,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.actaastro.2026.08.026",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.026",
-      "title": "Collaborative mission planning for heterogeneous lunar exploration vehicles via adaptive multi-objective optimization with orbital-guided pathfinding",
-      "authors": [
-        "Hang Wu",
-        "Yixin Huang",
-        "Xuelin Li",
-        "Yongchun Xie",
-        "Shufan Wu",
-        "Vladimir Yu. Razoumny"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.024",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.024",
-      "title": "Chang'e-5 lunar regolith simulant with artificial lunar glass guided by agglutinate samples",
-      "authors": [
-        "Jiayuan Liu",
-        "Siqi Zhou",
-        "Feng Li",
-        "Yutong Deng",
-        "Jingdong Zhao"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
       "doi": "10.2514/1.a36827",
       "url": "https://doi.org/10.2514/1.a36827",
       "title": "Theoretical Analysis of Residual Thrust in Hybrid Thrusters",
@@ -1457,25 +1480,6 @@
         "David D. Wu",
         "Karl Töpperwien",
         "Matthias Ihme"
-      ],
-      "journal_id": "jsr",
-      "journal": "Journal of Spacecraft and Rockets",
-      "journal_short": "JSR",
-      "date": "2026-11-02",
-      "date_type": "published-online",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.2514/1.a36754",
-      "url": "https://doi.org/10.2514/1.a36754",
-      "title": "Assessment of Radiation Scattering by Dust in Mars Entry",
-      "authors": [
-        "Andrew Hinkle",
-        "Christopher Johnston",
-        "Kyle Thompson",
-        "Serhat Hosder"
       ],
       "journal_id": "jsr",
       "journal": "Journal of Spacecraft and Rockets",
