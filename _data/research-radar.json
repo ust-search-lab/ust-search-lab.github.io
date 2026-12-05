@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-04T22:33:28+09:00",
+  "updated_at": "2026-12-05T18:07:11+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-04T22:33:28+09:00",
+      "last_success_at": "2026-12-05T18:07:11+09:00",
       "status": "ok",
       "items": [
         {
@@ -269,7 +269,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-04T22:33:28+09:00",
+      "last_success_at": "2026-12-05T18:07:11+09:00",
       "status": "ok",
       "items": [
         {
@@ -512,7 +512,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-04T22:33:28+09:00",
+      "last_success_at": "2026-12-05T18:07:11+09:00",
       "status": "ok",
       "items": [
         {
@@ -558,6 +558,23 @@
           "date_type": "published-print",
           "topics": [
             "control"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.11.041",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.11.041",
+          "title": "Exploring Space Resource Potentialities: Entrepreneurial Strategies for Sustainable Asteroid Mining and Extraction of Lunar Materials",
+          "authors": [
+            "Linda Paul",
+            "Ravinder Rena"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
           ]
         },
         {
@@ -745,25 +762,6 @@
           "date_type": "published-print",
           "topics": [
             "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.035",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.035",
-          "title": "A robust blade element momentum theory solver and control authority analysis for variable-pitch quadrotors on mars",
-          "authors": [
-            "Hongming Li",
-            "Yang Zhao",
-            "Wenlai Ma",
-            "Shengyu Lin"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
           ]
         }
       ]
@@ -1090,6 +1088,23 @@
       ]
     },
     {
+      "doi": "10.1016/j.actaastro.2026.11.041",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.11.041",
+      "title": "Exploring Space Resource Potentialities: Entrepreneurial Strategies for Sustainable Asteroid Mining and Extraction of Lunar Materials",
+      "authors": [
+        "Linda Paul",
+        "Ravinder Rena"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
       "doi": "10.1016/j.actaastro.2026.08.066",
       "url": "https://doi.org/10.1016/j.actaastro.2026.08.066",
       "title": "Academy transaction note ”two-stage automatic mass balancing and attitude control for 3-DoF spacecraft attitude simulators”",
@@ -1274,25 +1289,6 @@
       "date_type": "published-print",
       "topics": [
         "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.035",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.035",
-      "title": "A robust blade element momentum theory solver and control authority analysis for variable-pitch quadrotors on mars",
-      "authors": [
-        "Hongming Li",
-        "Yang Zhao",
-        "Wenlai Ma",
-        "Shengyu Lin"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
       ]
     },
     {
