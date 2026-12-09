@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:20:08+09:00",
+  "updated_at": "2026-12-09T22:39:54+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-09T09:20:08+09:00",
-      "last_success_at": "2026-12-09T09:20:08+09:00",
+      "last_retrieved_at": "2026-12-09T22:39:54+09:00",
+      "last_success_at": "2026-12-09T22:39:54+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-09T09:20:08+09:00",
-      "last_success_at": "2026-12-09T09:20:08+09:00",
+      "last_retrieved_at": "2026-12-09T22:39:54+09:00",
+      "last_success_at": "2026-12-09T22:39:54+09:00",
       "items": [
         {
           "title": "'제2우주센터 건립지' 관련, 우주청은 확정에 필요한 행정절차를 진행 중입니다.",
@@ -277,9 +277,21 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-09T09:20:08+09:00",
-      "last_success_at": "2026-12-09T09:20:08+09:00",
+      "last_retrieved_at": "2026-12-09T22:39:54+09:00",
+      "last_success_at": "2026-12-09T22:39:54+09:00",
       "items": [
+        {
+          "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+          "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+          "date": "2026-12-09",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
         {
           "title": "NASA Selects First Vendors for Space Weather Constellation",
           "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
@@ -315,7 +327,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
@@ -327,7 +340,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
@@ -351,7 +365,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
@@ -414,20 +429,6 @@
             "exploration"
           ],
           "stale": false
-        },
-        {
-          "title": "Artemis III Crew Inspects Orion",
-          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-          "date": "2026-12-04",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
-            "exploration",
-            "control"
-          ]
         }
       ]
     },
@@ -739,8 +740,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-09T09:20:08+09:00",
-      "last_success_at": "2026-12-09T09:20:08+09:00",
+      "last_retrieved_at": "2026-12-09T22:39:54+09:00",
+      "last_success_at": "2026-12-09T22:39:54+09:00",
       "items": [
         {
           "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
@@ -797,6 +798,18 @@
   ],
   "items": [
     {
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "date": "2026-12-09",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
       "title": "NASA Selects First Vendors for Space Weather Constellation",
       "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
       "date": "2026-12-08",
@@ -831,7 +844,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
@@ -843,7 +857,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
@@ -867,7 +882,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
@@ -942,20 +958,6 @@
         "exploration"
       ],
       "stale": false
-    },
-    {
-      "title": "Artemis III Crew Inspects Orion",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "date": "2026-12-04",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "exploration",
-        "control"
-      ]
     },
     {
       "title": "차세대발사체의 심장, '80톤급 메탄 엔진' 개발 가속",
