@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-09T09:07:05+09:00",
+  "updated_at": "2026-12-09T21:48:50+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-09T09:07:05+09:00",
+      "last_success_at": "2026-12-09T21:48:50+09:00",
       "status": "ok",
       "items": [
         {
@@ -259,7 +259,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-09T09:07:05+09:00",
+      "last_success_at": "2026-12-09T21:48:50+09:00",
       "status": "ok",
       "items": [
         {
@@ -436,27 +436,6 @@
           ]
         },
         {
-          "doi": "10.2514/1.a36758",
-          "url": "https://doi.org/10.2514/1.a36758",
-          "title": "Trajectory-Scale Fluid–Thermal Analysis of a High-Speed Control Surface Gap",
-          "authors": [
-            "Jon A. Willems",
-            "Jack J. McNamara",
-            "Daniel A. Reasor",
-            "Thomas A. Mason",
-            "Christopher S. Weston",
-            "Carlos E. S. Cesnik"
-          ],
-          "journal_id": "jsr",
-          "journal": "Journal of Spacecraft and Rockets",
-          "journal_short": "JSR",
-          "date": "2026-11-09",
-          "date_type": "published-online",
-          "topics": [
-            "entry"
-          ]
-        },
-        {
           "doi": "10.2514/1.a36747",
           "url": "https://doi.org/10.2514/1.a36747",
           "title": "Dragonfly Entry Vehicle Dynamic Stability During the Preparation for Powered Flight Phase",
@@ -490,6 +469,25 @@
           "topics": [
             "planetary"
           ]
+        },
+        {
+          "doi": "10.2514/1.a36754",
+          "url": "https://doi.org/10.2514/1.a36754",
+          "title": "Assessment of Radiation Scattering by Dust in Mars Entry",
+          "authors": [
+            "Andrew Hinkle",
+            "Christopher Johnston",
+            "Kyle Thompson",
+            "Serhat Hosder"
+          ],
+          "journal_id": "jsr",
+          "journal": "Journal of Spacecraft and Rockets",
+          "journal_short": "JSR",
+          "date": "2026-11-02",
+          "date_type": "published-online",
+          "topics": [
+            "planetary"
+          ]
         }
       ]
     },
@@ -502,7 +500,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-09T09:07:05+09:00",
+      "last_success_at": "2026-12-09T21:48:50+09:00",
       "status": "ok",
       "items": [
         {
@@ -1403,27 +1401,6 @@
       ]
     },
     {
-      "doi": "10.2514/1.a36758",
-      "url": "https://doi.org/10.2514/1.a36758",
-      "title": "Trajectory-Scale Fluid–Thermal Analysis of a High-Speed Control Surface Gap",
-      "authors": [
-        "Jon A. Willems",
-        "Jack J. McNamara",
-        "Daniel A. Reasor",
-        "Thomas A. Mason",
-        "Christopher S. Weston",
-        "Carlos E. S. Cesnik"
-      ],
-      "journal_id": "jsr",
-      "journal": "Journal of Spacecraft and Rockets",
-      "journal_short": "JSR",
-      "date": "2026-11-09",
-      "date_type": "published-online",
-      "topics": [
-        "entry"
-      ]
-    },
-    {
       "doi": "10.2514/1.a36747",
       "url": "https://doi.org/10.2514/1.a36747",
       "title": "Dragonfly Entry Vehicle Dynamic Stability During the Preparation for Powered Flight Phase",
@@ -1448,6 +1425,25 @@
         "David D. Wu",
         "Karl Töpperwien",
         "Matthias Ihme"
+      ],
+      "journal_id": "jsr",
+      "journal": "Journal of Spacecraft and Rockets",
+      "journal_short": "JSR",
+      "date": "2026-11-02",
+      "date_type": "published-online",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.2514/1.a36754",
+      "url": "https://doi.org/10.2514/1.a36754",
+      "title": "Assessment of Radiation Scattering by Dust in Mars Entry",
+      "authors": [
+        "Andrew Hinkle",
+        "Christopher Johnston",
+        "Kyle Thompson",
+        "Serhat Hosder"
       ],
       "journal_id": "jsr",
       "journal": "Journal of Spacecraft and Rockets",
