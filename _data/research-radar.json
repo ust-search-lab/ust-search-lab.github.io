@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-08T11:59:20+09:00",
+  "updated_at": "2026-12-09T09:07:05+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,46 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-08T11:59:20+09:00",
+      "last_success_at": "2026-12-09T09:07:05+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010275",
+          "url": "https://doi.org/10.2514/1.g010275",
+          "title": "Reachable Set Boundary Tracing in the Low-Thrust Three-Body Problem via Costate Continuation",
+          "authors": [
+            "Zachary K. Funke",
+            "Marcus J. Holzinger"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-08",
+          "date_type": "published-online",
+          "topics": [
+            "astrodynamics",
+            "control"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009973",
+          "url": "https://doi.org/10.2514/1.g009973",
+          "title": "Learning Linear Time-Varying Koopman Models for Constrained Nonlinear Optimal Control",
+          "authors": [
+            "Zhi Xu",
+            "Ran Dai"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-08",
+          "date_type": "published-online",
+          "topics": [
+            "astrodynamics",
+            "control",
+            "planetary"
+          ]
+        },
         {
           "doi": "10.2514/1.g010336",
           "url": "https://doi.org/10.2514/1.g010336",
@@ -209,53 +246,6 @@
             "planetary",
             "sail"
           ]
-        },
-        {
-          "doi": "10.2514/1.g009481",
-          "url": "https://doi.org/10.2514/1.g009481",
-          "title": "Deep-Learning-Based Optical Navigation Framework Using Direction of Motion Measurements",
-          "authors": [
-            "Anna Maria Gargiulo",
-            "Shyam Bhaskaran",
-            "Nicholas Bradley",
-            "Andrew T. Vaughan",
-            "Daniel P. Lubey",
-            "Declan M. Mages",
-            "Simone Andolfo",
-            "Maria Antonietta Marsella",
-            "Antonio Genova"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g009357",
-          "url": "https://doi.org/10.2514/1.g009357",
-          "title": "Successive Convexification for Passively Safe Spacecraft Rendezvous on Near-Rectilinear Halo Orbit",
-          "authors": [
-            "Purnanand Elango",
-            "Abraham P. Vinod",
-            "Kenji Kitamura",
-            "Behçet Açıkmeşe",
-            "Stefano Di Cairano",
-            "Avishai Weiss"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics",
-            "control",
-            "planetary"
-          ]
         }
       ]
     },
@@ -269,7 +259,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-08T11:59:20+09:00",
+      "last_success_at": "2026-12-09T09:07:05+09:00",
       "status": "ok",
       "items": [
         {
@@ -512,7 +502,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-08T11:59:20+09:00",
+      "last_success_at": "2026-12-09T09:07:05+09:00",
       "status": "ok",
       "items": [
         {
@@ -766,6 +756,43 @@
   "pinned": [],
   "items": [
     {
+      "doi": "10.2514/1.g010275",
+      "url": "https://doi.org/10.2514/1.g010275",
+      "title": "Reachable Set Boundary Tracing in the Low-Thrust Three-Body Problem via Costate Continuation",
+      "authors": [
+        "Zachary K. Funke",
+        "Marcus J. Holzinger"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-08",
+      "date_type": "published-online",
+      "topics": [
+        "astrodynamics",
+        "control"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009973",
+      "url": "https://doi.org/10.2514/1.g009973",
+      "title": "Learning Linear Time-Varying Koopman Models for Constrained Nonlinear Optimal Control",
+      "authors": [
+        "Zhi Xu",
+        "Ran Dai"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-08",
+      "date_type": "published-online",
+      "topics": [
+        "astrodynamics",
+        "control",
+        "planetary"
+      ]
+    },
+    {
       "doi": "10.2514/1.g010336",
       "url": "https://doi.org/10.2514/1.g010336",
       "title": "Formulation and Analysis of Targeting Modes for Optimal Aerocapture",
@@ -989,53 +1016,6 @@
       "topics": [
         "planetary",
         "sail"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g009481",
-      "url": "https://doi.org/10.2514/1.g009481",
-      "title": "Deep-Learning-Based Optical Navigation Framework Using Direction of Motion Measurements",
-      "authors": [
-        "Anna Maria Gargiulo",
-        "Shyam Bhaskaran",
-        "Nicholas Bradley",
-        "Andrew T. Vaughan",
-        "Daniel P. Lubey",
-        "Declan M. Mages",
-        "Simone Andolfo",
-        "Maria Antonietta Marsella",
-        "Antonio Genova"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g009357",
-      "url": "https://doi.org/10.2514/1.g009357",
-      "title": "Successive Convexification for Passively Safe Spacecraft Rendezvous on Near-Rectilinear Halo Orbit",
-      "authors": [
-        "Purnanand Elango",
-        "Abraham P. Vinod",
-        "Kenji Kitamura",
-        "Behçet Açıkmeşe",
-        "Stefano Di Cairano",
-        "Avishai Weiss"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics",
-        "control",
-        "planetary"
       ]
     },
     {
