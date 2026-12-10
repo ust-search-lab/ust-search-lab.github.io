@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-09T21:48:50+09:00",
+  "updated_at": "2026-12-10T13:11:15+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,31 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-09T21:48:50+09:00",
+      "last_success_at": "2026-12-10T13:11:15+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010070",
+          "url": "https://doi.org/10.2514/1.g010070",
+          "title": "Hierarchical Control Architecture for Optimal Guidance and Navigation of Satellite Swarms",
+          "authors": [
+            "Yasaman Pedari",
+            "Himadri Basu",
+            "Calum Buchanan",
+            "James Bagrow",
+            "Luis Duffaut Espinosa",
+            "Mads R. Almassalkhi",
+            "Hamid R. Ossareh"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-09",
+          "date_type": "published-online",
+          "topics": [
+            "control"
+          ]
+        },
         {
           "doi": "10.2514/1.g010275",
           "url": "https://doi.org/10.2514/1.g010275",
@@ -228,24 +250,6 @@
           "topics": [
             "planetary"
           ]
-        },
-        {
-          "doi": "10.2514/1.g009818",
-          "url": "https://doi.org/10.2514/1.g009818",
-          "title": "Artificial Frozen Orbits Around Small Bodies via Solar Sailing",
-          "authors": [
-            "Yuki Takao",
-            "Shota Kikuchi"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary",
-            "sail"
-          ]
         }
       ]
     },
@@ -259,9 +263,27 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-09T21:48:50+09:00",
+      "last_success_at": "2026-12-10T13:11:15+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.a36746",
+          "url": "https://doi.org/10.2514/1.a36746",
+          "title": "Subsonic and Transonic Aerodynamic Stability Characterization of the Dragonfly Aeroshell",
+          "authors": [
+            "D. Bruce Owens",
+            "Ian M. Giles"
+          ],
+          "journal_id": "jsr",
+          "journal": "Journal of Spacecraft and Rockets",
+          "journal_short": "JSR",
+          "date": "2026-12-09",
+          "date_type": "published-online",
+          "topics": [
+            "planetary",
+            "entry"
+          ]
+        },
         {
           "doi": "10.2514/1.a36876",
           "url": "https://doi.org/10.2514/1.a36876",
@@ -469,25 +491,6 @@
           "topics": [
             "planetary"
           ]
-        },
-        {
-          "doi": "10.2514/1.a36754",
-          "url": "https://doi.org/10.2514/1.a36754",
-          "title": "Assessment of Radiation Scattering by Dust in Mars Entry",
-          "authors": [
-            "Andrew Hinkle",
-            "Christopher Johnston",
-            "Kyle Thompson",
-            "Serhat Hosder"
-          ],
-          "journal_id": "jsr",
-          "journal": "Journal of Spacecraft and Rockets",
-          "journal_short": "JSR",
-          "date": "2026-11-02",
-          "date_type": "published-online",
-          "topics": [
-            "planetary"
-          ]
         }
       ]
     },
@@ -500,7 +503,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-09T21:48:50+09:00",
+      "last_success_at": "2026-12-10T13:11:15+09:00",
       "status": "ok",
       "items": [
         {
@@ -754,6 +757,46 @@
   "pinned": [],
   "items": [
     {
+      "doi": "10.2514/1.g010070",
+      "url": "https://doi.org/10.2514/1.g010070",
+      "title": "Hierarchical Control Architecture for Optimal Guidance and Navigation of Satellite Swarms",
+      "authors": [
+        "Yasaman Pedari",
+        "Himadri Basu",
+        "Calum Buchanan",
+        "James Bagrow",
+        "Luis Duffaut Espinosa",
+        "Mads R. Almassalkhi",
+        "Hamid R. Ossareh"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-09",
+      "date_type": "published-online",
+      "topics": [
+        "control"
+      ]
+    },
+    {
+      "doi": "10.2514/1.a36746",
+      "url": "https://doi.org/10.2514/1.a36746",
+      "title": "Subsonic and Transonic Aerodynamic Stability Characterization of the Dragonfly Aeroshell",
+      "authors": [
+        "D. Bruce Owens",
+        "Ian M. Giles"
+      ],
+      "journal_id": "jsr",
+      "journal": "Journal of Spacecraft and Rockets",
+      "journal_short": "JSR",
+      "date": "2026-12-09",
+      "date_type": "published-online",
+      "topics": [
+        "planetary",
+        "entry"
+      ]
+    },
+    {
       "doi": "10.2514/1.g010275",
       "url": "https://doi.org/10.2514/1.g010275",
       "title": "Reachable Set Boundary Tracing in the Low-Thrust Three-Body Problem via Costate Continuation",
@@ -996,24 +1039,6 @@
       "date_type": "published-print",
       "topics": [
         "planetary"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g009818",
-      "url": "https://doi.org/10.2514/1.g009818",
-      "title": "Artificial Frozen Orbits Around Small Bodies via Solar Sailing",
-      "authors": [
-        "Yuki Takao",
-        "Shota Kikuchi"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary",
-        "sail"
       ]
     },
     {
@@ -1425,25 +1450,6 @@
         "David D. Wu",
         "Karl Töpperwien",
         "Matthias Ihme"
-      ],
-      "journal_id": "jsr",
-      "journal": "Journal of Spacecraft and Rockets",
-      "journal_short": "JSR",
-      "date": "2026-11-02",
-      "date_type": "published-online",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.2514/1.a36754",
-      "url": "https://doi.org/10.2514/1.a36754",
-      "title": "Assessment of Radiation Scattering by Dust in Mars Entry",
-      "authors": [
-        "Andrew Hinkle",
-        "Christopher Johnston",
-        "Kyle Thompson",
-        "Serhat Hosder"
       ],
       "journal_id": "jsr",
       "journal": "Journal of Spacecraft and Rockets",
