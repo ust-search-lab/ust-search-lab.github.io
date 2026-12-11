@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T13:37:13+09:00",
+  "updated_at": "2026-12-11T15:48:55+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-10T13:37:13+09:00",
-      "last_success_at": "2026-12-10T13:37:13+09:00",
+      "last_retrieved_at": "2026-12-11T15:48:55+09:00",
+      "last_success_at": "2026-12-11T15:48:55+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,9 +117,23 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-10T13:37:13+09:00",
-      "last_success_at": "2026-12-10T13:37:13+09:00",
+      "last_retrieved_at": "2026-12-11T15:48:55+09:00",
+      "last_success_at": "2026-12-11T15:48:55+09:00",
       "items": [
+        {
+          "title": "국내 우주보험시장 활성화를 위해 민관 소통의 장 마련",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793176",
+          "date": "2026-12-10",
+          "source_id": "kasa",
+          "source": "KASA",
+          "region": "domestic",
+          "language": "ko",
+          "topics": [
+            "mission",
+            "satellites",
+            "demonstration"
+          ]
+        },
         {
           "title": "'제2우주센터 건립지' 관련, 우주청은 확정에 필요한 행정절차를 진행 중입니다.",
           "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792525",
@@ -256,18 +270,6 @@
           "topics": [
             "demonstration"
           ]
-        },
-        {
-          "title": "민간 위성기업 현장 맞춤형 '시스템엔지니어링 교육' 마쳐",
-          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789389",
-          "date": "2026-11-16",
-          "source_id": "kasa",
-          "source": "KASA",
-          "region": "domestic",
-          "language": "ko",
-          "topics": [
-            "mission"
-          ]
         }
       ]
     },
@@ -277,9 +279,33 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-10T13:37:13+09:00",
-      "last_success_at": "2026-12-10T13:37:13+09:00",
+      "last_retrieved_at": "2026-12-11T15:48:55+09:00",
+      "last_success_at": "2026-12-11T15:48:55+09:00",
       "items": [
+        {
+          "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+          "date": "2026-12-10",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "Replica Spacesuit at Embassy of Italy",
+          "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+          "date": "2026-12-10",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
         {
           "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
           "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
@@ -315,7 +341,8 @@
           "topics": [
             "mission",
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
@@ -328,7 +355,8 @@
           "topics": [
             "mission",
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
@@ -340,7 +368,8 @@
           "language": "en",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
@@ -397,32 +426,6 @@
         {
           "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
           "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
-          "date": "2026-12-08",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-          "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-          "date": "2026-12-08",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Perseverance Captures a Record-Breaking Drive",
-          "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
           "date": "2026-12-08",
           "source_id": "nasa",
           "source": "NASA",
@@ -570,9 +573,83 @@
       "name": "ESA",
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
-      "status": "stale",
+      "status": "partial",
+      "last_retrieved_at": "2026-12-11T15:48:55+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
+        {
+          "title": "Latest updates: BepiColombo's arrival at Mercury",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+          "date": "2026-12-10",
+          "source_id": "esa",
+          "source": "ESA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+          "date": "2026-12-10",
+          "source_id": "esa",
+          "source": "ESA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "BepiColombo orbiters to separate on 9–10 December",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+          "date": "2026-12-04",
+          "source_id": "esa",
+          "source": "ESA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "mission",
+            "exploration"
+          ]
+        },
+        {
+          "title": "10 winners welcome BepiColombo to Mercury",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/10-winners-welcome-bepicolombo-to-mercury",
+          "date": "2026-11-20",
+          "source_id": "esa",
+          "source": "ESA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "In the shadow of volcanic giants",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
+          "date": "2026-11-18",
+          "source_id": "esa",
+          "source": "ESA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "Prodex at 40: advancing European space science",
+          "url": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science",
+          "date": "2026-11-17",
+          "source_id": "esa",
+          "source": "ESA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "demonstration"
+          ]
+        },
         {
           "title": "First light: Hera resolves two asteroids instead of one",
           "url": "https://www.esa.int/Space_Safety/Hera/First_light_Hera_resolves_two_asteroids_instead_of_one",
@@ -585,6 +662,18 @@
             "exploration"
           ],
           "stale": true
+        },
+        {
+          "title": "Stars brewing in a nebulous cauldron",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/stars-brewing-in-a-nebulous-cauldron",
+          "date": "2026-10-22",
+          "source_id": "esa",
+          "source": "ESA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "satellites"
+          ]
         },
         {
           "title": "Help a lost lunar rover find its way in new ESA competition",
@@ -638,102 +727,6 @@
             "exploration"
           ],
           "stale": true
-        },
-        {
-          "title": "Earth today, Jupiter tomorrow: An insight into Juice’s recent Earth flyby",
-          "url": "https://www.esa.int/Enabling_Support/Operations/Earth_today_Jupiter_tomorrow_An_insight_into_Juice_s_recent_Earth_flyby",
-          "date": "2026-10-14",
-          "source_id": "esa",
-          "source": "ESA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission"
-          ],
-          "stale": true
-        },
-        {
-          "title": "Mars moon lander set to launch on 19 October",
-          "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_moon_lander_set_to_launch_on_19_October",
-          "date": "2026-10-13",
-          "source_id": "esa",
-          "source": "ESA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration",
-            "demonstration"
-          ],
-          "stale": true
-        },
-        {
-          "title": "Finding Hera’s way: Flight Dynamics team in action",
-          "url": "https://www.esa.int/Space_Safety/Hera/Finding_Hera_s_way_Flight_Dynamics_team_in_action",
-          "date": "2026-10-07",
-          "source_id": "esa",
-          "source": "ESA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
-            "exploration",
-            "demonstration"
-          ],
-          "stale": true
-        },
-        {
-          "title": "Finding Hera’s way: ESA’s Flight Dynamics team into action",
-          "url": "https://www.esa.int/Space_Safety/Hera/Finding_Hera_s_way_ESA_s_Flight_Dynamics_team_into_action",
-          "date": "2026-10-07",
-          "source_id": "esa",
-          "source": "ESA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
-            "exploration",
-            "demonstration"
-          ],
-          "stale": true
-        },
-        {
-          "title": "Braking news! Time for ESA’s Hera asteroid mission to go slow",
-          "url": "https://www.esa.int/Space_Safety/Hera/Braking_news!_Time_for_ESA_s_Hera_asteroid_mission_to_go_slow",
-          "date": "2026-10-07",
-          "source_id": "esa",
-          "source": "ESA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": true
-        },
-        {
-          "title": "Brake! Time for ESA’s Hera asteroid mission to go slow",
-          "url": "https://www.esa.int/Space_Safety/Hera/Brake!_Time_for_ESA_s_Hera_asteroid_mission_to_go_slow",
-          "date": "2026-10-07",
-          "source_id": "esa",
-          "source": "ESA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": true
-        },
-        {
-          "title": "Mars’s oddest cloud may be even odder than we thought",
-          "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_s_oddest_cloud_may_be_even_odder_than_we_thought",
-          "date": "2026-10-07",
-          "source_id": "esa",
-          "source": "ESA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": true
         }
       ]
     },
@@ -742,8 +735,7 @@
       "name": "JAXA",
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
-      "status": "ok",
-      "last_retrieved_at": "2026-12-10T13:37:13+09:00",
+      "status": "stale",
       "last_success_at": "2026-12-10T13:37:13+09:00",
       "items": [
         {
@@ -756,7 +748,8 @@
           "language": "en",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
@@ -768,7 +761,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Launch result of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle flight No.10",
@@ -781,7 +775,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Launch time of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle Flight No.10",
@@ -794,12 +789,75 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         }
       ]
     }
   ],
   "items": [
+    {
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "date": "2026-12-10",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "date": "2026-12-10",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "국내 우주보험시장 활성화를 위해 민관 소통의 장 마련",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793176",
+      "date": "2026-12-10",
+      "source_id": "kasa",
+      "source": "KASA",
+      "region": "domestic",
+      "language": "ko",
+      "topics": [
+        "mission",
+        "satellites",
+        "demonstration"
+      ]
+    },
+    {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "date": "2026-12-10",
+      "source_id": "esa",
+      "source": "ESA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "date": "2026-12-10",
+      "source_id": "esa",
+      "source": "ESA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
     {
       "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
@@ -835,7 +893,8 @@
       "topics": [
         "mission",
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
@@ -848,7 +907,8 @@
       "topics": [
         "mission",
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
@@ -860,7 +920,8 @@
       "language": "en",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
@@ -928,32 +989,6 @@
       "stale": false
     },
     {
-      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-      "date": "2026-12-08",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "Perseverance Captures a Record-Breaking Drive",
-      "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-      "date": "2026-12-08",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
       "title": "'제2우주센터 건립지' 관련, 우주청은 확정에 필요한 행정절차를 진행 중입니다.",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792525",
       "date": "2026-12-07",
@@ -978,6 +1013,19 @@
       ]
     },
     {
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "date": "2026-12-04",
+      "source_id": "esa",
+      "source": "ESA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "mission",
+        "exploration"
+      ]
+    },
+    {
       "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
       "url": "https://global.jaxa.jp/press/2026/12/20261203-1_e.html",
       "date": "2026-12-03",
@@ -987,7 +1035,8 @@
       "language": "en",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -1079,6 +1128,18 @@
       ]
     },
     {
+      "title": "10 winners welcome BepiColombo to Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/10-winners-welcome-bepicolombo-to-mercury",
+      "date": "2026-11-20",
+      "source_id": "esa",
+      "source": "ESA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
       "title": "누리호 5차 발사 결과 검토회의 개최",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789790",
       "date": "2026-11-18",
@@ -1103,15 +1164,27 @@
       ]
     },
     {
-      "title": "민간 위성기업 현장 맞춤형 '시스템엔지니어링 교육' 마쳐",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789389",
-      "date": "2026-11-16",
-      "source_id": "kasa",
-      "source": "KASA",
-      "region": "domestic",
-      "language": "ko",
+      "title": "In the shadow of volcanic giants",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
+      "date": "2026-11-18",
+      "source_id": "esa",
+      "source": "ESA",
+      "region": "international",
+      "language": "en",
       "topics": [
-        "mission"
+        "exploration"
+      ]
+    },
+    {
+      "title": "Prodex at 40: advancing European space science",
+      "url": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science",
+      "date": "2026-11-17",
+      "source_id": "esa",
+      "source": "ESA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "demonstration"
       ]
     },
     {
@@ -1180,6 +1253,18 @@
       ]
     },
     {
+      "title": "Stars brewing in a nebulous cauldron",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/stars-brewing-in-a-nebulous-cauldron",
+      "date": "2026-10-22",
+      "source_id": "esa",
+      "source": "ESA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "satellites"
+      ]
+    },
+    {
       "title": "Help a lost lunar rover find its way in new ESA competition",
       "url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Help_a_lost_lunar_rover_find_its_way_in_new_ESA_competition",
       "date": "2026-10-22",
@@ -1230,7 +1315,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "MMX lifts off to Mars’s moon Phobos",
@@ -1256,7 +1342,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "항우연, 누리호 단조립 치공구 대여... 체계종합기업 지원 본격화",
@@ -1294,7 +1381,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "NASA Satellites Observe Historic 2026 El Niño",
@@ -1306,19 +1394,6 @@
       "language": "en",
       "topics": [
         "satellites"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Earth today, Jupiter tomorrow: An insight into Juice’s recent Earth flyby",
-      "url": "https://www.esa.int/Enabling_Support/Operations/Earth_today_Jupiter_tomorrow_An_insight_into_Juice_s_recent_Earth_flyby",
-      "date": "2026-10-14",
-      "source_id": "esa",
-      "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission"
       ],
       "stale": true
     },
@@ -1347,20 +1422,6 @@
       "topics": [
         "demonstration"
       ]
-    },
-    {
-      "title": "Mars moon lander set to launch on 19 October",
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_moon_lander_set_to_launch_on_19_October",
-      "date": "2026-10-13",
-      "source_id": "esa",
-      "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration",
-        "demonstration"
-      ],
-      "stale": true
     },
     {
       "title": "초소형군집위성 양산기 5기 모두 초기 교신 성공",
@@ -1398,75 +1459,6 @@
       "topics": [
         "demonstration"
       ]
-    },
-    {
-      "title": "Finding Hera’s way: Flight Dynamics team in action",
-      "url": "https://www.esa.int/Space_Safety/Hera/Finding_Hera_s_way_Flight_Dynamics_team_in_action",
-      "date": "2026-10-07",
-      "source_id": "esa",
-      "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "exploration",
-        "demonstration"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Finding Hera’s way: ESA’s Flight Dynamics team into action",
-      "url": "https://www.esa.int/Space_Safety/Hera/Finding_Hera_s_way_ESA_s_Flight_Dynamics_team_into_action",
-      "date": "2026-10-07",
-      "source_id": "esa",
-      "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "exploration",
-        "demonstration"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Braking news! Time for ESA’s Hera asteroid mission to go slow",
-      "url": "https://www.esa.int/Space_Safety/Hera/Braking_news!_Time_for_ESA_s_Hera_asteroid_mission_to_go_slow",
-      "date": "2026-10-07",
-      "source_id": "esa",
-      "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Brake! Time for ESA’s Hera asteroid mission to go slow",
-      "url": "https://www.esa.int/Space_Safety/Hera/Brake!_Time_for_ESA_s_Hera_asteroid_mission_to_go_slow",
-      "date": "2026-10-07",
-      "source_id": "esa",
-      "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Mars’s oddest cloud may be even odder than we thought",
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_s_oddest_cloud_may_be_even_odder_than_we_thought",
-      "date": "2026-10-07",
-      "source_id": "esa",
-      "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": true
     },
     {
       "title": "NASA’s Curiosity Rover Catches Stunning Martian Dawn",
