@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-11T15:37:19+09:00",
+  "updated_at": "2026-12-12T15:34:19+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-11T15:37:19+09:00",
+      "last_success_at": "2026-12-12T15:34:19+09:00",
       "status": "ok",
       "items": [
         {
@@ -263,7 +263,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-11T15:37:19+09:00",
+      "last_success_at": "2026-12-12T15:34:19+09:00",
       "status": "ok",
       "items": [
         {
@@ -503,9 +503,27 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-11T15:37:19+09:00",
+      "last_success_at": "2026-12-12T15:34:19+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.1016/j.actaastro.2026.12.027",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.027",
+          "title": "End-of-life Disposal Dynamics Assessment for Lunar Distant Retrograde Orbits",
+          "authors": [
+            "Yongjie Chen",
+            "Yue Wang",
+            "Haichao Gui"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
         {
           "doi": "10.1016/j.actaastro.2026.12.017",
           "url": "https://doi.org/10.1016/j.actaastro.2026.12.017",
@@ -525,6 +543,26 @@
           ]
         },
         {
+          "doi": "10.1016/j.actaastro.2026.12.011",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.011",
+          "title": "Dynamical analysis of solar sail in the earth–moon bicircular four-body problem",
+          "authors": [
+            "Naveen K. Dhirwan",
+            "Saleem Yousuf",
+            "Badam S. Kushvah",
+            "Elbaz I. Abouelmagd"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary",
+            "sail"
+          ]
+        },
+        {
           "doi": "10.1016/j.actaastro.2026.12.008",
           "url": "https://doi.org/10.1016/j.actaastro.2026.12.008",
           "title": "A Cluster-Needle In-Situ Thermal Extraction Method for Lunar Water Ice Resources: Design and Validation",
@@ -537,6 +575,25 @@
             "Yinchao Wang",
             "Shengyuan Jiang",
             "Zongquan Deng"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.12.005",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.005",
+          "title": "Enabling independent European access to the lunar gateway NRHO: A round-trip architecture using a high-fidelity model",
+          "authors": [
+            "Marion Burnichon",
+            "Lorenzo Bucci",
+            "Carmine Giordano",
+            "Francesco Topputo"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
@@ -694,61 +751,6 @@
           "date_type": "published-print",
           "topics": [
             "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.046",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.046",
-          "title": "Reinforcement learning-based landing control of an asteroid-hopping rover",
-          "authors": [
-            "Tino Train",
-            "Sajjad Keshtkar",
-            "Hirohisa Kojima"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.041",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
-          "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
-          "authors": [
-            "Minduli C. Wijayatunga",
-            "Julian Guinane",
-            "Nathan D. Wallace",
-            "Xiaofeng Wu",
-            "Salah Sukkarieh"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.038",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.038",
-          "title": "A multivariate normal crossover method for pareto optimal cislunar space domain awareness constellations",
-          "authors": [
-            "Connor B. Segal",
-            "Kevin K. Schroeder"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
           ]
         }
       ]
@@ -1042,6 +1044,24 @@
       ]
     },
     {
+      "doi": "10.1016/j.actaastro.2026.12.027",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.027",
+      "title": "End-of-life Disposal Dynamics Assessment for Lunar Distant Retrograde Orbits",
+      "authors": [
+        "Yongjie Chen",
+        "Yue Wang",
+        "Haichao Gui"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
       "doi": "10.1016/j.actaastro.2026.12.017",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.017",
       "title": "Lunar Geopolymer Concrete for Extraterrestrial Construction: A Review of Mixture Composition, Mechanical Performance, and Printability",
@@ -1060,6 +1080,26 @@
       ]
     },
     {
+      "doi": "10.1016/j.actaastro.2026.12.011",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.011",
+      "title": "Dynamical analysis of solar sail in the earth–moon bicircular four-body problem",
+      "authors": [
+        "Naveen K. Dhirwan",
+        "Saleem Yousuf",
+        "Badam S. Kushvah",
+        "Elbaz I. Abouelmagd"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary",
+        "sail"
+      ]
+    },
+    {
       "doi": "10.1016/j.actaastro.2026.12.008",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.008",
       "title": "A Cluster-Needle In-Situ Thermal Extraction Method for Lunar Water Ice Resources: Design and Validation",
@@ -1072,6 +1112,25 @@
         "Yinchao Wang",
         "Shengyuan Jiang",
         "Zongquan Deng"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.12.005",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.005",
+      "title": "Enabling independent European access to the lunar gateway NRHO: A round-trip architecture using a high-fidelity model",
+      "authors": [
+        "Marion Burnichon",
+        "Lorenzo Bucci",
+        "Carmine Giordano",
+        "Francesco Topputo"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
@@ -1229,61 +1288,6 @@
       "date_type": "published-print",
       "topics": [
         "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.046",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.046",
-      "title": "Reinforcement learning-based landing control of an asteroid-hopping rover",
-      "authors": [
-        "Tino Train",
-        "Sajjad Keshtkar",
-        "Hirohisa Kojima"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.041",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
-      "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
-      "authors": [
-        "Minduli C. Wijayatunga",
-        "Julian Guinane",
-        "Nathan D. Wallace",
-        "Xiaofeng Wu",
-        "Salah Sukkarieh"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.038",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.038",
-      "title": "A multivariate normal crossover method for pareto optimal cislunar space domain awareness constellations",
-      "authors": [
-        "Connor B. Segal",
-        "Kevin K. Schroeder"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
       ]
     },
     {
