@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-12T15:34:19+09:00",
+  "updated_at": "2026-12-13T14:14:11+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,29 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-12T15:34:19+09:00",
+      "last_success_at": "2026-12-13T14:14:11+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010004",
+          "url": "https://doi.org/10.2514/1.g010004",
+          "title": "Hybrid Analytical–Numerical Computation of Invariant Surfaces and Torus-to-Torus Heteroclinics",
+          "authors": [
+            "Ruilong Li",
+            "Josep J. Masdemont",
+            "Zhanxia Zhu",
+            "Chen Gao"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-12",
+          "date_type": "published-online",
+          "topics": [
+            "astrodynamics",
+            "planetary"
+          ]
+        },
         {
           "doi": "10.2514/1.g010070",
           "url": "https://doi.org/10.2514/1.g010070",
@@ -232,24 +252,6 @@
             "astrodynamics",
             "planetary"
           ]
-        },
-        {
-          "doi": "10.2514/1.g009862",
-          "url": "https://doi.org/10.2514/1.g009862",
-          "title": "Enhanced Energy-Saving Capture via Short-Term Stays and Planetary Moon Flybys",
-          "authors": [
-            "Zhenyu Li",
-            "Xiangyu Li",
-            "Dong Qiao"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
         }
       ]
     },
@@ -263,7 +265,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-12T15:34:19+09:00",
+      "last_success_at": "2026-12-13T14:14:11+09:00",
       "status": "ok",
       "items": [
         {
@@ -503,9 +505,32 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-12T15:34:19+09:00",
+      "last_success_at": "2026-12-13T14:14:11+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.1016/j.actaastro.2026.12.029",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.029",
+          "title": "Non-Destructive Assessment of Strength and Failure Performance for LPBF Lunar Bricks: A Digital Cousin Approach",
+          "authors": [
+            "Xinyi Li",
+            "Yuyue Gao",
+            "Wei Yao",
+            "Jian Song",
+            "Bo Zhou",
+            "Cheng Zhou",
+            "Yan Zhou",
+            "Lieyun Ding"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
         {
           "doi": "10.1016/j.actaastro.2026.12.027",
           "url": "https://doi.org/10.1016/j.actaastro.2026.12.027",
@@ -532,6 +557,27 @@
             "Rayhan Md Faysal",
             "Scott T. Smith",
             "T. Tafsirojjaman"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.12.014",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.014",
+          "title": "Simulated ejecta dynamics and scattered-light brightness of the 2026 Falcon 9 upper stage lunar impact",
+          "authors": [
+            "William Jo",
+            "David B. Goldstein",
+            "Philip L. Varghese",
+            "Laurence M. Trafton",
+            "Jordan Steckloff",
+            "Arnaud Mahieux"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
@@ -711,53 +757,32 @@
           "topics": [
             "planetary"
           ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.052",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.052",
-          "title": "Order-adaptive differential algebra-based uncertainty propagation for distant retrograde orbits in cislunar space",
-          "authors": [
-            "Wenxuan Song",
-            "Tinglei Zhu",
-            "Zhipeng Shi",
-            "Yuhui Zhao",
-            "Xin Wang",
-            "Xin Liu",
-            "Roberto Armellin"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.051",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.051",
-          "title": "A data-driven machine learning model for predicting forces required for lunar regolith excavations",
-          "authors": [
-            "Shiva dhahini Srinivasan",
-            "Chathuranga Balasooriya Arachchilage",
-            "Lindsey Westover",
-            "Wei Victor Liu"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
         }
       ]
     }
   ],
   "pinned": [],
   "items": [
+    {
+      "doi": "10.2514/1.g010004",
+      "url": "https://doi.org/10.2514/1.g010004",
+      "title": "Hybrid Analytical–Numerical Computation of Invariant Surfaces and Torus-to-Torus Heteroclinics",
+      "authors": [
+        "Ruilong Li",
+        "Josep J. Masdemont",
+        "Zhanxia Zhu",
+        "Chen Gao"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-12",
+      "date_type": "published-online",
+      "topics": [
+        "astrodynamics",
+        "planetary"
+      ]
+    },
     {
       "doi": "10.2514/1.g010070",
       "url": "https://doi.org/10.2514/1.g010070",
@@ -1026,17 +1051,22 @@
       ]
     },
     {
-      "doi": "10.2514/1.g009862",
-      "url": "https://doi.org/10.2514/1.g009862",
-      "title": "Enhanced Energy-Saving Capture via Short-Term Stays and Planetary Moon Flybys",
+      "doi": "10.1016/j.actaastro.2026.12.029",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.029",
+      "title": "Non-Destructive Assessment of Strength and Failure Performance for LPBF Lunar Bricks: A Digital Cousin Approach",
       "authors": [
-        "Zhenyu Li",
-        "Xiangyu Li",
-        "Dong Qiao"
+        "Xinyi Li",
+        "Yuyue Gao",
+        "Wei Yao",
+        "Jian Song",
+        "Bo Zhou",
+        "Cheng Zhou",
+        "Yan Zhou",
+        "Lieyun Ding"
       ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
       "date": "2026-12",
       "date_type": "published-print",
       "topics": [
@@ -1069,6 +1099,27 @@
         "Rayhan Md Faysal",
         "Scott T. Smith",
         "T. Tafsirojjaman"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.12.014",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.014",
+      "title": "Simulated ejecta dynamics and scattered-light brightness of the 2026 Falcon 9 upper stage lunar impact",
+      "authors": [
+        "William Jo",
+        "David B. Goldstein",
+        "Philip L. Varghese",
+        "Laurence M. Trafton",
+        "Jordan Steckloff",
+        "Arnaud Mahieux"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
@@ -1239,47 +1290,6 @@
         "Emi Habuta",
         "Yoshiyuki Chiba",
         "Takeshi Kai"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.052",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.052",
-      "title": "Order-adaptive differential algebra-based uncertainty propagation for distant retrograde orbits in cislunar space",
-      "authors": [
-        "Wenxuan Song",
-        "Tinglei Zhu",
-        "Zhipeng Shi",
-        "Yuhui Zhao",
-        "Xin Wang",
-        "Xin Liu",
-        "Roberto Armellin"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.051",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.051",
-      "title": "A data-driven machine learning model for predicting forces required for lunar regolith excavations",
-      "authors": [
-        "Shiva dhahini Srinivasan",
-        "Chathuranga Balasooriya Arachchilage",
-        "Lindsey Westover",
-        "Wei Victor Liu"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
