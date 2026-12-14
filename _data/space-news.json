@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:22:55+09:00",
+  "updated_at": "2026-12-14T13:36:57+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-13T14:22:55+09:00",
-      "last_success_at": "2026-12-13T14:22:55+09:00",
+      "last_retrieved_at": "2026-12-14T13:36:57+09:00",
+      "last_success_at": "2026-12-14T13:36:57+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-13T14:22:55+09:00",
-      "last_success_at": "2026-12-13T14:22:55+09:00",
+      "last_retrieved_at": "2026-12-14T13:36:57+09:00",
+      "last_success_at": "2026-12-14T13:36:57+09:00",
       "items": [
         {
           "title": "국내 우주보험시장 활성화를 위해 민관 소통의 장 마련",
@@ -279,9 +279,21 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-13T14:22:55+09:00",
-      "last_success_at": "2026-12-13T14:22:55+09:00",
+      "last_retrieved_at": "2026-12-14T13:36:57+09:00",
+      "last_success_at": "2026-12-14T13:36:57+09:00",
       "items": [
+        {
+          "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+          "date": "2026-12-13",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
         {
           "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
           "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
@@ -416,19 +428,6 @@
         {
           "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
           "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-          "date": "2026-12-08",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-          "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
           "date": "2026-12-08",
           "source_id": "nasa",
           "source": "NASA",
@@ -577,7 +576,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-13T14:22:55+09:00",
+      "last_retrieved_at": "2026-12-14T13:36:57+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -739,8 +738,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-13T14:22:55+09:00",
-      "last_success_at": "2026-12-13T14:22:55+09:00",
+      "last_retrieved_at": "2026-12-14T13:36:57+09:00",
+      "last_success_at": "2026-12-14T13:36:57+09:00",
       "items": [
         {
           "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
@@ -796,6 +795,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "date": "2026-12-13",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
     {
       "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
       "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
@@ -968,19 +979,6 @@
     {
       "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
       "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-      "date": "2026-12-08",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-      "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
       "date": "2026-12-08",
       "source_id": "nasa",
       "source": "NASA",
