@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-14T13:24:48+09:00",
+  "updated_at": "2026-12-15T19:50:10+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,31 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-14T13:24:48+09:00",
+      "last_success_at": "2026-12-15T19:50:10+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010216",
+          "url": "https://doi.org/10.2514/1.g010216",
+          "title": "Pretrained Approximators for Low-Thrust Trajectory Cost and Reachability",
+          "authors": [
+            "Zhong Zhang",
+            "Giacomo Acciarini",
+            "Dario Izzo",
+            "Hexi Baoyin",
+            "Francesco Topputo"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-14",
+          "date_type": "published-online",
+          "topics": [
+            "astrodynamics",
+            "control",
+            "planetary"
+          ]
+        },
         {
           "doi": "10.2514/1.g010004",
           "url": "https://doi.org/10.2514/1.g010004",
@@ -233,25 +255,6 @@
           "topics": [
             "astrodynamics"
           ]
-        },
-        {
-          "doi": "10.2514/1.g009961",
-          "url": "https://doi.org/10.2514/1.g009961",
-          "title": "Analytical Optimality Criteria for Low-Energy Capture via the Weak Stability Boundary",
-          "authors": [
-            "Zhenyu Li",
-            "Dong Qiao",
-            "Xiangyu Li"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics",
-            "planetary"
-          ]
         }
       ]
     },
@@ -265,7 +268,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-14T13:24:48+09:00",
+      "last_success_at": "2026-12-15T19:50:10+09:00",
       "status": "ok",
       "items": [
         {
@@ -505,7 +508,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-14T13:24:48+09:00",
+      "last_success_at": "2026-12-15T19:50:10+09:00",
       "status": "ok",
       "items": [
         {
@@ -550,13 +553,12 @@
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.12.017",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.12.017",
-          "title": "Lunar Geopolymer Concrete for Extraterrestrial Construction: A Review of Mixture Composition, Mechanical Performance, and Printability",
+          "doi": "10.1016/j.actaastro.2026.12.024",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.024",
+          "title": "Reinforcement Learning-Enhanced Unscented Kalman Filtering for Reaction Wheel Actuator Fault Estimation in Satellite Attitude Control Systems",
           "authors": [
-            "Rayhan Md Faysal",
-            "Scott T. Smith",
-            "T. Tafsirojjaman"
+            "Kaustav Jyoti Borah",
+            "Krishna Dev Kumar"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
@@ -564,20 +566,17 @@
           "date": "2026-12",
           "date_type": "published-print",
           "topics": [
-            "planetary"
+            "control"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.12.014",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.12.014",
-          "title": "Simulated ejecta dynamics and scattered-light brightness of the 2026 Falcon 9 upper stage lunar impact",
+          "doi": "10.1016/j.actaastro.2026.12.017",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.017",
+          "title": "Lunar Geopolymer Concrete for Extraterrestrial Construction: A Review of Mixture Composition, Mechanical Performance, and Printability",
           "authors": [
-            "William Jo",
-            "David B. Goldstein",
-            "Philip L. Varghese",
-            "Laurence M. Trafton",
-            "Jordan Steckloff",
-            "Arnaud Mahieux"
+            "Rayhan Md Faysal",
+            "Scott T. Smith",
+            "T. Tafsirojjaman"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
@@ -651,6 +650,26 @@
           ]
         },
         {
+          "doi": "10.1016/j.actaastro.2026.12.004",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.004",
+          "title": "Station-keeping around Sun-Earth triangular libration points via Floquet mode approach",
+          "authors": [
+            "Changchun Long",
+            "Di Wu",
+            "Yuming Peng",
+            "Wei Wang",
+            "Shengping Gong"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics"
+          ]
+        },
+        {
           "doi": "10.1016/j.actaastro.2026.11.041",
           "url": "https://doi.org/10.1016/j.actaastro.2026.11.041",
           "title": "Exploring Space Resource Potentialities: Entrepreneurial Strategies for Sustainable Asteroid Mining and Extraction of Lunar Materials",
@@ -721,48 +740,34 @@
           "topics": [
             "astrodynamics"
           ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.056",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.056",
-          "title": "The concept study of the moon electric power system",
-          "authors": [
-            "Koichi Ijichi",
-            "Noriaki Oka",
-            "Hiroki Yanagawa",
-            "Osamu Kashimura",
-            "Atsushi Uchida",
-            "Koji Tanaka",
-            "Tomohiko Mitani",
-            "Kazuhiko Honjo",
-            "Ryo Ishikawa",
-            "Kosei Ishimura",
-            "Yoshiyuki Fujino",
-            "Kazuhisa Fujita",
-            "Kenji Itoh",
-            "Yoshihiro Kawakami",
-            "Yoji Ishikawa",
-            "Hiroshi Yamaguchi",
-            "Takunori Ishikawa",
-            "Akihito Ogawa",
-            "Emi Habuta",
-            "Yoshiyuki Chiba",
-            "Takeshi Kai"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
         }
       ]
     }
   ],
   "pinned": [],
   "items": [
+    {
+      "doi": "10.2514/1.g010216",
+      "url": "https://doi.org/10.2514/1.g010216",
+      "title": "Pretrained Approximators for Low-Thrust Trajectory Cost and Reachability",
+      "authors": [
+        "Zhong Zhang",
+        "Giacomo Acciarini",
+        "Dario Izzo",
+        "Hexi Baoyin",
+        "Francesco Topputo"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-14",
+      "date_type": "published-online",
+      "topics": [
+        "astrodynamics",
+        "control",
+        "planetary"
+      ]
+    },
     {
       "doi": "10.2514/1.g010004",
       "url": "https://doi.org/10.2514/1.g010004",
@@ -1032,25 +1037,6 @@
       ]
     },
     {
-      "doi": "10.2514/1.g009961",
-      "url": "https://doi.org/10.2514/1.g009961",
-      "title": "Analytical Optimality Criteria for Low-Energy Capture via the Weak Stability Boundary",
-      "authors": [
-        "Zhenyu Li",
-        "Dong Qiao",
-        "Xiangyu Li"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics",
-        "planetary"
-      ]
-    },
-    {
       "doi": "10.1016/j.actaastro.2026.12.029",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.029",
       "title": "Non-Destructive Assessment of Strength and Failure Performance for LPBF Lunar Bricks: A Digital Cousin Approach",
@@ -1092,13 +1078,12 @@
       ]
     },
     {
-      "doi": "10.1016/j.actaastro.2026.12.017",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.12.017",
-      "title": "Lunar Geopolymer Concrete for Extraterrestrial Construction: A Review of Mixture Composition, Mechanical Performance, and Printability",
+      "doi": "10.1016/j.actaastro.2026.12.024",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.024",
+      "title": "Reinforcement Learning-Enhanced Unscented Kalman Filtering for Reaction Wheel Actuator Fault Estimation in Satellite Attitude Control Systems",
       "authors": [
-        "Rayhan Md Faysal",
-        "Scott T. Smith",
-        "T. Tafsirojjaman"
+        "Kaustav Jyoti Borah",
+        "Krishna Dev Kumar"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
@@ -1106,20 +1091,17 @@
       "date": "2026-12",
       "date_type": "published-print",
       "topics": [
-        "planetary"
+        "control"
       ]
     },
     {
-      "doi": "10.1016/j.actaastro.2026.12.014",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.12.014",
-      "title": "Simulated ejecta dynamics and scattered-light brightness of the 2026 Falcon 9 upper stage lunar impact",
+      "doi": "10.1016/j.actaastro.2026.12.017",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.017",
+      "title": "Lunar Geopolymer Concrete for Extraterrestrial Construction: A Review of Mixture Composition, Mechanical Performance, and Printability",
       "authors": [
-        "William Jo",
-        "David B. Goldstein",
-        "Philip L. Varghese",
-        "Laurence M. Trafton",
-        "Jordan Steckloff",
-        "Arnaud Mahieux"
+        "Rayhan Md Faysal",
+        "Scott T. Smith",
+        "T. Tafsirojjaman"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
@@ -1193,6 +1175,26 @@
       ]
     },
     {
+      "doi": "10.1016/j.actaastro.2026.12.004",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.004",
+      "title": "Station-keeping around Sun-Earth triangular libration points via Floquet mode approach",
+      "authors": [
+        "Changchun Long",
+        "Di Wu",
+        "Yuming Peng",
+        "Wei Wang",
+        "Shengping Gong"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
       "doi": "10.1016/j.actaastro.2026.11.041",
       "url": "https://doi.org/10.1016/j.actaastro.2026.11.041",
       "title": "Exploring Space Resource Potentialities: Entrepreneurial Strategies for Sustainable Asteroid Mining and Extraction of Lunar Materials",
@@ -1262,42 +1264,6 @@
       "date_type": "published-print",
       "topics": [
         "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.056",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.056",
-      "title": "The concept study of the moon electric power system",
-      "authors": [
-        "Koichi Ijichi",
-        "Noriaki Oka",
-        "Hiroki Yanagawa",
-        "Osamu Kashimura",
-        "Atsushi Uchida",
-        "Koji Tanaka",
-        "Tomohiko Mitani",
-        "Kazuhiko Honjo",
-        "Ryo Ishikawa",
-        "Kosei Ishimura",
-        "Yoshiyuki Fujino",
-        "Kazuhisa Fujita",
-        "Kenji Itoh",
-        "Yoshihiro Kawakami",
-        "Yoji Ishikawa",
-        "Hiroshi Yamaguchi",
-        "Takunori Ishikawa",
-        "Akihito Ogawa",
-        "Emi Habuta",
-        "Yoshiyuki Chiba",
-        "Takeshi Kai"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
       ]
     },
     {
