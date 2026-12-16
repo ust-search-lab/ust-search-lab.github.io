@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:59:23+09:00",
+  "updated_at": "2026-12-16T15:47:45+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-15T19:59:23+09:00",
-      "last_success_at": "2026-12-15T19:59:23+09:00",
+      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
+      "last_success_at": "2026-12-16T15:47:45+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,9 +117,21 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-15T19:59:23+09:00",
-      "last_success_at": "2026-12-15T19:59:23+09:00",
+      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
+      "last_success_at": "2026-12-16T15:47:45+09:00",
       "items": [
+        {
+          "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794013",
+          "date": "2026-12-16",
+          "source_id": "kasa",
+          "source": "KASA",
+          "region": "domestic",
+          "language": "ko",
+          "topics": [
+            "demonstration"
+          ]
+        },
         {
           "title": "국내 우주보험시장 활성화를 위해 민관 소통의 장 마련",
           "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793176",
@@ -258,18 +270,6 @@
           "topics": [
             "demonstration"
           ]
-        },
-        {
-          "title": "우주 주권 시대 우주수송 역량 확대 필요성 토론회 개최",
-          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789768",
-          "date": "2026-11-18",
-          "source_id": "kasa",
-          "source": "KASA",
-          "region": "domestic",
-          "language": "ko",
-          "topics": [
-            "demonstration"
-          ]
         }
       ]
     },
@@ -279,9 +279,34 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-15T19:59:23+09:00",
-      "last_success_at": "2026-12-15T19:59:23+09:00",
+      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
+      "last_success_at": "2026-12-16T15:47:45+09:00",
       "items": [
+        {
+          "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+          "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+          "date": "2026-12-16",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "demonstration"
+          ]
+        },
+        {
+          "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+          "date": "2026-12-15",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "mission",
+            "control"
+          ]
+        },
         {
           "title": "Cyclones Spinning in Opposite Directions",
           "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
@@ -292,7 +317,8 @@
           "language": "en",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "NASA Data to Discovery Challenge",
@@ -304,7 +330,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
@@ -316,7 +343,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
@@ -406,33 +434,6 @@
           "region": "international",
           "language": "en",
           "topics": [
-            "satellites"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-          "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-          "date": "2026-12-09",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "NASA Selects First Vendors for Space Weather Constellation",
-          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-          "date": "2026-12-08",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
             "satellites"
           ],
           "stale": false
@@ -553,19 +554,6 @@
             "satellites"
           ],
           "stale": true
-        },
-        {
-          "title": "NASA Watches Earth’s Weight, Finds Center of Mass",
-          "url": "https://www.nasa.gov/science-research/earth-science/nasa-watches-earths-weight-finds-center-of-mass/",
-          "date": "2026-09-16",
-          "source_id": "jpl",
-          "source": "NASA/JPL",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "satellites"
-          ],
-          "stale": true
         }
       ]
     },
@@ -575,7 +563,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-15T19:59:23+09:00",
+      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -736,9 +724,22 @@
       "name": "JAXA",
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
-      "status": "stale",
-      "last_success_at": "2026-12-14T13:36:57+09:00",
+      "status": "ok",
+      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
+      "last_success_at": "2026-12-16T15:47:45+09:00",
       "items": [
+        {
+          "title": "Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
+          "url": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html",
+          "date": "2026-12-16",
+          "source_id": "jaxa",
+          "source": "JAXA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
         {
           "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
           "url": "https://global.jaxa.jp/press/2026/12/20261203-1_e.html",
@@ -749,8 +750,7 @@
           "language": "en",
           "topics": [
             "satellites"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
@@ -762,8 +762,7 @@
           "language": "en",
           "topics": [
             "exploration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Launch result of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle flight No.10",
@@ -776,8 +775,7 @@
           "topics": [
             "exploration",
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "Launch time of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle Flight No.10",
@@ -790,13 +788,61 @@
           "topics": [
             "exploration",
             "demonstration"
-          ],
-          "stale": true
+          ]
         }
       ]
     }
   ],
   "items": [
+    {
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "date": "2026-12-16",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "demonstration"
+      ]
+    },
+    {
+      "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794013",
+      "date": "2026-12-16",
+      "source_id": "kasa",
+      "source": "KASA",
+      "region": "domestic",
+      "language": "ko",
+      "topics": [
+        "demonstration"
+      ]
+    },
+    {
+      "title": "Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
+      "url": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html",
+      "date": "2026-12-16",
+      "source_id": "jaxa",
+      "source": "JAXA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "date": "2026-12-15",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "mission",
+        "control"
+      ]
+    },
     {
       "title": "Cyclones Spinning in Opposite Directions",
       "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
@@ -807,7 +853,8 @@
       "language": "en",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "NASA Data to Discovery Challenge",
@@ -819,7 +866,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
@@ -843,7 +891,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
@@ -976,33 +1025,6 @@
       "stale": false
     },
     {
-      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-      "date": "2026-12-09",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "date": "2026-12-08",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "satellites"
-      ],
-      "stale": false
-    },
-    {
       "title": "'제2우주센터 건립지' 관련, 우주청은 확정에 필요한 행정절차를 진행 중입니다.",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792525",
       "date": "2026-12-07",
@@ -1049,8 +1071,7 @@
       "language": "en",
       "topics": [
         "satellites"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -1156,18 +1177,6 @@
     {
       "title": "누리호 5차 발사 결과 검토회의 개최",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789790",
-      "date": "2026-11-18",
-      "source_id": "kasa",
-      "source": "KASA",
-      "region": "domestic",
-      "language": "ko",
-      "topics": [
-        "demonstration"
-      ]
-    },
-    {
-      "title": "우주 주권 시대 우주수송 역량 확대 필요성 토론회 개최",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789768",
       "date": "2026-11-18",
       "source_id": "kasa",
       "source": "KASA",
@@ -1330,8 +1339,7 @@
       "language": "en",
       "topics": [
         "exploration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "MMX lifts off to Mars’s moon Phobos",
@@ -1357,8 +1365,7 @@
       "topics": [
         "exploration",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "항우연, 누리호 단조립 치공구 대여... 체계종합기업 지원 본격화",
@@ -1383,8 +1390,7 @@
       "topics": [
         "exploration",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "NASA Satellites Observe Historic 2026 El Niño",
@@ -1503,19 +1509,6 @@
       "title": "US-India Satellite Captures Time-lapse Video of Volcanic Eruption",
       "url": "https://www.nasa.gov/missions/nisar/us-india-satellite-captures-time-lapse-video-of-volcanic-eruption/",
       "date": "2026-09-24",
-      "source_id": "jpl",
-      "source": "NASA/JPL",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "satellites"
-      ],
-      "stale": true
-    },
-    {
-      "title": "NASA Watches Earth’s Weight, Finds Center of Mass",
-      "url": "https://www.nasa.gov/science-research/earth-science/nasa-watches-earths-weight-finds-center-of-mass/",
-      "date": "2026-09-16",
       "source_id": "jpl",
       "source": "NASA/JPL",
       "region": "international",
