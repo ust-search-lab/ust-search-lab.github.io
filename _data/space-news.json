@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:47:45+09:00",
+  "updated_at": "2026-12-17T06:56:03+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
-      "last_success_at": "2026-12-16T15:47:45+09:00",
+      "last_retrieved_at": "2026-12-17T06:56:03+09:00",
+      "last_success_at": "2026-12-17T06:56:03+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
-      "last_success_at": "2026-12-16T15:47:45+09:00",
+      "last_retrieved_at": "2026-12-17T06:56:03+09:00",
+      "last_success_at": "2026-12-17T06:56:03+09:00",
       "items": [
         {
           "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
@@ -279,9 +279,22 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
-      "last_success_at": "2026-12-16T15:47:45+09:00",
+      "last_retrieved_at": "2026-12-17T06:56:03+09:00",
+      "last_success_at": "2026-12-17T06:56:03+09:00",
       "items": [
+        {
+          "title": "OSIRIS-APEX Sees Earth from a Distance",
+          "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+          "date": "2026-12-16",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "mission",
+            "satellites"
+          ]
+        },
         {
           "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
           "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
@@ -292,6 +305,30 @@
           "language": "en",
           "topics": [
             "demonstration"
+          ]
+        },
+        {
+          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+          "date": "2026-12-16",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "satellites"
+          ]
+        },
+        {
+          "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+          "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+          "date": "2026-12-16",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
           ]
         },
         {
@@ -394,47 +431,6 @@
           "language": "en",
           "topics": [
             "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-          "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-          "date": "2026-12-09",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-          "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-          "date": "2026-12-09",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-          "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-          "date": "2026-12-09",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "satellites"
           ],
           "stale": false
         }
@@ -563,7 +559,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
+      "last_retrieved_at": "2026-12-17T06:56:03+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -725,8 +721,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-16T15:47:45+09:00",
-      "last_success_at": "2026-12-16T15:47:45+09:00",
+      "last_retrieved_at": "2026-12-17T06:56:03+09:00",
+      "last_success_at": "2026-12-17T06:56:03+09:00",
       "items": [
         {
           "title": "Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
@@ -795,6 +791,19 @@
   ],
   "items": [
     {
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "date": "2026-12-16",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "mission",
+        "satellites"
+      ]
+    },
+    {
       "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
       "date": "2026-12-16",
@@ -816,6 +825,30 @@
       "language": "ko",
       "topics": [
         "demonstration"
+      ]
+    },
+    {
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "date": "2026-12-16",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "satellites"
+      ]
+    },
+    {
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "date": "2026-12-16",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
       ]
     },
     {
@@ -980,47 +1013,6 @@
       "language": "en",
       "topics": [
         "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-      "date": "2026-12-09",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-      "date": "2026-12-09",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-      "date": "2026-12-09",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "satellites"
       ],
       "stale": false
     },
