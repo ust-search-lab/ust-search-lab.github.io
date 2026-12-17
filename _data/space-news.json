@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:46:11+09:00",
+  "updated_at": "2026-12-18T03:39:19+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -8,8 +8,8 @@
       "name": "KARI",
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
-      "status": "ok",
-      "last_retrieved_at": "2026-12-17T16:46:11+09:00",
+      "status": "partial",
+      "last_retrieved_at": "2026-12-18T03:39:19+09:00",
       "last_success_at": "2026-12-17T16:46:11+09:00",
       "items": [
         {
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-17T16:46:11+09:00",
-      "last_success_at": "2026-12-17T16:46:11+09:00",
+      "last_retrieved_at": "2026-12-18T03:39:19+09:00",
+      "last_success_at": "2026-12-18T03:39:19+09:00",
       "items": [
         {
           "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
@@ -279,9 +279,33 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-17T16:46:11+09:00",
-      "last_success_at": "2026-12-17T16:46:11+09:00",
+      "last_retrieved_at": "2026-12-18T03:39:19+09:00",
+      "last_success_at": "2026-12-18T03:39:19+09:00",
       "items": [
+        {
+          "title": "Northern Coalsack Nebula",
+          "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+          "date": "2026-12-17",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "satellites"
+          ]
+        },
+        {
+          "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+          "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+          "date": "2026-12-17",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
         {
           "title": "OSIRIS-APEX Sees Earth from a Distance",
           "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
@@ -409,31 +433,6 @@
             "exploration"
           ],
           "stale": false
-        },
-        {
-          "title": "Replica Spacesuit at Embassy of Italy",
-          "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-          "date": "2026-12-10",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-          "date": "2026-12-09",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ]
         }
       ]
     },
@@ -560,7 +559,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-17T16:46:11+09:00",
+      "last_retrieved_at": "2026-12-18T03:39:19+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -796,6 +795,30 @@
   ],
   "items": [
     {
+      "title": "Northern Coalsack Nebula",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "date": "2026-12-17",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "satellites"
+      ]
+    },
+    {
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "date": "2026-12-17",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
       "title": "OSIRIS-APEX Sees Earth from a Distance",
       "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
       "date": "2026-12-16",
@@ -961,19 +984,6 @@
       "stale": false
     },
     {
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "date": "2026-12-10",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
       "title": "국내 우주보험시장 활성화를 위해 민관 소통의 장 마련",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793176",
       "date": "2026-12-10",
@@ -1005,18 +1015,6 @@
       "date": "2026-12-10",
       "source_id": "esa",
       "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ]
-    },
-    {
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "date": "2026-12-09",
-      "source_id": "nasa",
-      "source": "NASA",
       "region": "international",
       "language": "en",
       "topics": [
