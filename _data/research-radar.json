@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-17T06:46:01+09:00",
+  "updated_at": "2026-12-17T16:19:35+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,45 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-17T06:46:01+09:00",
+      "last_success_at": "2026-12-17T16:19:35+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010016",
+          "url": "https://doi.org/10.2514/1.g010016",
+          "title": "Numerically Robust Lunar Orbit and Clock Estimation Using Earth Navigation Satellite Signals",
+          "authors": [
+            "Keidai Iiyama",
+            "Grace Gao"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-16",
+          "date_type": "published-online",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.2514/1.g009822",
+          "url": "https://doi.org/10.2514/1.g009822",
+          "title": "Improved Directional State Transition Tensors for Accurate Aerocapture Performance Analysis",
+          "authors": [
+            "Grace E. Calkins",
+            "Jay W. McMahon",
+            "David C. Woffinden"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-16",
+          "date_type": "published-online",
+          "topics": [
+            "control",
+            "entry"
+          ]
+        },
         {
           "doi": "10.2514/1.g010216",
           "url": "https://doi.org/10.2514/1.g010216",
@@ -218,43 +254,6 @@
           "topics": [
             "control"
           ]
-        },
-        {
-          "doi": "10.2514/1.g010037",
-          "url": "https://doi.org/10.2514/1.g010037",
-          "title": "Orbital Maneuver Strategy for Multitarget Overflight with Field-of-View Capability",
-          "authors": [
-            "Yangyuxi Sun",
-            "Changxuan Wen",
-            "Zhengfan Zhu",
-            "Chen Zhang"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.2514/1.g010007",
-          "url": "https://doi.org/10.2514/1.g010007",
-          "title": "Areostationary Satellite Station Keeping via a Natural Motion Trajectory and Predictive Control",
-          "authors": [
-            "Nathan A. Gall",
-            "Robert D. Halverson",
-            "Ryan J. Caverly"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
         }
       ]
     },
@@ -268,7 +267,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-17T06:46:01+09:00",
+      "last_success_at": "2026-12-17T16:19:35+09:00",
       "status": "ok",
       "items": [
         {
@@ -508,7 +507,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-17T06:46:01+09:00",
+      "last_success_at": "2026-12-17T16:19:35+09:00",
       "status": "ok",
       "items": [
         {
@@ -762,6 +761,42 @@
   "pinned": [],
   "items": [
     {
+      "doi": "10.2514/1.g010016",
+      "url": "https://doi.org/10.2514/1.g010016",
+      "title": "Numerically Robust Lunar Orbit and Clock Estimation Using Earth Navigation Satellite Signals",
+      "authors": [
+        "Keidai Iiyama",
+        "Grace Gao"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-16",
+      "date_type": "published-online",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.2514/1.g009822",
+      "url": "https://doi.org/10.2514/1.g009822",
+      "title": "Improved Directional State Transition Tensors for Accurate Aerocapture Performance Analysis",
+      "authors": [
+        "Grace E. Calkins",
+        "Jay W. McMahon",
+        "David C. Woffinden"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-16",
+      "date_type": "published-online",
+      "topics": [
+        "control",
+        "entry"
+      ]
+    },
+    {
       "doi": "10.2514/1.g010216",
       "url": "https://doi.org/10.2514/1.g010216",
       "title": "Pretrained Approximators for Low-Thrust Trajectory Cost and Reachability",
@@ -1012,43 +1047,6 @@
       "date_type": "published-print",
       "topics": [
         "control"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g010037",
-      "url": "https://doi.org/10.2514/1.g010037",
-      "title": "Orbital Maneuver Strategy for Multitarget Overflight with Field-of-View Capability",
-      "authors": [
-        "Yangyuxi Sun",
-        "Changxuan Wen",
-        "Zhengfan Zhu",
-        "Chen Zhang"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g010007",
-      "url": "https://doi.org/10.2514/1.g010007",
-      "title": "Areostationary Satellite Station Keeping via a Natural Motion Trajectory and Predictive Control",
-      "authors": [
-        "Nathan A. Gall",
-        "Robert D. Halverson",
-        "Ryan J. Caverly"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
       ]
     },
     {
