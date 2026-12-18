@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:13:26+09:00",
+  "updated_at": "2026-12-19T03:23:46+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-18T16:13:26+09:00",
-      "last_success_at": "2026-12-18T16:13:26+09:00",
+      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
+      "last_success_at": "2026-12-19T03:23:46+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-18T16:13:26+09:00",
-      "last_success_at": "2026-12-18T16:13:26+09:00",
+      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
+      "last_success_at": "2026-12-19T03:23:46+09:00",
       "items": [
         {
           "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -280,9 +280,82 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-18T16:13:26+09:00",
-      "last_success_at": "2026-12-18T16:13:26+09:00",
+      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
+      "last_success_at": "2026-12-19T03:23:46+09:00",
       "items": [
+        {
+          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+          "date": "2026-12-18",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+          "date": "2026-12-18",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration",
+            "demonstration"
+          ]
+        },
+        {
+          "title": "LEAP: Legged Exploration Across the Plume",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+          "date": "2026-12-18",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+          "date": "2026-12-18",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+          "date": "2026-12-18",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "demonstration"
+          ]
+        },
+        {
+          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+          "date": "2026-12-18",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
         {
           "title": "Perseverance Update: The Martian Graffiti Artist",
           "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
@@ -294,7 +367,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
@@ -307,7 +381,8 @@
           "topics": [
             "mission",
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Northern Coalsack Nebula",
@@ -319,7 +394,8 @@
           "language": "en",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "NASA Updates Exploration Architecture to Align with Space Policy",
@@ -343,7 +419,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "OSIRIS-APEX Sees Earth from a Distance",
@@ -355,84 +432,6 @@
           "language": "en",
           "topics": [
             "mission",
-            "satellites"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-          "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-          "date": "2026-12-16",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "demonstration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-          "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-          "date": "2026-12-16",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "satellites"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-          "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-          "date": "2026-12-16",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-          "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-          "date": "2026-12-16",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ]
-        },
-        {
-          "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-          "date": "2026-12-15",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
-            "control"
-          ],
-          "stale": false
-        },
-        {
-          "title": "Cyclones Spinning in Opposite Directions",
-          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-          "date": "2026-12-14",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
             "satellites"
           ],
           "stale": false
@@ -562,7 +561,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-18T16:13:26+09:00",
+      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -724,8 +723,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-18T16:13:26+09:00",
-      "last_success_at": "2026-12-18T16:13:26+09:00",
+      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
+      "last_success_at": "2026-12-19T03:23:46+09:00",
       "items": [
         {
           "title": "Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
@@ -794,6 +793,67 @@
   ],
   "items": [
     {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "date": "2026-12-18",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "date": "2026-12-18",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration",
+        "demonstration"
+      ]
+    },
+    {
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "date": "2026-12-18",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "date": "2026-12-18",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "date": "2026-12-18",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "demonstration"
+      ]
+    },
+    {
       "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794445",
       "date": "2026-12-18",
@@ -819,6 +879,18 @@
       ]
     },
     {
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "date": "2026-12-18",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
       "title": "Perseverance Update: The Martian Graffiti Artist",
       "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
       "date": "2026-12-18",
@@ -829,7 +901,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
@@ -842,7 +915,8 @@
       "topics": [
         "mission",
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "Northern Coalsack Nebula",
@@ -854,7 +928,8 @@
       "language": "en",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "NASA Updates Exploration Architecture to Align with Space Policy",
@@ -878,7 +953,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "OSIRIS-APEX Sees Earth from a Distance",
@@ -895,19 +971,6 @@
       "stale": false
     },
     {
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-      "date": "2026-12-16",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "demonstration"
-      ],
-      "stale": false
-    },
-    {
       "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794013",
       "date": "2026-12-16",
@@ -917,44 +980,6 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ]
-    },
-    {
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "date": "2026-12-16",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "satellites"
-      ],
-      "stale": false
-    },
-    {
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-      "date": "2026-12-16",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "date": "2026-12-16",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
       ]
     },
     {
@@ -968,33 +993,6 @@
       "topics": [
         "exploration"
       ]
-    },
-    {
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-      "date": "2026-12-15",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "control"
-      ],
-      "stale": false
-    },
-    {
-      "title": "Cyclones Spinning in Opposite Directions",
-      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-      "date": "2026-12-14",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "satellites"
-      ],
-      "stale": false
     },
     {
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
