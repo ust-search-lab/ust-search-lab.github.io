@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:58:40+09:00",
+  "updated_at": "2026-12-20T02:54:58+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-19T15:58:40+09:00",
-      "last_success_at": "2026-12-19T15:58:40+09:00",
+      "last_retrieved_at": "2026-12-20T02:54:58+09:00",
+      "last_success_at": "2026-12-20T02:54:58+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -116,8 +116,9 @@
       "name": "KASA",
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
-      "status": "stale",
-      "last_success_at": "2026-12-19T03:23:46+09:00",
+      "status": "ok",
+      "last_retrieved_at": "2026-12-20T02:54:58+09:00",
+      "last_success_at": "2026-12-20T02:54:58+09:00",
       "items": [
         {
           "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -130,8 +131,7 @@
           "topics": [
             "mission",
             "exploration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "국내 기업의 한국형 위성항법시스템(KPS) 활용 장비·서비스 개발 지원",
@@ -143,8 +143,7 @@
           "language": "ko",
           "topics": [
             "satellites"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
@@ -156,8 +155,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "국내 우주보험시장 활성화를 위해 민관 소통의 장 마련",
@@ -171,8 +169,7 @@
             "mission",
             "satellites",
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "'제2우주센터 건립지' 관련, 우주청은 확정에 필요한 행정절차를 진행 중입니다.",
@@ -184,8 +181,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "차세대발사체의 심장, '80톤급 메탄 엔진' 개발 가속",
@@ -197,8 +193,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -212,8 +207,7 @@
             "mission",
             "satellites",
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "수자원 광역관측을 위한 차세대중형위성 5호 상세설계 점검",
@@ -225,8 +219,7 @@
           "language": "ko",
           "topics": [
             "satellites"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "누리호 1·2·3단 모사체 이송 점검 완료",
@@ -238,8 +231,7 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "우주물체 추락·충돌 재난 관리체계 강화를 위한 워크숍 개최",
@@ -252,8 +244,7 @@
           "topics": [
             "mission",
             "satellites"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "'지구 저궤도에서 심우주까지' 우주 광통신 워크숍 개최",
@@ -267,8 +258,7 @@
             "mission",
             "exploration",
             "communications"
-          ],
-          "stale": true
+          ]
         },
         {
           "title": "한반도 해양영역인식 역량 강화를 위한 초소형위성체계 활용 협력",
@@ -280,8 +270,7 @@
           "language": "ko",
           "topics": [
             "satellites"
-          ],
-          "stale": true
+          ]
         }
       ]
     },
@@ -291,8 +280,8 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-19T15:58:40+09:00",
-      "last_success_at": "2026-12-19T15:58:40+09:00",
+      "last_retrieved_at": "2026-12-20T02:54:58+09:00",
+      "last_success_at": "2026-12-20T02:54:58+09:00",
       "items": [
         {
           "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -575,7 +564,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-19T15:58:40+09:00",
+      "last_retrieved_at": "2026-12-20T02:54:58+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -736,8 +725,7 @@
       "name": "JAXA",
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
-      "status": "ok",
-      "last_retrieved_at": "2026-12-19T15:58:40+09:00",
+      "status": "stale",
       "last_success_at": "2026-12-19T15:58:40+09:00",
       "items": [
         {
@@ -750,7 +738,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
@@ -762,7 +751,8 @@
           "language": "en",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
@@ -774,7 +764,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Launch result of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle flight No.10",
@@ -787,7 +778,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Launch time of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle Flight No.10",
@@ -800,7 +792,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         }
       ]
     }
@@ -920,8 +913,7 @@
       "topics": [
         "mission",
         "exploration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "국내 기업의 한국형 위성항법시스템(KPS) 활용 장비·서비스 개발 지원",
@@ -933,8 +925,7 @@
       "language": "ko",
       "topics": [
         "satellites"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
@@ -999,8 +990,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
@@ -1012,7 +1002,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
@@ -1038,8 +1029,7 @@
         "mission",
         "satellites",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Latest updates: BepiColombo's arrival at Mercury",
@@ -1075,8 +1065,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "차세대발사체의 심장, '80톤급 메탄 엔진' 개발 가속",
@@ -1088,8 +1077,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "BepiColombo orbiters to separate on 9–10 December",
@@ -1114,7 +1102,8 @@
       "language": "en",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -1128,8 +1117,7 @@
         "mission",
         "satellites",
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "수자원 광역관측을 위한 차세대중형위성 5호 상세설계 점검",
@@ -1141,8 +1129,7 @@
       "language": "ko",
       "topics": [
         "satellites"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "누리호 1·2·3단 모사체 이송 점검 완료",
@@ -1154,8 +1141,7 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "우주물체 추락·충돌 재난 관리체계 강화를 위한 워크숍 개최",
@@ -1168,8 +1154,7 @@
       "topics": [
         "mission",
         "satellites"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "'지구 저궤도에서 심우주까지' 우주 광통신 워크숍 개최",
@@ -1183,8 +1168,7 @@
         "mission",
         "exploration",
         "communications"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "한반도 해양영역인식 역량 강화를 위한 초소형위성체계 활용 협력",
@@ -1196,8 +1180,7 @@
       "language": "ko",
       "topics": [
         "satellites"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "10 winners welcome BepiColombo to Mercury",
@@ -1364,7 +1347,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "MMX lifts off to Mars’s moon Phobos",
@@ -1390,7 +1374,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "항우연, 누리호 단조립 치공구 대여... 체계종합기업 지원 본격화",
@@ -1415,7 +1400,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "NASA Satellites Observe Historic 2026 El Niño",
