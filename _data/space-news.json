@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:23:46+09:00",
+  "updated_at": "2026-12-19T15:58:40+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
-      "last_success_at": "2026-12-19T03:23:46+09:00",
+      "last_retrieved_at": "2026-12-19T15:58:40+09:00",
+      "last_success_at": "2026-12-19T15:58:40+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -116,8 +116,7 @@
       "name": "KASA",
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
-      "status": "ok",
-      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
+      "status": "stale",
       "last_success_at": "2026-12-19T03:23:46+09:00",
       "items": [
         {
@@ -131,7 +130,8 @@
           "topics": [
             "mission",
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "국내 기업의 한국형 위성항법시스템(KPS) 활용 장비·서비스 개발 지원",
@@ -143,7 +143,8 @@
           "language": "ko",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
@@ -155,7 +156,8 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "국내 우주보험시장 활성화를 위해 민관 소통의 장 마련",
@@ -169,7 +171,8 @@
             "mission",
             "satellites",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "'제2우주센터 건립지' 관련, 우주청은 확정에 필요한 행정절차를 진행 중입니다.",
@@ -181,7 +184,8 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "차세대발사체의 심장, '80톤급 메탄 엔진' 개발 가속",
@@ -193,7 +197,8 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -207,7 +212,8 @@
             "mission",
             "satellites",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "수자원 광역관측을 위한 차세대중형위성 5호 상세설계 점검",
@@ -219,7 +225,8 @@
           "language": "ko",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "누리호 1·2·3단 모사체 이송 점검 완료",
@@ -231,7 +238,8 @@
           "language": "ko",
           "topics": [
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "우주물체 추락·충돌 재난 관리체계 강화를 위한 워크숍 개최",
@@ -244,7 +252,8 @@
           "topics": [
             "mission",
             "satellites"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "'지구 저궤도에서 심우주까지' 우주 광통신 워크숍 개최",
@@ -258,7 +267,8 @@
             "mission",
             "exploration",
             "communications"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "한반도 해양영역인식 역량 강화를 위한 초소형위성체계 활용 협력",
@@ -270,7 +280,8 @@
           "language": "ko",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": true
         }
       ]
     },
@@ -280,9 +291,21 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
-      "last_success_at": "2026-12-19T03:23:46+09:00",
+      "last_retrieved_at": "2026-12-19T15:58:40+09:00",
+      "last_success_at": "2026-12-19T15:58:40+09:00",
       "items": [
+        {
+          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "date": "2026-12-19",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "demonstration"
+          ]
+        },
         {
           "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
           "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
@@ -306,7 +329,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "LEAP: Legged Exploration Across the Plume",
@@ -318,7 +342,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
@@ -330,7 +355,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
@@ -342,6 +368,33 @@
           "language": "en",
           "topics": [
             "demonstration"
+          ],
+          "stale": false
+        },
+        {
+          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+          "date": "2026-12-18",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "mission",
+            "exploration",
+            "demonstration"
+          ]
+        },
+        {
+          "title": "NASA Takes Quantum Communications to Skies",
+          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+          "date": "2026-12-18",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "communications"
           ]
         },
         {
@@ -393,45 +446,6 @@
           "region": "international",
           "language": "en",
           "topics": [
-            "satellites"
-          ],
-          "stale": false
-        },
-        {
-          "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-          "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-          "date": "2026-12-17",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ]
-        },
-        {
-          "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-          "date": "2026-12-17",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": false
-        },
-        {
-          "title": "OSIRIS-APEX Sees Earth from a Distance",
-          "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-          "date": "2026-12-16",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
             "satellites"
           ],
           "stale": false
@@ -561,7 +575,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
+      "last_retrieved_at": "2026-12-19T15:58:40+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -723,8 +737,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-19T03:23:46+09:00",
-      "last_success_at": "2026-12-19T03:23:46+09:00",
+      "last_retrieved_at": "2026-12-19T15:58:40+09:00",
+      "last_success_at": "2026-12-19T15:58:40+09:00",
       "items": [
         {
           "title": "Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
@@ -793,6 +807,18 @@
   ],
   "items": [
     {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "date": "2026-12-19",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "demonstration"
+      ]
+    },
+    {
       "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
       "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
       "date": "2026-12-18",
@@ -815,7 +841,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "LEAP: Legged Exploration Across the Plume",
@@ -827,7 +854,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
@@ -839,7 +867,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
@@ -851,6 +880,33 @@
       "language": "en",
       "topics": [
         "demonstration"
+      ],
+      "stale": false
+    },
+    {
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "date": "2026-12-18",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "mission",
+        "exploration",
+        "demonstration"
+      ]
+    },
+    {
+      "title": "NASA Takes Quantum Communications to Skies",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "date": "2026-12-18",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "communications"
       ]
     },
     {
@@ -864,7 +920,8 @@
       "topics": [
         "mission",
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "국내 기업의 한국형 위성항법시스템(KPS) 활용 장비·서비스 개발 지원",
@@ -876,7 +933,8 @@
       "language": "ko",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
@@ -932,45 +990,6 @@
       "stale": false
     },
     {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "date": "2026-12-17",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ]
-    },
-    {
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "date": "2026-12-17",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": false
-    },
-    {
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "date": "2026-12-16",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "satellites"
-      ],
-      "stale": false
-    },
-    {
       "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794013",
       "date": "2026-12-16",
@@ -980,7 +999,8 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
@@ -1018,7 +1038,8 @@
         "mission",
         "satellites",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Latest updates: BepiColombo's arrival at Mercury",
@@ -1054,7 +1075,8 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "차세대발사체의 심장, '80톤급 메탄 엔진' 개발 가속",
@@ -1066,7 +1088,8 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "BepiColombo orbiters to separate on 9–10 December",
@@ -1105,7 +1128,8 @@
         "mission",
         "satellites",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "수자원 광역관측을 위한 차세대중형위성 5호 상세설계 점검",
@@ -1117,7 +1141,8 @@
       "language": "ko",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "누리호 1·2·3단 모사체 이송 점검 완료",
@@ -1129,7 +1154,8 @@
       "language": "ko",
       "topics": [
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "우주물체 추락·충돌 재난 관리체계 강화를 위한 워크숍 개최",
@@ -1142,7 +1168,8 @@
       "topics": [
         "mission",
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "'지구 저궤도에서 심우주까지' 우주 광통신 워크숍 개최",
@@ -1156,7 +1183,8 @@
         "mission",
         "exploration",
         "communications"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "한반도 해양영역인식 역량 강화를 위한 초소형위성체계 활용 협력",
@@ -1168,7 +1196,8 @@
       "language": "ko",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "10 winners welcome BepiColombo to Mercury",
