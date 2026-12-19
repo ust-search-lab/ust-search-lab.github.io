@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-19T03:08:34+09:00",
+  "updated_at": "2026-12-19T15:15:11+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-19T03:08:34+09:00",
+      "last_success_at": "2026-12-19T15:15:11+09:00",
       "status": "ok",
       "items": [
         {
@@ -267,7 +267,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-19T03:08:34+09:00",
+      "last_success_at": "2026-12-19T15:15:11+09:00",
       "status": "ok",
       "items": [
         {
@@ -507,9 +507,30 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-19T03:08:34+09:00",
+      "last_success_at": "2026-12-19T15:15:11+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.1016/j.actaastro.2026.12.053",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.053",
+          "title": "Contrasting Evolution Pathways of Lunar Regolith Simulant Geopolymers under Space Exposure",
+          "authors": [
+            "Zhaorong Zhang",
+            "Jiangshan Li",
+            "Huiyu Shao",
+            "Chenxi Dong",
+            "Baojian Zhan",
+            "Qiang Xue"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
         {
           "doi": "10.1016/j.actaastro.2026.12.052",
           "url": "https://doi.org/10.1016/j.actaastro.2026.12.052",
@@ -562,6 +583,26 @@
           "date_type": "published-print",
           "topics": [
             "astrodynamics"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.12.035",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.035",
+          "title": "Post-impact evolution of ejecta from near-Earth asteroids and its implications for the near-Earth space environment",
+          "authors": [
+            "Wenqi Guo",
+            "Keqi Ye",
+            "Zizhe Cai",
+            "Yusen Wang",
+            "Xiaodong Liu"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
           ]
         },
         {
@@ -684,64 +725,6 @@
             "Yongjie Chen",
             "Yue Wang",
             "Haichao Gui"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.056",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.056",
-          "title": "The concept study of the moon electric power system",
-          "authors": [
-            "Koichi Ijichi",
-            "Noriaki Oka",
-            "Hiroki Yanagawa",
-            "Osamu Kashimura",
-            "Atsushi Uchida",
-            "Koji Tanaka",
-            "Tomohiko Mitani",
-            "Kazuhiko Honjo",
-            "Ryo Ishikawa",
-            "Kosei Ishimura",
-            "Yoshiyuki Fujino",
-            "Kazuhisa Fujita",
-            "Kenji Itoh",
-            "Yoshihiro Kawakami",
-            "Yoji Ishikawa",
-            "Hiroshi Yamaguchi",
-            "Takunori Ishikawa",
-            "Akihito Ogawa",
-            "Emi Habuta",
-            "Yoshiyuki Chiba",
-            "Takeshi Kai"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.052",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.052",
-          "title": "Order-adaptive differential algebra-based uncertainty propagation for distant retrograde orbits in cislunar space",
-          "authors": [
-            "Wenxuan Song",
-            "Tinglei Zhu",
-            "Zhipeng Shi",
-            "Yuhui Zhao",
-            "Xin Wang",
-            "Xin Liu",
-            "Roberto Armellin"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
@@ -1047,6 +1030,27 @@
       ]
     },
     {
+      "doi": "10.1016/j.actaastro.2026.12.053",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.053",
+      "title": "Contrasting Evolution Pathways of Lunar Regolith Simulant Geopolymers under Space Exposure",
+      "authors": [
+        "Zhaorong Zhang",
+        "Jiangshan Li",
+        "Huiyu Shao",
+        "Chenxi Dong",
+        "Baojian Zhan",
+        "Qiang Xue"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
       "doi": "10.1016/j.actaastro.2026.12.052",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.052",
       "title": "The effects of team crafting on performance, strain and motivation among analog astronauts: a multilevel analysis within seven parallel Mars simulation missions",
@@ -1098,6 +1102,26 @@
       "date_type": "published-print",
       "topics": [
         "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.12.035",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.035",
+      "title": "Post-impact evolution of ejecta from near-Earth asteroids and its implications for the near-Earth space environment",
+      "authors": [
+        "Wenqi Guo",
+        "Keqi Ye",
+        "Zizhe Cai",
+        "Yusen Wang",
+        "Xiaodong Liu"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
       ]
     },
     {
@@ -1220,64 +1244,6 @@
         "Yongjie Chen",
         "Yue Wang",
         "Haichao Gui"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.056",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.056",
-      "title": "The concept study of the moon electric power system",
-      "authors": [
-        "Koichi Ijichi",
-        "Noriaki Oka",
-        "Hiroki Yanagawa",
-        "Osamu Kashimura",
-        "Atsushi Uchida",
-        "Koji Tanaka",
-        "Tomohiko Mitani",
-        "Kazuhiko Honjo",
-        "Ryo Ishikawa",
-        "Kosei Ishimura",
-        "Yoshiyuki Fujino",
-        "Kazuhisa Fujita",
-        "Kenji Itoh",
-        "Yoshihiro Kawakami",
-        "Yoji Ishikawa",
-        "Hiroshi Yamaguchi",
-        "Takunori Ishikawa",
-        "Akihito Ogawa",
-        "Emi Habuta",
-        "Yoshiyuki Chiba",
-        "Takeshi Kai"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.052",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.052",
-      "title": "Order-adaptive differential algebra-based uncertainty propagation for distant retrograde orbits in cislunar space",
-      "authors": [
-        "Wenxuan Song",
-        "Tinglei Zhu",
-        "Zhipeng Shi",
-        "Yuhui Zhao",
-        "Xin Wang",
-        "Xin Liu",
-        "Roberto Armellin"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
