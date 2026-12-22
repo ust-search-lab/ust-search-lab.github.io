@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-22T16:34:35+09:00",
+  "updated_at": "2026-12-23T04:55:46+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-22T16:34:35+09:00",
+      "last_success_at": "2026-12-23T04:55:46+09:00",
       "status": "ok",
       "items": [
         {
@@ -267,7 +267,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-22T16:34:35+09:00",
+      "last_success_at": "2026-12-23T04:55:46+09:00",
       "status": "ok",
       "items": [
         {
@@ -507,7 +507,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-22T16:34:35+09:00",
+      "last_success_at": "2026-12-23T04:55:46+09:00",
       "status": "ok",
       "items": [
         {
@@ -532,24 +532,6 @@
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.12.046",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.12.046",
-          "title": "Detection and Interval Estimation of Continuous Low-Thrust Maneuvers in GEO Using Dual-Timescale Wavelet–Machine Learning",
-          "authors": [
-            "Shilong Zhang",
-            "Guohua Kang",
-            "Junfeng Wu"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
           "doi": "10.1016/j.actaastro.2026.12.036",
           "url": "https://doi.org/10.1016/j.actaastro.2026.12.036",
           "title": "Surrogate-based design of low-thrust collision avoidance maneuvers under operational constraints",
@@ -567,26 +549,6 @@
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.12.035",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.12.035",
-          "title": "Post-impact evolution of ejecta from near-Earth asteroids and its implications for the near-Earth space environment",
-          "authors": [
-            "Wenqi Guo",
-            "Keqi Ye",
-            "Zizhe Cai",
-            "Yusen Wang",
-            "Xiaodong Liu"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
-        {
           "doi": "10.1016/j.actaastro.2026.12.024",
           "url": "https://doi.org/10.1016/j.actaastro.2026.12.024",
           "title": "Reinforcement Learning-Enhanced Unscented Kalman Filtering for Reaction Wheel Actuator Fault Estimation in Satellite Attitude Control Systems",
@@ -601,29 +563,6 @@
           "date_type": "published-print",
           "topics": [
             "control"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.12.008",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.12.008",
-          "title": "A Cluster-Needle In-Situ Thermal Extraction Method for Lunar Water Ice Resources: Design and Validation",
-          "authors": [
-            "Weiwei Zhang",
-            "Fulong Zhu",
-            "Lin Zu",
-            "Feng Wang",
-            "Yansheng Yin",
-            "Yinchao Wang",
-            "Shengyuan Jiang",
-            "Zongquan Deng"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
           ]
         },
         {
@@ -746,6 +685,63 @@
             "Xin Wang",
             "Xin Liu",
             "Roberto Armellin"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.051",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.051",
+          "title": "A data-driven machine learning model for predicting forces required for lunar regolith excavations",
+          "authors": [
+            "Shiva dhahini Srinivasan",
+            "Chathuranga Balasooriya Arachchilage",
+            "Lindsey Westover",
+            "Wei Victor Liu"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.046",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.046",
+          "title": "Reinforcement learning-based landing control of an asteroid-hopping rover",
+          "authors": [
+            "Tino Train",
+            "Sajjad Keshtkar",
+            "Hirohisa Kojima"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.041",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
+          "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
+          "authors": [
+            "Minduli C. Wijayatunga",
+            "Julian Guinane",
+            "Nathan D. Wallace",
+            "Xiaofeng Wu",
+            "Salah Sukkarieh"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
@@ -1072,24 +1068,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.actaastro.2026.12.046",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.12.046",
-      "title": "Detection and Interval Estimation of Continuous Low-Thrust Maneuvers in GEO Using Dual-Timescale Wavelet–Machine Learning",
-      "authors": [
-        "Shilong Zhang",
-        "Guohua Kang",
-        "Junfeng Wu"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
       "doi": "10.1016/j.actaastro.2026.12.036",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.036",
       "title": "Surrogate-based design of low-thrust collision avoidance maneuvers under operational constraints",
@@ -1107,26 +1085,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.actaastro.2026.12.035",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.12.035",
-      "title": "Post-impact evolution of ejecta from near-Earth asteroids and its implications for the near-Earth space environment",
-      "authors": [
-        "Wenqi Guo",
-        "Keqi Ye",
-        "Zizhe Cai",
-        "Yusen Wang",
-        "Xiaodong Liu"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
       "doi": "10.1016/j.actaastro.2026.12.024",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.024",
       "title": "Reinforcement Learning-Enhanced Unscented Kalman Filtering for Reaction Wheel Actuator Fault Estimation in Satellite Attitude Control Systems",
@@ -1141,29 +1099,6 @@
       "date_type": "published-print",
       "topics": [
         "control"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.12.008",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.12.008",
-      "title": "A Cluster-Needle In-Situ Thermal Extraction Method for Lunar Water Ice Resources: Design and Validation",
-      "authors": [
-        "Weiwei Zhang",
-        "Fulong Zhu",
-        "Lin Zu",
-        "Feng Wang",
-        "Yansheng Yin",
-        "Yinchao Wang",
-        "Shengyuan Jiang",
-        "Zongquan Deng"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
       ]
     },
     {
@@ -1286,6 +1221,63 @@
         "Xin Wang",
         "Xin Liu",
         "Roberto Armellin"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.051",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.051",
+      "title": "A data-driven machine learning model for predicting forces required for lunar regolith excavations",
+      "authors": [
+        "Shiva dhahini Srinivasan",
+        "Chathuranga Balasooriya Arachchilage",
+        "Lindsey Westover",
+        "Wei Victor Liu"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.046",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.046",
+      "title": "Reinforcement learning-based landing control of an asteroid-hopping rover",
+      "authors": [
+        "Tino Train",
+        "Sajjad Keshtkar",
+        "Hirohisa Kojima"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.041",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
+      "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
+      "authors": [
+        "Minduli C. Wijayatunga",
+        "Julian Guinane",
+        "Nathan D. Wallace",
+        "Xiaofeng Wu",
+        "Salah Sukkarieh"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
