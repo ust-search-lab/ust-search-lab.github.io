@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-23T16:16:57+09:00",
+  "updated_at": "2026-12-24T04:36:38+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-23T16:16:57+09:00",
+      "last_success_at": "2026-12-24T04:36:38+09:00",
       "status": "ok",
       "items": [
         {
@@ -282,7 +282,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-23T16:16:57+09:00",
+      "last_success_at": "2026-12-24T04:36:38+09:00",
       "status": "ok",
       "items": [
         {
@@ -522,7 +522,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-23T16:16:57+09:00",
+      "last_success_at": "2026-12-24T04:36:38+09:00",
       "status": "ok",
       "items": [
         {
@@ -544,23 +544,6 @@
           "date_type": "published-print",
           "topics": [
             "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.12.036",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.12.036",
-          "title": "Surrogate-based design of low-thrust collision avoidance maneuvers under operational constraints",
-          "authors": [
-            "Ingu Lee",
-            "Donghun Lee"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
           ]
         },
         {
@@ -757,6 +740,23 @@
             "Nathan D. Wallace",
             "Xiaofeng Wu",
             "Salah Sukkarieh"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.038",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.038",
+          "title": "A multivariate normal crossover method for pareto optimal cislunar space domain awareness constellations",
+          "authors": [
+            "Connor B. Segal",
+            "Kevin K. Schroeder"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
@@ -1098,23 +1098,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.actaastro.2026.12.036",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.12.036",
-      "title": "Surrogate-based design of low-thrust collision avoidance maneuvers under operational constraints",
-      "authors": [
-        "Ingu Lee",
-        "Donghun Lee"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
       "doi": "10.1016/j.actaastro.2026.12.024",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.024",
       "title": "Reinforcement Learning-Enhanced Unscented Kalman Filtering for Reaction Wheel Actuator Fault Estimation in Satellite Attitude Control Systems",
@@ -1308,6 +1291,23 @@
         "Nathan D. Wallace",
         "Xiaofeng Wu",
         "Salah Sukkarieh"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.038",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.038",
+      "title": "A multivariate normal crossover method for pareto optimal cislunar space domain awareness constellations",
+      "authors": [
+        "Connor B. Segal",
+        "Kevin K. Schroeder"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
