@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:01:40+09:00",
+  "updated_at": "2026-12-23T16:51:37+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-23T05:01:40+09:00",
-      "last_success_at": "2026-12-23T05:01:40+09:00",
+      "last_retrieved_at": "2026-12-23T16:51:37+09:00",
+      "last_success_at": "2026-12-23T16:51:37+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-23T05:01:40+09:00",
-      "last_success_at": "2026-12-23T05:01:40+09:00",
+      "last_retrieved_at": "2026-12-23T16:51:37+09:00",
+      "last_success_at": "2026-12-23T16:51:37+09:00",
       "items": [
         {
           "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -279,10 +279,47 @@
       "name": "NASA",
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
-      "status": "partial",
-      "last_retrieved_at": "2026-12-23T05:01:40+09:00",
-      "last_success_at": "2026-12-21T16:54:40+09:00",
+      "status": "ok",
+      "last_retrieved_at": "2026-12-23T16:51:37+09:00",
+      "last_success_at": "2026-12-23T16:51:37+09:00",
       "items": [
+        {
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+          "date": "2026-12-22",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "date": "2026-12-22",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "Space Out in the Large Magellanic Cloud",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+          "date": "2026-12-22",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration",
+            "satellites"
+          ]
+        },
         {
           "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
           "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
@@ -308,6 +345,31 @@
           ]
         },
         {
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "date": "2026-12-21",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "mission",
+            "exploration"
+          ]
+        },
+        {
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "date": "2026-12-21",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
           "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
           "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
           "date": "2026-12-19",
@@ -318,7 +380,7 @@
           "topics": [
             "demonstration"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
@@ -344,7 +406,7 @@
             "exploration",
             "demonstration"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "LEAP: Legged Exploration Across the Plume",
@@ -357,7 +419,7 @@
           "topics": [
             "exploration"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
@@ -370,74 +432,7 @@
           "topics": [
             "exploration"
           ],
-          "stale": true
-        },
-        {
-          "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-          "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
-          "date": "2026-12-18",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "demonstration"
-          ],
-          "stale": true
-        },
-        {
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-          "date": "2026-12-18",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "mission",
-            "exploration",
-            "demonstration"
-          ]
-        },
-        {
-          "title": "NASA Takes Quantum Communications to Skies",
-          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-          "date": "2026-12-18",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "communications"
-          ],
-          "stale": true
-        },
-        {
-          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-          "date": "2026-12-18",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": true
-        },
-        {
-          "title": "Perseverance Update: The Martian Graffiti Artist",
-          "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-          "date": "2026-12-18",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration",
-            "demonstration"
-          ],
-          "stale": true
+          "stale": false
         }
       ]
     },
@@ -564,7 +559,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-23T05:01:40+09:00",
+      "last_retrieved_at": "2026-12-23T16:51:37+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -828,6 +823,43 @@
   ],
   "items": [
     {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "date": "2026-12-22",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "date": "2026-12-22",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "date": "2026-12-22",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration",
+        "satellites"
+      ]
+    },
+    {
       "title": "Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
       "url": "https://global.jaxa.jp/press/2026/12/20261222-1_e.html",
       "date": "2026-12-22",
@@ -866,6 +898,31 @@
       ]
     },
     {
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "date": "2026-12-21",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "mission",
+        "exploration"
+      ]
+    },
+    {
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "date": "2026-12-21",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
       "title": "Scientific Findings from the Smart Lander for Investigating Moon (SLIM) Published in Science and Science Advances (Japanese Only)",
       "url": "https://global.jaxa.jp/press/2026/12/20261221-1_e.html",
       "date": "2026-12-21",
@@ -890,7 +947,7 @@
       "topics": [
         "demonstration"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
@@ -916,7 +973,7 @@
         "exploration",
         "demonstration"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "LEAP: Legged Exploration Across the Plume",
@@ -929,7 +986,7 @@
       "topics": [
         "exploration"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
@@ -942,47 +999,7 @@
       "topics": [
         "exploration"
       ],
-      "stale": true
-    },
-    {
-      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
-      "date": "2026-12-18",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "demonstration"
-      ],
-      "stale": true
-    },
-    {
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "date": "2026-12-18",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "mission",
-        "exploration",
-        "demonstration"
-      ]
-    },
-    {
-      "title": "NASA Takes Quantum Communications to Skies",
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "date": "2026-12-18",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "communications"
-      ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -1008,33 +1025,6 @@
       "topics": [
         "satellites"
       ]
-    },
-    {
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "date": "2026-12-18",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-      "date": "2026-12-18",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration",
-        "demonstration"
-      ],
-      "stale": true
     },
     {
       "title": "우주를 향한 또 한번의 도약, 제1회 대한민국 우주수송 컨퍼런스 개최",
