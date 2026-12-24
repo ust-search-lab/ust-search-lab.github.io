@@ -183,8 +183,8 @@ applications:
   - id: cubesat
     tier: expansion
     ko:
-      title: 큐브샛 개발과 우주실증
-      summary: 임무설계부터 지상시험과 궤도상 운용까지의 개발 과정을 다루며 큐브샛을 통한 기술 검증 방법을 연구합니다.
+      title: 초소형위성 개발과 우주실증
+      summary: 임무설계부터 지상시험과 궤도상 운용까지의 개발 과정을 다루며 초소형위성을 통한 기술 검증 방법을 연구합니다.
     en:
       title: CubeSat development and in-space demonstration
       summary: We study CubeSat technology demonstration methods across the development process, from mission design and ground testing to in-orbit operations.

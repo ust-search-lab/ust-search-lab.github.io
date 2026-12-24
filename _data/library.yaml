@@ -40,7 +40,7 @@ items:
       ko: "우주임무 시스템공학 안내서"
       en: "NASA Systems Engineering Handbook"
     description:
-      ko: "임무 목표를 요구조건과 설계로 구체화하고 제품 구현과 검증으로 연결하는 NASA의 시스템공학 안내서입니다. 임무 아키텍처와 큐브샛 개념설계의 공통 참고자료로 권합니다. 영문 웹과 PDF 제공."
+      ko: "임무 목표를 요구조건과 설계로 구체화하고 제품 구현과 검증으로 연결하는 NASA의 시스템공학 안내서입니다. 임무 아키텍처와 초소형위성 개념설계의 공통 참고자료로 권합니다. 영문 웹과 PDF 제공."
       en: "NASA's guide to translating mission goals into requirements and designs, followed by product realization and verification. Recommended for mission architecture and CubeSat concept design. Available online and as a PDF in English."
     category: lecture
     updated: "2026-10-16"
@@ -74,7 +74,7 @@ items:
       ko: "소형위성 시스템 기술자료 (2026)"
       en: "State-of-the-Art of Small Spacecraft Technology (2026)"
     description:
-      ko: "전력, 추진, 유도항법제어, 열, 통신과 운용 등 소형위성 기술 현황과 설계 고려사항을 정리한 NASA의 2026년 보고서입니다. 큐브샛과 우주실증 임무의 시스템 구성 비교에 권합니다. 영문 웹과 PDF 제공."
+      ko: "전력, 추진, 유도항법제어, 열, 통신과 운용 등 소형위성 기술 현황과 설계 고려사항을 정리한 NASA의 2026년 보고서입니다. 초소형위성과 우주실증 임무의 시스템 구성 비교에 권합니다. 영문 웹과 PDF 제공."
       en: "NASA's 2026 report on small spacecraft technologies and design considerations, including power, propulsion, guidance, navigation and control, thermal systems, communications, and operations. Useful for CubeSat and technology demonstration trade studies. Online and PDF versions in English."
     category: research
     updated: "2026-10-16"

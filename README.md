@@ -162,7 +162,8 @@ application topics in the same order across both languages, with constellation
 design under Earth-Orbit Mission Design.
 
 In current Korean research copy, use `궤도·궤적`, `지구궤도`, `궤도해석`,
-`궤도삽입`, and `우주임무 설계` consistently. Preserve official titles and
+`궤도삽입`, and `우주임무 설계` consistently. Write CubeSat as `초소형위성` in Korean
+copy, and `CubeSat` on English pages. Preserve official titles and
 historical source wording. About, Research, and For Students describe research
 linked to national R&D programs, with participation scope and responsibilities
 determined by research topics and project schedules; keep this principle
