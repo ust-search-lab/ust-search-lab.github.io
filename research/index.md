@@ -80,7 +80,7 @@ SEARCH Lab은 우주비행역학과 동역학계 이론을 바탕으로 지구�
 
 관련 논문:
 
-- Jae-ik Park, Jeongheum Im, Choon Woo Lee, "[Mass-Penalty-Based Altitude Selection for Orbital Data Centers]({{ '/publications/' | relative_url }})," *Journal of Astronomy and Space Sciences*, 게재 승인 (2026).
+- Jae-ik Park, Jeongheum Im, Choon Woo Lee, "[Mass-Penalty-Based Altitude Selection for Orbital Data Centers](https://doi.org/10.5140/JASS.2026.43.4.227)," *Journal of Astronomy and Space Sciences* (2026).
 
 {% include section.html %}
 
@@ -275,7 +275,7 @@ SEARCH Lab은 화성, 소행성, 태양 극궤도 등 여러 목적지로 가는
 
 관련 논문:
 
-- Jae-ik Park, "[Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models]({{ '/publications/' | relative_url }})," *Optical and Quantum Electronics*, 게재 승인 (2026).
+- Jae-ik Park, "[Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models]({{ '/publications/' | relative_url }})," *Optical and Quantum Electronics*, 심사 중.
 
 {% include section.html %}
 

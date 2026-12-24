@@ -3,21 +3,6 @@
 # only; they do not independently verify acceptance of these manuscripts.
 # Do not use acceptance dates as publication dates or publication years.
 ---
-- id: accepted:mars-earth-optical-downlink-receiver-model-sensitivity
-  title: 'Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models'
-  authors:
-    - Jae-ik Park
-  category: journal
-  status: accepted
-  accepted_date: '2026-11-18'
-  scope: international
-  indexing: SCIE
-  details: Optical and Quantum Electronics
-  journal_source: https://link.springer.com/journal/11082
-  source: Owner-provided acceptance information, 2026-11-25
-  citation: 'Jae-ik Park. Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models. Optical and Quantum Electronics. Accepted 2026-11-18; awaiting publication.'
-  search: 박재익 OQE Optical and Quantum Electronics 화성 지구 광통신 M-PPM APD 게재 승인 출판 대기 accepted awaiting publication
-
 - id: accepted:mars-edl-integrated-simulation-systems-design
   title: An Integrated Simulation-Based Systems Design Procedure for Mars Entry, Descent, and Landing Technology Development
   title_aliases:
@@ -87,11 +72,17 @@
     - Jeongheum Im
     - Choon Woo Lee
   category: journal
-  status: accepted
+  status: published
   accepted_date: '2026-09-28'
+  date: '2026-12-15'
+  year: 2026
   scope: domestic
-  details: Journal of Astronomy and Space Sciences (JASS)
+  doi: 10.5140/jass.2026.43.4.227
+  link: https://doi.org/10.5140/JASS.2026.43.4.227
+  details: Journal of Astronomy and Space Sciences (JASS), 43(4), 227-243
   journal_source: https://www.janss.kr/main/
   source: Owner-provided acceptance information, 2026-10-03
-  citation: Jae-ik Park, Jeongheum Im, Choon Woo Lee. Mass-Penalty-Based Altitude Selection for Orbital Data Centers. Journal of Astronomy and Space Sciences. Accepted 2026-09-28; awaiting publication.
-  search: 박재익 임정흠 이춘우 JASS 게재 승인 출판 대기 accepted awaiting publication
+  verification_source: https://www.janss.kr/archive/view_article?pid=jass-43-4-227
+  note: 게재지 공식 논문 페이지에서 권호, 쪽수, DOI, 온라인 출판일을 확인했습니다 (2026-12-24).
+  citation: Jae-ik Park, Jeongheum Im, Choon Woo Lee. Mass-Penalty-Based Altitude Selection for Orbital Data Centers. Journal of Astronomy and Space Sciences, 43(4), 227-243, 2026.
+  search: 박재익 임정흠 이춘우 JASS 우주데이터센터 궤도 고도
