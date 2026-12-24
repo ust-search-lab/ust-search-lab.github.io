@@ -37,12 +37,12 @@
 
 <div class="home-section-heading">
   <div>
-    <p class="home-eyebrow">{{ home_copy.methods_eyebrow | escape }}</p>
-    <h2 id="research-methods">{{ home_copy.methods_title }}</h2>
+    <p class="home-eyebrow">{{ home_copy.areas_eyebrow | escape }}</p>
+    <h2 id="research-core">{{ home_copy.areas_title }}</h2>
   </div>
 </div>
 <div class="home-method-grid">
-  {% for method in research_topics.methods %}
+  {% for method in research_topics.areas %}
     {% assign method_copy = method[home_lang] %}
     {% assign method_url = home_copy.research_path | append: '#' | append: method.id %}
     <a class="home-method" href="{{ method_url | relative_url }}">
@@ -76,6 +76,7 @@
         <figcaption class="home-photo-credit">{{ photo_copy.caption }} · <a href="{{ topic_photo.source | escape }}">{{ photo_copy.credit | default: topic_photo.credit | escape }}</a></figcaption>
       </figure>
       <div class="home-topic-copy">
+        <p class="home-topic-tier">{{ home_copy.tiers[topic.tier] }}</p>
         <h3><a href="{{ topic_url | relative_url }}">{{ topic_copy.title }}</a></h3>
         <a class="home-topic-link" href="{{ topic_url | relative_url }}">{{ home_copy.topic_link }} <span aria-hidden="true">↗</span></a>
       </div>

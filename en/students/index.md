@@ -18,7 +18,7 @@ An overview of foundational study, the research process, and goals for each degr
 
 ## Research goals and supervision
 
-SEARCH Lab guides students in defining and solving space mission design problems independently. Students begin with theory and practical analysis, then compare designs against mission requirements and assess their feasibility.
+SEARCH Lab guides students in independently defining and solving design problems for exploration missions to the Moon, Mars, and deep space. Students begin with theory and practical analysis, then compare designs against mission requirements and assess their feasibility. We aim to develop researchers who deepen their own expertise while understanding the requirements and constraints of other fields and solving problems together.
 
 ## Foundational study and practical analysis
 
@@ -28,17 +28,27 @@ Students begin with theory and analytical methods suited to their background and
 - **{{ method.en.title }}**: {{ method.en.study }}
 {% endfor %}
 
-Students use Python, MATLAB, STK, and GMAT as appropriate to the problem. They learn numerical integration and write analysis and simulation code, working through problems in orbit propagation, orbital transfers, communications visibility, trajectory optimization, and control simulation. They check both their results and the assumptions behind their models.
+Students use Python, MATLAB, STK, and GMAT as appropriate to the problem. They learn numerical integration and write analysis and simulation code, working through problems in orbit propagation, orbital transfers, communications visibility, trajectory optimization, and control simulation. We value the ability to judge whether the physical models and assumptions are appropriate, whether the results can be trusted, and what they mean for an actual space mission.
 
 ## Choosing and developing a research topic
 
 Students choose a topic with their advisor, considering their interests, preparation, the lab's research direction, and available projects. They draw on the lab's [core theories and methods]({{ '/en/research/' | relative_url }}#methods) to identify research questions in the areas below.
 
-{% for topic in site.data.research-topics.applications -%}
-- [{{ topic.en.title }}]({{ '/en/research/' | relative_url }}#{{ topic.id }})
+**Main research areas**
+
+{% for area in site.data.research-topics.areas -%}
+- [{{ area.en.title }}]({{ '/en/research/' | relative_url }}#{{ area.id }})
 {% endfor %}
 
-For example, a project might compare coverage and revisit intervals for different satellite counts and constellation configurations, or evaluate contact opportunities and data return for deep-space optical communications.
+**Expanding and related research**
+
+{% for topic in site.data.research-topics.applications -%}
+{% unless topic.tier == 'core' -%}
+- [{{ topic.en.title }}]({{ '/en/research/' | relative_url }}#{{ topic.id }})
+{% endunless -%}
+{% endfor %}
+
+For example, a project might compare how a lunar orbiter's flight path changes propellant use and the mission schedule, or analyze how uncertainty in the Martian atmosphere affects entry trajectories and landing accuracy. It might also compare coverage and revisit intervals for different satellite counts and constellation configurations, or evaluate contact opportunities and data return for deep-space optical communications.
 
 In [attitude dynamics and control]({{ '/en/research/' | relative_url }}#attitude-dynamics-control), a project might examine how solar-sail attitude errors affect trajectory tracking. In [AI and machine learning applications]({{ '/en/research/' | relative_url }}#ai-machine-learning), it might compare the accuracy and computation time of learning-based control and conventional optimal control.
 

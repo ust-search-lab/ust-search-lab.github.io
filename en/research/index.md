@@ -9,18 +9,39 @@ nav:
 # {% include icon.html icon="fa-solid fa-rocket" %}Research
 {: .page-title }
 
-SEARCH Lab builds on astrodynamics and dynamical systems theory to design **space mission architectures** spanning Earth orbit and deep-space exploration. We combine orbit and trajectory analysis, guidance and attitude control, numerical optimization, AI and machine learning, and systems analysis to assess mission feasibility and study approaches to in-space demonstration.
+Building on astrodynamics and space exploration mission design, SEARCH Lab studies the **architecture** of exploration missions to the Moon, Mars, and deep space. We analyze how trajectories and systems interact from the perspective of the whole mission, assess feasibility, and seek better designs and operations.
 {: .page-intro }
 
 <nav class="research-nav" aria-label="Research areas">
+  <a href="#areas">Main research areas</a>
   <a href="#methods">Theories &amp; methods</a>
-  <a href="#earth-orbit">Earth-orbit missions</a>
-  <a href="#planetary">Lunar &amp; planetary missions</a>
+  <a href="#planetary">Lunar, planetary &amp; deep space</a>
   <a href="#entry-systems">Entry, descent, landing &amp; thermal protection</a>
+  <a href="#optical-communications">Communications &amp; relay</a>
   <a href="#solar-sail">Solar sails</a>
-  <a href="#optical-communications">Optical communications</a>
   <a href="#cubesat">CubeSats &amp; demonstration</a>
+  <a href="#earth-orbit">Earth-orbit missions</a>
 </nav>
+
+{% include section.html %}
+
+## Main research areas {#areas}
+
+<div class="research-methods" markdown="1">
+
+{% for area in site.data.research-topics.areas %}
+<div class="research-method" markdown="1">
+
+<div class="research-method-number" aria-hidden="true">0{{ forloop.index }}</div>
+
+### {{ area.en.title }} {#{{ area.id }}}
+
+{{ area.en.summary }}
+
+</div>
+{% endfor %}
+
+</div>
 
 {% include section.html %}
 
@@ -48,41 +69,9 @@ SEARCH Lab builds on astrodynamics and dynamical systems theory to design **spac
 
 {% include section.html %}
 
-## Research applications {#applications}
+## Exploration mission research {#applications}
 
-We apply these core theories and methods across six areas, addressing the mission environments and technology requirements specific to each.
-
-### {% include icon.html icon="fa-solid fa-globe" %}{% include research-title.html id="earth-orbit" %} {#earth-orbit}
-
-We develop orbits and concepts of operations to meet mission objectives. We predict long-term orbital evolution under Earth's nonspherical gravity and atmospheric drag, and examine orbit maintenance strategies for the mission duration.
-
-#### Satellite constellation design {#earth-constellation}
-
-For Earth observation, communications, and technology demonstration, we design satellite count, orbital altitude and inclination, orbital planes, and phasing. We compare coverage, revisit intervals, and contact opportunities alongside propellant use and operational effort to identify suitable configurations.
-
-For formation flying that requires precise relative positioning, we address [guidance and control](#optimization) using relative orbit dynamics and accounting for navigation errors.
-
-{% include research-figure.html topic="earth-constellation" caption="Illustrative constellation with satellites distributed across three orbital planes. Colors distinguish the planes; satellite sizes and orbital altitudes are not to scale." alt="A schematic of satellites distributed across three circular orbits around Earth, with altitude, inclination, orbital planes, and satellite phasing identified as design variables." %}
-
-#### Orbital datacenters {#orbital-datacenter}
-
-We assess the feasibility of storing and processing data in space by integrating power, thermal management, and communications requirements. We compare candidate orbits and data processing and transfer plans against sunlight and eclipse periods and inter-satellite and ground contact opportunities.
-
-##### Mass-penalty-based optimal altitude selection {#odc-altitude}
-
-An orbital datacenter needs uninterrupted power and must keep rejecting the heat its computing produces. For dawn-dusk sun-synchronous orbits, SEARCH Lab summed the masses that depend on altitude, such as the battery, radiation shielding, propellant, and radiator, as mass per kilowatt of computing load (kg/kW) to find the favorable altitude.
-
-- A dawn-dusk sun-synchronous orbit is eclipse-free all year above about 1,400 km.
-- The total mass is smallest at this altitude, about 14.0 kg/kW, and rises by less than 5% up to 1,500 km.
-- We therefore proposed 1,400–1,500 km as an initial candidate band. A lower radiation tolerance of the electronics favors lower altitudes.
-
-{% include research-figure.html image="odc-altitude-mass-penalty.png" width="2400" height="930" caption="(a) Longest eclipse per orbit and (b) breakdown of the extra mass per kilowatt of computing load versus altitude for a dawn-dusk sun-synchronous orbit. In (a), the dashed line is a noon-midnight orbit for comparison and the dots are one-year numerical orbit propagations. In (b), the black line is the total and the light gray band is the candidate band of 1,400–1,500 km." alt="(a) A plot of the longest eclipse per orbit in minutes against altitude from 500 to 1,500 km. The solid dawn-dusk curve falls from about 23 minutes at 500 km to zero at about 1,400 km, and numerical propagation points at 600, 1,000, 1,300, 1,400, and 1,500 km lie on it. The dashed noon-midnight curve stays near 35 minutes at all altitudes. (b) A stacked area chart of mass penalty per kilowatt over the same altitude range. The radiator is nearly constant at about 12 kg/kW, eclipse power falls from about 11 kg/kW at 500 km to zero at about 1,400 km, and radiation and propellant are each about 1–2 kg/kW at high altitude. The total falls from 24.4 kg/kW at 500 km to 14.0 kg/kW at about 1,400 km and then rises to 14.7 kg/kW at 1,500 km." credit="SEARCH Lab" %}
-
-Related publications:
-
-- Jae-ik Park, Jeongheum Im, Choon Woo Lee, "[Mass-Penalty-Based Altitude Selection for Orbital Data Centers](https://doi.org/10.5140/JASS.2026.43.4.227)," *Journal of Astronomy and Space Sciences* (2026).
-
-{% include section.html %}
+We apply our main research areas and core theories to lunar, planetary, and deep-space missions and to planetary entry, descent, and landing.
 
 ### {% include icon.html icon="fa-solid fa-moon" %}{% include research-title.html id="planetary" %} {#planetary}
 
@@ -192,6 +181,41 @@ We analyze aerodynamic heating and deceleration loads as spacecraft and sample r
 
 {% include section.html %}
 
+## Expanding research {#expansion}
+
+From our main research, we are extending our work to space communications and relay, solar sails, and in-space demonstration with CubeSats. We also study which missions new technologies make possible, and what conditions and verification their use requires.
+
+### {% include icon.html icon="fa-solid fa-satellite-dish" %}{% include research-title.html id="optical-communications" %} {#optical-communications}
+
+Returning exploration data to Earth requires communications and relay configurations suited to each mission. Deep-space optical communications uses lasers to exchange data between spacecraft and Earth. SEARCH Lab studies how trajectories, spacecraft attitude, distance from Earth, and ground station weather and atmospheric conditions affect link performance. We evaluate contact opportunities and data return, and develop system requirements, operations plans, and technology demonstration scenarios within mass, power, and thermal limits.
+
+- Link budgets and data transmission performance under range, optics, power, and loss constraints
+- Pointing, acquisition, and tracking (PAT) requirements and spacecraft attitude stability
+- Ground station placement and link availability under atmospheric, weather, and visibility constraints
+- Combined radio-frequency (RF) and optical operations, transmission scheduling, and technology demonstration scenarios
+
+{% include research-figure.html topic="optical-communications" caption="A conceptual laser downlink from a spacecraft to a ground telescope. Distance, pointing error, atmospheric conditions, and contact time affect data transmission performance." alt="A laser downlink from a spacecraft terminal through the atmosphere to a ground telescope, showing range, beam spread, pointing loss, power and optics, weather and link availability, and contact time and data return." %}
+
+#### Comparison of Mars EDL communication architectures {#mars-edl-communications}
+
+For the entry, descent, and landing phase of a Korean Mars landing mission, we compared the data rates and cumulative data volumes of seven communication architectures spanning X-band, Ka-band, and optical links.
+
+Related publications:
+
+- Jae-ik Park, Sangil Ahn, "[Comparative Analysis of Martian Atmospheric Entry-Descent-Landing Communication Architectures](https://doi.org/10.7840/kics.2026.51.12.2355)," *The Journal of Korean Institute of Communications and Information Sciences* (2026).
+
+#### Receiver-model analysis of Mars–Earth optical links {#mars-optical-downlink}
+
+In a Mars–Earth optical downlink, very few photons arrive per pulse, so the statistical model chosen for the receiver can change the conclusions of the link budget. For a Mars–Earth downlink using M-ary pulse-position modulation (M-PPM), SEARCH Lab fixed the optical link conditions and compared an avalanche photodiode (APD) Gaussian model with an ideal Poisson photon-counting model. Under the same conditions, the required number of signal photons differed by a factor of 4.7–6.2 depending on the model, and the difference came from the detector noise model rather than the shape of the probability distribution. This factor is a sensitivity to the choice of model, not a performance difference between real detectors.
+
+{% include research-figure.html image="mars-optical-receiver-models.png" width="2000" height="1428" caption="Uncoded bit-error rate versus signal photons per pulse. Solid lines are the APD Gaussian receiver model, dashed lines are the ideal Poisson photon-counting model, and M is the PPM order. The number of photons required for the same error rate depends on the receiver model." alt="A log-log plot of uncoded bit-error rate against signal photons per pulse. Three solid curves for the APD Gaussian model and three dashed curves for the ideal Poisson model are drawn for PPM orders 16, 64, and 256; the dashed curves fall at fewer photons than the solid ones." credit="SEARCH Lab" %}
+
+Related publications:
+
+- Jae-ik Park, "[Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models]({{ '/en/publications/' | relative_url }})," *Optical and Quantum Electronics*, under review.
+
+{% include section.html %}
+
 ### {% include icon.html icon="fa-solid fa-sun" %}{% include research-title.html id="solar-sail" %} {#solar-sail}
 
 Solar sails generate thrust from solar radiation pressure as sunlight transfers momentum to the sail. We study how changing a sail's orientation alters its trajectory, and use this principle to design long-duration flights and future deep-space missions with reduced propellant needs.
@@ -256,29 +280,6 @@ Further reading: [KARI press release (in Korean)](https://www.kari.re.kr/kor/art
 
 {% include section.html %}
 
-### {% include icon.html icon="fa-solid fa-satellite-dish" %}{% include research-title.html id="optical-communications" %} {#optical-communications}
-
-Deep-space optical communications uses lasers to exchange data between spacecraft and Earth. SEARCH Lab studies how trajectories, spacecraft attitude, distance from Earth, and ground station weather and atmospheric conditions affect link performance. We evaluate contact opportunities and data return, and develop system requirements, operations plans, and technology demonstration scenarios within mass, power, and thermal limits.
-
-- Link budgets and data transmission performance under range, optics, power, and loss constraints
-- Pointing, acquisition, and tracking (PAT) requirements and spacecraft attitude stability
-- Ground station placement and link availability under atmospheric, weather, and visibility constraints
-- Combined radio-frequency (RF) and optical operations, transmission scheduling, and technology demonstration scenarios
-
-{% include research-figure.html topic="optical-communications" caption="A conceptual laser downlink from a spacecraft to a ground telescope. Distance, pointing error, atmospheric conditions, and contact time affect data transmission performance." alt="A laser downlink from a spacecraft terminal through the atmosphere to a ground telescope, showing range, beam spread, pointing loss, power and optics, weather and link availability, and contact time and data return." %}
-
-#### Receiver-model analysis of Mars–Earth optical links {#mars-optical-downlink}
-
-In a Mars–Earth optical downlink, very few photons arrive per pulse, so the statistical model chosen for the receiver can change the conclusions of the link budget. For a Mars–Earth downlink using M-ary pulse-position modulation (M-PPM), SEARCH Lab fixed the optical link conditions and compared an avalanche photodiode (APD) Gaussian model with an ideal Poisson photon-counting model. Under the same conditions, the required number of signal photons differed by a factor of 4.7–6.2 depending on the model, and the difference came from the detector noise model rather than the shape of the probability distribution. This factor is a sensitivity to the choice of model, not a performance difference between real detectors.
-
-{% include research-figure.html image="mars-optical-receiver-models.png" width="2000" height="1428" caption="Uncoded bit-error rate versus signal photons per pulse. Solid lines are the APD Gaussian receiver model, dashed lines are the ideal Poisson photon-counting model, and M is the PPM order. The number of photons required for the same error rate depends on the receiver model." alt="A log-log plot of uncoded bit-error rate against signal photons per pulse. Three solid curves for the APD Gaussian model and three dashed curves for the ideal Poisson model are drawn for PPM orders 16, 64, and 256; the dashed curves fall at fewer photons than the solid ones." credit="SEARCH Lab" %}
-
-Related publications:
-
-- Jae-ik Park, "[Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models]({{ '/en/publications/' | relative_url }})," *Optical and Quantum Electronics*, under review.
-
-{% include section.html %}
-
 ### {% include icon.html icon="fa-solid fa-satellite" %}{% include research-title.html id="cubesat" %} {#cubesat}
 
 We study how CubeSats can demonstrate mission concepts and technologies in space. Our interests span mission design, system requirements, ground testing, and in-orbit operations. Student researchers conduct research linked to relevant national R&D programs, with the scope of their involvement and responsibilities determined by research topics and project schedules.
@@ -291,3 +292,39 @@ We study how CubeSats can demonstrate mission concepts and technologies in space
 For [attitude control](#attitude-dynamics-control) and autonomous control algorithms, we consider verification from numerical simulation to ground tests integrating onboard computers, sensors, and actuators, and assess opportunities for in-orbit demonstration according to project scope and resources.
 
 {% include research-figure.html topic="cubesat" caption="CubeSat development translates a mission concept into system requirements, progresses through design, fabrication, and ground testing, and verifies technologies during in-orbit operations." alt="A conceptual CubeSat development and verification sequence from mission concept through system design, fabrication, ground testing, and in-orbit operations and demonstration." %}
+
+{% include section.html %}
+
+## Related research {#related}
+
+We also apply our astrodynamics and mission design methods to Earth-orbit missions.
+
+### {% include icon.html icon="fa-solid fa-globe" %}{% include research-title.html id="earth-orbit" %} {#earth-orbit}
+
+We develop orbits and concepts of operations to meet mission objectives. We predict long-term orbital evolution under Earth's nonspherical gravity and atmospheric drag, and examine orbit maintenance strategies for the mission duration.
+
+#### Satellite constellation design {#earth-constellation}
+
+For Earth observation, communications, and technology demonstration, we design satellite count, orbital altitude and inclination, orbital planes, and phasing. We compare coverage, revisit intervals, and contact opportunities alongside propellant use and operational effort to identify suitable configurations.
+
+For formation flying that requires precise relative positioning, we address [guidance and control](#optimization) using relative orbit dynamics and accounting for navigation errors.
+
+{% include research-figure.html topic="earth-constellation" caption="Illustrative constellation with satellites distributed across three orbital planes. Colors distinguish the planes; satellite sizes and orbital altitudes are not to scale." alt="A schematic of satellites distributed across three circular orbits around Earth, with altitude, inclination, orbital planes, and satellite phasing identified as design variables." %}
+
+#### Orbital datacenters {#orbital-datacenter}
+
+We assess the feasibility of storing and processing data in space by integrating power, thermal management, and communications requirements. We compare candidate orbits and data processing and transfer plans against sunlight and eclipse periods and inter-satellite and ground contact opportunities.
+
+##### Mass-penalty-based optimal altitude selection {#odc-altitude}
+
+An orbital datacenter needs uninterrupted power and must keep rejecting the heat its computing produces. For dawn-dusk sun-synchronous orbits, SEARCH Lab summed the masses that depend on altitude, such as the battery, radiation shielding, propellant, and radiator, as mass per kilowatt of computing load (kg/kW) to find the favorable altitude.
+
+- A dawn-dusk sun-synchronous orbit is eclipse-free all year above about 1,400 km.
+- The total mass is smallest at this altitude, about 14.0 kg/kW, and rises by less than 5% up to 1,500 km.
+- We therefore proposed 1,400–1,500 km as an initial candidate band. A lower radiation tolerance of the electronics favors lower altitudes.
+
+{% include research-figure.html image="odc-altitude-mass-penalty.png" width="2400" height="930" caption="(a) Longest eclipse per orbit and (b) breakdown of the extra mass per kilowatt of computing load versus altitude for a dawn-dusk sun-synchronous orbit. In (a), the dashed line is a noon-midnight orbit for comparison and the dots are one-year numerical orbit propagations. In (b), the black line is the total and the light gray band is the candidate band of 1,400–1,500 km." alt="(a) A plot of the longest eclipse per orbit in minutes against altitude from 500 to 1,500 km. The solid dawn-dusk curve falls from about 23 minutes at 500 km to zero at about 1,400 km, and numerical propagation points at 600, 1,000, 1,300, 1,400, and 1,500 km lie on it. The dashed noon-midnight curve stays near 35 minutes at all altitudes. (b) A stacked area chart of mass penalty per kilowatt over the same altitude range. The radiator is nearly constant at about 12 kg/kW, eclipse power falls from about 11 kg/kW at 500 km to zero at about 1,400 km, and radiation and propellant are each about 1–2 kg/kW at high altitude. The total falls from 24.4 kg/kW at 500 km to 14.0 kg/kW at about 1,400 km and then rises to 14.7 kg/kW at 1,500 km." credit="SEARCH Lab" %}
+
+Related publications:
+
+- Jae-ik Park, Jeongheum Im, Choon Woo Lee, "[Mass-Penalty-Based Altitude Selection for Orbital Data Centers](https://doi.org/10.5140/JASS.2026.43.4.227)," *Journal of Astronomy and Space Sciences* (2026).

@@ -2,14 +2,18 @@ ko:
   identity: UST 우주탐사 아키텍처 연구실
   headline: 우주비행역학에서
   headline_accent: 우주탐사 아키텍처까지
-  intro_description: SEARCH Lab은 실현 가능한 우주임무를 설계하고 실증합니다.
+  intro_description: SEARCH Lab은 달과 화성, 그리고 심우주를 향한 탐사임무를 구상하고 설계합니다.
   research_path: research/
   news_title: 공지사항
   news_all: 공지사항 전체 보기
-  methods_eyebrow: THEORY & METHODS
-  methods_title: 우주임무 설계의 이론과 방법
-  applications_eyebrow: RESEARCH AREAS
-  applications_title: 우주임무 설계와 기술실증
+  areas_eyebrow: CORE RESEARCH
+  areas_title: 주요 연구분야
+  applications_eyebrow: MISSIONS & EXPANSION
+  applications_title: 탐사임무와 확장 연구
+  tiers:
+    core: 주요 연구
+    expansion: 확장 연구
+    related: 관련 연구
   topic_link: 연구내용 보기
   advisory_eyebrow: INDUSTRY COLLABORATION
   advisory_title: 우주임무 기술자문
@@ -19,23 +23,27 @@ ko:
   advisory_path: consulting/
   join_eyebrow: JOIN SEARCH Lab
   join_title: 우주임무 설계를 함께 연구할 학생연구원을 모집합니다
-  join_description: 우주임무 설계와 기술실증에 관심이 있는 석사 및 박사과정 학생을 기다립니다.
+  join_description: 달과 화성, 그리고 그 너머를 향한 임무를 함께 구상하고 설계할 석사 및 박사과정 학생을 기다립니다.
   students_link: 학생연구원 안내
   students_path: students/
   contact_link: 연락처
   contact_path: contact/
 en:
-  identity: UST SPACE EXPLORATION ARCHITECTURE LABORATORY
+  identity: UST SPACE EXPLORATION ARCHITECTURE LAB
   headline: From astrodynamics
   headline_accent: to space exploration architecture
-  intro_description: SEARCH Lab designs feasible space missions and demonstrates enabling technologies.
+  intro_description: SEARCH Lab conceives and designs exploration missions to the Moon, Mars, and deep space.
   research_path: en/research/
   news_title: Latest news
   news_all: View all news
-  methods_eyebrow: THEORY & METHODS
-  methods_title: Theories and methods for space mission design
-  applications_eyebrow: RESEARCH AREAS
-  applications_title: Space mission design and technology demonstration
+  areas_eyebrow: CORE RESEARCH
+  areas_title: Main research areas
+  applications_eyebrow: MISSIONS & EXPANSION
+  applications_title: Exploration missions and expanding research
+  tiers:
+    core: Core
+    expansion: Expansion
+    related: Related
   topic_link: Explore this area
   advisory_eyebrow: INDUSTRY COLLABORATION
   advisory_title: Space Mission Advisory
@@ -45,7 +53,7 @@ en:
   advisory_path: en/consulting/
   join_eyebrow: JOIN SEARCH Lab
   join_title: Join us in space mission design research
-  join_description: We welcome prospective master's and doctoral students interested in space mission design and technology demonstration.
+  join_description: We welcome prospective master's and doctoral students who want to conceive and design missions to the Moon, Mars, and beyond.
   students_link: For Students
   students_path: en/students/
   contact_link: Contact

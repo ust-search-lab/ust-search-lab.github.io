@@ -9,7 +9,7 @@ nav:
 # {% include icon.html icon="fa-solid fa-circle-info" %}About SEARCH Lab
 {: .page-title }
 
-SEARCH Lab (Space Exploration ARCHitecture Laboratory) studies space mission architectures and the demonstration of key technologies, from Earth orbit to lunar, planetary, and deep-space exploration. We design orbits and trajectories, spacecraft system configurations, and operational scenarios to meet mission objectives, and evaluate the performance and feasibility of design alternatives through analysis and simulation.
+The Space Exploration Architecture Lab (SEARCH Lab) conceives and designs exploration missions to the Moon, Mars, and deep space. Building on astrodynamics and space exploration mission design, we study the mission configurations, system requirements, and concepts of operations needed to achieve scientific and technical exploration goals.
 {: .page-intro }
 
 <ol class="about-process" aria-label="Research process">
@@ -20,11 +20,23 @@ SEARCH Lab (Space Exploration ARCHitecture Laboratory) studies space mission arc
 
 <div class="about-section" markdown="1">
 
-## Research direction
+## Space exploration architecture
 
-Our work draws on astrodynamics and dynamical systems theory, together with guidance and attitude control, numerical optimization, AI and machine learning, and systems analysis. We study designs that meet mission requirements by considering how orbital and maneuver plans affect propellant use, power, communications, observations, and operations.
+In space exploration, where to go, which path to take, what to observe, which spacecraft and payloads are needed, and how to approach and land on the target body are all connected. SEARCH Lab views these questions from the perspective of a single exploration mission. We analyze how mission design, propulsion, guidance, navigation and control, structures and thermal design, power, communications, payloads, and ground operations interact, and identify suitable mission configurations under multiple requirements and constraints.
 
-Our main research areas are Earth-orbit mission design; lunar and planetary mission design; atmospheric entry, descent, landing, and thermal protection; solar sails and deep-space exploration; deep-space optical communications; and CubeSat development and in-space demonstration. See [Research]({{ '/en/research/' | relative_url }}) for the theoretical foundations and details of each area.
+For a lunar orbiter mission such as Danuri, for example, the flight path and operations plan must be examined together with propellant, power, and communications constraints. For Mars entry, descent, and landing (EDL), we consider entry conditions, trajectories, guidance and control, and thermal and deceleration requirements together, accounting for atmospheric uncertainty.
+
+</div>
+
+<div class="about-section" markdown="1">
+
+## Main research areas
+
+{% for area in site.data.research-topics.areas -%}
+- [{{ area.en.title }}]({{ '/en/research/' | relative_url }}#{{ area.id }})
+{% endfor %}
+
+From this foundation, we aim to extend our research to space communications and relay missions, exploration missions using new spaceflight technologies such as solar sails, and in-space demonstration missions with CubeSat-class satellites. See [Research]({{ '/en/research/' | relative_url }}) for details of each area and the theoretical foundations.
 
 </div>
 
@@ -47,7 +59,7 @@ Student researchers participate in the lab's research projects, contributing to 
 </div>
 
 <div class="about-invitation">
-  <p>We welcome students who want to design space missions with us and develop research ideas into technology demonstrations.</p>
+  <p>We welcome students who want to conceive missions to the Moon, Mars, and beyond with us and carry their ideas into actual space missions and in-space demonstrations.</p>
   <div class="about-actions">
     <a href="{{ '/en/people/' | relative_url }}">Meet our people <span aria-hidden="true">→</span></a>
     <a href="{{ '/en/students/' | relative_url }}">For students <span aria-hidden="true">→</span></a>
