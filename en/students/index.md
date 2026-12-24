@@ -32,7 +32,7 @@ Students use Python, MATLAB, STK, and GMAT as appropriate to the problem. They l
 
 ## Choosing and developing a research topic
 
-Students choose a topic with their advisor, considering their interests, preparation, the lab's research direction, and available projects. They draw on the lab's [core theories and methods]({{ '/en/research/' | relative_url }}#methods) to identify research questions in the areas below.
+Students choose a topic with their advisor, considering their interests, preparation, the lab's research direction, and available projects. They draw on the lab's [core theories and methods]({{ '/en/research/' | relative_url }}#areas) to identify research questions in the areas below.
 
 **Main research areas**
 
@@ -43,9 +43,7 @@ Students choose a topic with their advisor, considering their interests, prepara
 **Expanding and related research**
 
 {% for topic in site.data.research-topics.applications -%}
-{% unless topic.tier == 'core' -%}
 - [{{ topic.en.title }}]({{ '/en/research/' | relative_url }}#{{ topic.id }})
-{% endunless -%}
 {% endfor %}
 
 For example, a project might compare how a lunar orbiter's flight path changes propellant use and the mission schedule, or analyze how uncertainty in the Martian atmosphere affects entry trajectories and landing accuracy. It might also compare coverage and revisit intervals for different satellite counts and constellation configurations, or evaluate contact opportunities and data return for deep-space optical communications.

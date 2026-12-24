@@ -13,67 +13,41 @@ Building on astrodynamics and space exploration mission design, SEARCH Lab studi
 {: .page-intro }
 
 <nav class="research-nav" aria-label="Research areas">
-  <a href="#areas">Main research areas</a>
-  <a href="#methods">Theories &amp; methods</a>
-  <a href="#planetary">Lunar, planetary &amp; deep space</a>
-  <a href="#entry-systems">Entry, descent, landing &amp; thermal protection</a>
-  <a href="#optical-communications">Communications &amp; relay</a>
-  <a href="#solar-sail">Solar sails</a>
-  <a href="#cubesat">CubeSats &amp; demonstration</a>
-  <a href="#earth-orbit">Earth-orbit missions</a>
+  <div class="research-nav-group">
+    <span class="research-nav-label">Main research areas</span>
+    <div class="research-nav-links">
+      {% for area in site.data.research-topics.areas %}<a href="#{{ area.id }}">{{ area.en.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% assign nav_topics = site.data.research-topics.applications | where: "tier", "expansion" %}
+  <div class="research-nav-group">
+    <span class="research-nav-label">Expanding research</span>
+    <div class="research-nav-links">
+      {% for topic in nav_topics %}<a href="#{{ topic.id }}">{{ topic.en.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% assign nav_topics = site.data.research-topics.applications | where: "tier", "related" %}
+  <div class="research-nav-group">
+    <span class="research-nav-label">Related research</span>
+    <div class="research-nav-links">
+      {% for topic in nav_topics %}<a href="#{{ topic.id }}">{{ topic.en.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
 </nav>
 
 {% include section.html %}
 
 ## Main research areas {#areas}
 
-<div class="research-methods" markdown="1">
+<div id="methods" aria-hidden="true"></div>
+<div id="applications" aria-hidden="true"></div>
 
-{% for area in site.data.research-topics.areas %}
-<div class="research-method" markdown="1">
+### <span class="research-area-number" id="planetary" aria-hidden="true">01</span>{% include research-title.html group="areas" id="area-architecture" %} {#area-architecture}
 
-<div class="research-method-number" aria-hidden="true">0{{ forloop.index }}</div>
-
-### {{ area.en.title }} {#{{ area.id }}}
-
-{{ area.en.summary }}
-
-</div>
-{% endfor %}
-
-</div>
-
-{% include section.html %}
-
-## Core theories and methods {#methods}
-
-<div class="research-methods" markdown="1">
-
-{% for method in site.data.research-topics.methods %}
-<div class="research-method" markdown="1">
-
-{% for alias in method.aliases %}<div id="{{ alias }}" aria-hidden="true"></div>{% endfor %}
-
-<div class="research-method-number" aria-hidden="true">0{{ forloop.index }}</div>
-
-### {{ method.en.title }} {#{{ method.id }}}
-
-{{ method.en.summary }}
-
-</div>
-{% endfor %}
-
-</div>
-
-{% include research-figure.html topic="architecture" caption="Starting from mission objectives and constraints, we analyze and optimize a coupled model of trajectories, systems, and communications operations, then assess feasibility to refine the design." alt="Mission objectives and constraints feed a coupled model of trajectories and maneuvers, spacecraft and payload, and links and operations. Performance, feasibility, sensitivity, and risk assessments feed back into the design." %}
-
-{% include section.html %}
-
-## Exploration mission research {#applications}
-
-We apply our main research areas and core theories to lunar, planetary, and deep-space missions and to planetary entry, descent, and landing.
-
-### {% include icon.html icon="fa-solid fa-moon" %}{% include research-title.html id="planetary" %} {#planetary}
+{% include research-summary.html group="areas" id="area-architecture" %}
 
 We design missions to explore the Moon, Mars, and other solar system bodies. Our work covers the whole mission, from Earth departure and the transfer trajectory to operations after arrival.
 
@@ -82,19 +56,45 @@ We design missions to explore the Moon, Mars, and other solar system bodies. Our
 - Observation and communications geometry between spacecraft, surface targets, and Earth
 - Spacecraft operations scenarios based on observation and contact opportunities
 
+#### {% include research-title.html group="methods" id="architecture" %} {#architecture}
+
+{% include research-summary.html id="architecture" %}
+
+{% include research-figure.html topic="architecture" caption="Starting from mission objectives and constraints, we analyze and optimize a coupled model of trajectories, systems, and communications operations, then assess feasibility to refine the design." alt="Mission objectives and constraints feed a coupled model of trajectories and maneuvers, spacecraft and payload, and links and operations. Performance, feasibility, sensitivity, and risk assessments feed back into the design." %}
+
+{% include section.html %}
+
+### <span class="research-area-number" aria-hidden="true">02</span>{% include research-title.html group="areas" id="area-mission-analysis" %} {#area-mission-analysis}
+
+{% include research-summary.html group="areas" id="area-mission-analysis" %}
+
+#### {% include research-title.html group="methods" id="astrodynamics" %} {#astrodynamics}
+
+{% include research-summary.html id="astrodynamics" %}
+
 #### Interplanetary mission design {#interplanetary}
 
 We design transfer trajectories from the Earth to other planets such as Mars. We analyze launch energy by departure date and time of flight together with arrival conditions and launch-site constraints to identify launch opportunities and plan trajectory correction maneuvers.
 
 {% include research-figure.html image="mars-transfer-porkchop-trajectory.jpg" width="2600" height="1167" caption="Example of 2035 Earth–Mars transfer design. (a) Porkchop plot of launch energy (C3) by departure date and time of flight, with the Naro Space Center launch envelope. (b) Transfer trajectory departing in May 2035 and entering the Martian atmosphere in December, with trajectory correction maneuvers (TCMs)." alt="(a) Contours of launch energy C3 against 2035 departure date and time of flight, marking the baseline solution, the minimum-C3 alternative, the Naro Space Center launch envelope, and solutions meeting the entry-speed condition. (b) Heliocentric view of the Earth and Mars orbits and the 200-day transfer from Earth departure on May 26, 2035 to Mars entry on December 12, with four trajectory correction maneuvers." credit="KARI, KASA Space Challenge Program Mars EDL core technology project" %}
 
-#### Dynamical systems and multi-body astrodynamics {#multi-body-dynamics}
+{% include section.html %}
+
+### <span class="research-area-number" aria-hidden="true">03</span>{% include research-title.html group="areas" id="area-trajectory" %} {#area-trajectory}
+
+{% include research-summary.html group="areas" id="area-trajectory" %}
+
+<div id="multi-body-dynamics" aria-hidden="true"></div>
+
+#### {% include research-title.html group="methods" id="dynamical-systems" %} {#dynamical-systems}
+
+{% include research-summary.html id="dynamical-systems" %}
 
 We use dynamical structures of the three-body problem, such as Lagrange points, periodic orbits, and invariant manifolds, in trajectory design for lunar and planetary exploration.
 
 {% include research-figure.html image="cr3bp-manifolds.png" width="2400" height="990" caption="Dynamical structure of the Earth–Moon circular restricted three-body problem. (a) The five Lagrange points (L1–L5) in the rotating frame and the forbidden region (gray) that a spacecraft cannot enter at the given energy. The large dot is the Earth and the small dot is the Moon. (b) Close-up near the Moon. Stable manifolds (blue) approaching the periodic orbits around L1 and L2 (black) and unstable manifolds (orange) departing from them form a passage from the Earth region through the Moon region to the exterior. Structures like these underpin low-energy transfer design." alt="(a) The Earth, the Moon, the Lagrange points L1 to L5, and a ring-shaped gray forbidden region in the Earth–Moon rotating frame, with a dashed box marking the close-up region near the Moon. (b) Close-up near the Moon showing black periodic orbits around L1 and L2, a blue tube entering the L1 orbit from the Earth side, an orange tube leaving the L1 orbit toward the Moon, a blue tube entering the L2 orbit from the Moon side, and an orange tube leaving the L2 orbit to the exterior." credit="SEARCH Lab" %}
 
-##### Earth–Moon cycler orbits {#cycler}
+#### Earth–Moon cycler orbits {#cycler}
 
 A cycler is an orbit that travels back and forth between the Earth and the Moon, passing both bodies repeatedly. In an idealized model it repeats the round trip without propulsion, which makes it a candidate orbit for regular Earth–Moon transport and repeated observation.
 
@@ -116,7 +116,27 @@ The video below shows the (3,3) cycler flying two periods (about 158 days). The 
 
 {% include section.html %}
 
-### {% include icon.html icon="fa-solid fa-parachute-box" %}{% include research-title.html id="entry-systems" %} {#entry-systems}
+### <span class="research-area-number" aria-hidden="true">04</span>{% include research-title.html group="areas" id="area-optimal-control" %} {#area-optimal-control}
+
+{% include research-summary.html group="areas" id="area-optimal-control" %}
+
+<div id="guidance-control" aria-hidden="true"></div>
+
+#### {% include research-title.html group="methods" id="optimization" %} {#optimization}
+
+{% include research-summary.html id="optimization" %}
+
+#### {% include research-title.html group="methods" id="ai-machine-learning" %} {#ai-machine-learning}
+
+{% include research-summary.html id="ai-machine-learning" %}
+
+See [integrated attitude and orbit control](#integrated-attitude-orbit-control) for our work on Mars transfer trajectories with solar sails.
+
+{% include section.html %}
+
+### <span class="research-area-number" id="entry-systems" aria-hidden="true">05</span>{% include research-title.html group="areas" id="area-edl" %} {#area-edl}
+
+{% include research-summary.html group="areas" id="area-edl" %}
 
 Mars entry, descent, and landing is the area SEARCH Lab focuses on most. We also study Earth re-entry and thermal protection systems.
 
@@ -178,6 +198,18 @@ We analyze aerodynamic heating and deceleration loads as spacecraft and sample r
 {% include research-figure.html image="reentry-trajectory-heating.png" width="2400" height="840" caption="Example ballistic re-entry analysis of a sample-return capsule. (a) Altitude–velocity trajectories for three entry flight-path angles (γ), with the points of peak heating and peak deceleration. (b) Stagnation-point heat flux history and total heat load (Q). Solid lines are the sum of convective and radiative heating, and dashed lines are the radiative part. (c) Peak heat flux and total heat load versus entry angle. A steeper entry raises the peak heat flux, while a shallower entry lengthens the heating and raises the total heat load. In the gray region the capsule skips back out of the atmosphere. The analysis assumes representative conditions (entry speed of 12 km/s at 120 km altitude, ballistic coefficient of 100 kg/m², nose radius of 0.2 m) and the US Standard Atmosphere 1976, and neglects Earth rotation. Convective heating uses the Detra–Kemp–Riddell correlation and radiative heating the Tauber–Sutton correlation. The same method reproduces the published peak heat flux of the Hayabusa sample-return capsule analysis (Ishii et al., 2008) within 6% for entry angles of −11° to −14°." alt="(a) Altitude–velocity trajectories for entry flight-path angles of −8°, −10°, and −12°, with peak heating marked at about 56–60 km altitude and peak deceleration at about 43–49 km. (b) Stagnation heat flux against time from entry; the peaks of convective plus radiative heating are about 1,180 W/cm² at −8°, 1,450 W/cm² at −10°, and 1,690 W/cm² at −12°, of which radiative heating is about 150, 240, and 330 W/cm², and the total heat loads are 33.1, 28.5, and 25.9 kJ/cm². (c) Peak heat flux (rising solid line) and total heat load (falling dashed line) for entry angles from 4° to 16°, with the skip-out region shallower than about 5.4° shaded gray." credit="SEARCH Lab" %}
 
 {% include research-figure.html topic="reentry" caption="A conceptual cross-section of a sample-return capsule showing the detached bow shock, the hot shock layer, stagnation-point heating, and the forebody ablator and backshell thermal protection. The enlarged stack-up shows the temperature profile through the ablator and the bondline temperature limit that sizes its thickness. Shapes and thicknesses are not to scale." alt="A sample-return capsule facing hypersonic flow and a detached bow shock, with the stagnation point, forebody ablator, backshell thermal protection, structure, and sample canister identified. An enlarged stack-up shows the char, pyrolysis, and virgin ablator zones, the bondline, and the temperature profile, and a band below shows the analysis flow from entry trajectory to aerothermal environment, thermal protection sizing, and arc-jet and flight testing." %}
+
+{% include section.html %}
+
+### <span class="research-area-number" aria-hidden="true">06</span>{% include research-title.html group="areas" id="area-gnc" %} {#area-gnc}
+
+{% include research-summary.html group="areas" id="area-gnc" %}
+
+#### {% include research-title.html group="methods" id="attitude-dynamics-control" %} {#attitude-dynamics-control}
+
+{% include research-summary.html id="attitude-dynamics-control" %}
+
+See [Mars entry, descent, and landing](#edl) for navigation, guidance, and control during landing, and [integrated attitude and orbit control](#integrated-attitude-orbit-control) for coupled control of solar sails.
 
 {% include section.html %}
 

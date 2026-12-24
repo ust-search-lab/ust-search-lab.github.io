@@ -1,6 +1,8 @@
 # Main research areas, in the order and wording of the lab introduction on the UST site.
+# photo: the _data/home-images.yaml entry shown beside the area on the home page.
 areas:
   - id: area-architecture
+    photo: planetary
     icon: fa-solid fa-diagram-project
     ko:
       title: 달·행성 및 심우주 탐사 아키텍처
@@ -11,6 +13,7 @@ areas:
       summary: >-
         We study the mission configurations, system requirements, and concepts of operations needed to achieve scientific and technical exploration goals, treating them as parts of a single exploration mission.
   - id: area-mission-analysis
+    photo: planetary
     icon: fa-solid fa-moon
     ko:
       title: 우주임무설계 및 임무분석
@@ -21,6 +24,7 @@ areas:
       summary: >-
         We analyze how propulsion, guidance, navigation and control, structures and thermal design, power, communications, payloads, and ground operations interact, and identify suitable mission configurations under multiple requirements and constraints.
   - id: area-trajectory
+    photo: planetary
     icon: fa-solid fa-route
     ko:
       title: 심우주 비행경로 설계 및 최적화
@@ -31,6 +35,7 @@ areas:
       summary: >-
         We analyze spacecraft orbits and flight paths and the timing of maneuvers, observations, and communications, and design trajectories that fit propellant, power, communications, and schedule constraints.
   - id: area-optimal-control
+    photo: entry-systems
     icon: fa-solid fa-chart-line
     ko:
       title: 최적제어 기반 궤적설계
@@ -41,6 +46,7 @@ areas:
       summary: >-
         We use optimal control and numerical optimization to design trajectories and maneuvers that satisfy mission constraints.
   - id: area-edl
+    photo: entry-systems
     icon: fa-solid fa-parachute-box
     ko:
       title: 행성 진입·하강·착륙
@@ -51,6 +57,7 @@ areas:
       summary: >-
         We study entry conditions, trajectories, guidance and control, and thermal and deceleration requirements together so that a spacecraft can reach its target safely despite atmospheric uncertainty.
   - id: area-gnc
+    photo: entry-systems
     icon: fa-solid fa-compass
     ko:
       title: 자율항법 및 유도·제어
@@ -146,24 +153,9 @@ methods:
       summary: >-
         We translate mission objectives into system requirements and concepts of operations, integrating orbital, attitude, propulsion, communications, and operational constraints.
         From Earth orbit to deep space, we compare design alternatives in terms of performance, resources, and risk and assess overall feasibility and approaches to technology demonstration.
-# tier: core (main research), expansion (directions the lab is extending into), related.
+# Topics beyond the main research areas.
+# tier: expansion (directions the lab is extending into) or related.
 applications:
-  - id: planetary
-    tier: core
-    ko:
-      title: 달·행성 및 심우주 탐사 임무설계
-      summary: 달과 행성 탐사의 목표에 맞는 궤도와 착륙지를 검토하고 관측과 통신 조건을 반영한 임무와 운용 시나리오를 설계합니다.
-    en:
-      title: Lunar, planetary, and deep-space mission design
-      summary: We design lunar and planetary missions by assessing orbits, landing sites, observation opportunities, and communications geometry to develop operations scenarios.
-  - id: entry-systems
-    tier: core
-    ko:
-      title: 행성 진입·하강·착륙과 열방호
-      summary: 화성 진입·하강·착륙(EDL)을 중심으로 지구 재진입까지 다루며 궤적, 감속하중, 열환경, 열방호시스템을 연구합니다.
-    en:
-      title: Planetary entry, descent, landing, and thermal protection
-      summary: We focus on Mars entry, descent, and landing (EDL) and also study Earth re-entry, examining trajectories, deceleration loads, thermal environments, and thermal protection systems.
   - id: optical-communications
     tier: expansion
     ko:

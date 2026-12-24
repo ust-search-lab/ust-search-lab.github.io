@@ -28,14 +28,17 @@ _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-tem
   `_styles/home.scss`. `_data/research-topics.yaml` holds three
   lists. `areas` gives the six main research areas in the order and wording of
   the lab introduction on the UST site; Home, About, Research and For Students
-  render this list. `methods` gives the core theories and methods, shown in
-  full on Research and as study topics on For Students. `applications` gives
-  the mission topics with a `tier`: `core`, `expansion` (communications and
-  relay, solar sails, CubeSat demonstration) or `related` (Earth orbit). Home
-  cards, Research headings and student links share these titles and ordering.
-  `_includes/research-title.html` resolves application headings by topic ID
-  rather than array position. Keep each topic ID aligned with its Research
-  anchor; optional method aliases preserve earlier anchors. Constellation design
+  render this list. `methods` gives the core theories and methods; Research
+  places each one under the main area it supports, and For Students lists them
+  as study topics. `applications` gives the topics beyond the main areas with a
+  `tier`: `expansion` (communications and relay, solar sails, CubeSat
+  demonstration) or `related` (Earth orbit). Both Home and Research proceed
+  from main areas to expanding research to related research, and show each
+  topic once under the same name. On Home, the main areas appear in two photo
+  groups set by each area's `photo` value.
+  `_includes/research-title.html` and `_includes/research-summary.html` resolve
+  text by ID rather than array position. Keep each ID aligned with its Research
+  anchor; empty elements with earlier IDs preserve older links. Constellation design
   and orbital datacenters are subsections
   of `earth-orbit`, and integrated attitude/orbit control is
   detailed within `solar-sail` as an application of the shared methods.
@@ -54,7 +57,7 @@ _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-tem
   moves to the next new post when the site is rebuilt, with no time-based expiry.
   It pulses three times, then stays still; reduced motion preferences disable
   the animation. NEW identifies the latest post, not a visitor's read status.
-  The home page proceeds from the main research areas and mission topics to Research Radar, Space News and the student invitation;
+  The home page proceeds from the research topics to Research Radar, Space News and the student invitation;
   KARI ground-test videos appear on the Research pages.
 - Publications combine citations generated from `_data/orcid.yaml` and
   `_data/sources.yaml` with the curated historical records described below.

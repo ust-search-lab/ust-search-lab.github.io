@@ -1,0 +1,4 @@
+{%- assign summary_lang = page.lang | default: 'ko' -%}
+{%- assign summary_group = include.group | default: 'methods' -%}
+{%- assign summary_item = site.data.research-topics[summary_group] | where: 'id', include.id | first -%}
+{{- summary_item[summary_lang].summary | strip -}}

@@ -8,12 +8,9 @@ ko:
   news_all: 공지사항 전체 보기
   areas_eyebrow: CORE RESEARCH
   areas_title: 주요 연구분야
-  applications_eyebrow: MISSIONS & EXPANSION
-  applications_title: 탐사임무와 확장 연구
-  tiers:
-    core: 주요 연구
-    expansion: 확장 연구
-    related: 관련 연구
+  expansion_eyebrow: EXPANDING RESEARCH
+  expansion_title: 확장 연구분야
+  related_title: 관련 연구
   topic_link: 연구내용 보기
   advisory_eyebrow: INDUSTRY COLLABORATION
   advisory_title: 우주임무 기술자문
@@ -38,12 +35,9 @@ en:
   news_all: View all news
   areas_eyebrow: CORE RESEARCH
   areas_title: Main research areas
-  applications_eyebrow: MISSIONS & EXPANSION
-  applications_title: Exploration missions and expanding research
-  tiers:
-    core: Core
-    expansion: Expansion
-    related: Related
+  expansion_eyebrow: EXPANDING RESEARCH
+  expansion_title: Expanding research
+  related_title: Related research
   topic_link: Explore this area
   advisory_eyebrow: INDUSTRY COLLABORATION
   advisory_title: Space Mission Advisory

@@ -41,48 +41,90 @@
     <h2 id="research-core">{{ home_copy.areas_title }}</h2>
   </div>
 </div>
-<div class="home-method-grid">
-  {% for method in research_topics.areas %}
-    {% assign method_copy = method[home_lang] %}
-    {% assign method_url = home_copy.research_path | append: '#' | append: method.id %}
-    <a class="home-method" href="{{ method_url | relative_url }}">
-      <div class="home-method-top"><span class="home-number">0{{ forloop.index }}</span><span aria-hidden="true">{% include icon.html icon=method.icon %}</span></div>
-      <h3>{{ method_copy.title }}</h3>
-      <span class="home-method-arrow" aria-hidden="true">↗</span>
-    </a>
+{% assign area_photos = research_topics.areas | map: "photo" | uniq %}
+{% assign area_number = 0 %}
+<div class="home-areas">
+  {% for photo_id in area_photos %}
+    {% assign photo = site.data.home-images[photo_id] %}
+    {% assign photo_copy = photo[home_lang] %}
+    {% assign group_areas = research_topics.areas | where: "photo", photo_id %}
+    <div class="home-area-group">
+      <figure class="home-area-image">
+        <div class="home-area-visual">
+          <img src="{{ photo.image | relative_url }}" alt="{{ photo_copy.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" style="object-position: {{ photo.position | default: '50% 50%' }}; object-fit: {{ photo.fit | default: 'cover' }}; background: {{ photo.background | default: '#071b32' }}" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="home-photo-credit">{{ photo_copy.caption }} · <a href="{{ photo.source | escape }}">{{ photo_copy.credit | default: photo.credit | escape }}</a></figcaption>
+      </figure>
+      <div class="home-area-list">
+        {% for area in group_areas %}
+          {% assign area_copy = area[home_lang] %}
+          {% assign area_url = home_copy.research_path | append: '#' | append: area.id %}
+          {% assign area_number = area_number | plus: 1 %}
+          <a class="home-area" href="{{ area_url | relative_url }}">
+            <span class="home-number" aria-hidden="true">0{{ area_number }}</span>
+            <div class="home-area-copy">
+              <h3>{{ area_copy.title }}</h3>
+              <p>{{ area_copy.summary }}</p>
+            </div>
+            <span class="home-area-arrow" aria-hidden="true">↗</span>
+          </a>
+        {% endfor %}
+      </div>
+    </div>
   {% endfor %}
 </div>
 
 {% include section.html %}
 
+{% assign expansion_topics = research_topics.applications | where: "tier", "expansion" %}
+{% assign related_topics = research_topics.applications | where: "tier", "related" %}
 <div class="home-section-heading">
   <div>
-    <p class="home-eyebrow">{{ home_copy.applications_eyebrow }}</p>
-    <h2 id="research-areas">{{ home_copy.applications_title }}</h2>
+    <p class="home-eyebrow">{{ home_copy.expansion_eyebrow | escape }}</p>
+    <h2 id="research-expansion">{{ home_copy.expansion_title }}</h2>
   </div>
 </div>
 <div class="home-topic-grid">
-  {% for topic in research_topics.applications %}
+  {% for topic in expansion_topics %}
     {% assign topic_copy = topic[home_lang] %}
     {% assign topic_url = home_copy.research_path | append: '#' | append: topic.id %}
-    {% assign topic_photo = site.data.home-images[topic.id] %}
-    {% assign photo_copy = topic_photo[home_lang] %}
+    {% assign photo = site.data.home-images[topic.id] %}
+    {% assign photo_copy = photo[home_lang] %}
     <article class="home-topic">
       <figure class="home-topic-image">
         <div class="home-topic-visual">
-          <img src="{{ topic_photo.image | relative_url }}" alt="{{ photo_copy.alt | escape }}" width="{{ topic_photo.width }}" height="{{ topic_photo.height }}" style="object-position: {{ topic_photo.position | default: '50% 50%' }}; object-fit: {{ topic_photo.fit | default: 'cover' }}; background: {{ topic_photo.background | default: '#071b32' }}" loading="lazy" decoding="async">
-          <span class="home-topic-number" aria-hidden="true">0{{ forloop.index }}</span>
+          <img src="{{ photo.image | relative_url }}" alt="{{ photo_copy.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" style="object-position: {{ photo.position | default: '50% 50%' }}; object-fit: {{ photo.fit | default: 'cover' }}; background: {{ photo.background | default: '#071b32' }}" loading="lazy" decoding="async">
         </div>
-        <figcaption class="home-photo-credit">{{ photo_copy.caption }} · <a href="{{ topic_photo.source | escape }}">{{ photo_copy.credit | default: topic_photo.credit | escape }}</a></figcaption>
+        <figcaption class="home-photo-credit">{{ photo_copy.caption }} · <a href="{{ photo.source | escape }}">{{ photo_copy.credit | default: photo.credit | escape }}</a></figcaption>
       </figure>
       <div class="home-topic-copy">
-        <p class="home-topic-tier">{{ home_copy.tiers[topic.tier] }}</p>
         <h3><a href="{{ topic_url | relative_url }}">{{ topic_copy.title }}</a></h3>
         <a class="home-topic-link" href="{{ topic_url | relative_url }}">{{ home_copy.topic_link }} <span aria-hidden="true">↗</span></a>
       </div>
     </article>
   {% endfor %}
 </div>
+
+<h2 class="home-related-title" id="research-related">{{ home_copy.related_title }}</h2>
+{% for topic in related_topics %}
+  {% assign topic_copy = topic[home_lang] %}
+  {% assign topic_url = home_copy.research_path | append: '#' | append: topic.id %}
+  {% assign photo = site.data.home-images[topic.id] %}
+  {% assign photo_copy = photo[home_lang] %}
+  <article class="home-related">
+    <figure class="home-related-image">
+      <div class="home-topic-visual">
+        <img src="{{ photo.image | relative_url }}" alt="{{ photo_copy.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" style="object-position: {{ photo.position | default: '50% 50%' }}; object-fit: {{ photo.fit | default: 'cover' }}; background: {{ photo.background | default: '#071b32' }}" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="home-photo-credit">{{ photo_copy.caption }} · <a href="{{ photo.source | escape }}">{{ photo_copy.credit | default: photo.credit | escape }}</a></figcaption>
+    </figure>
+    <div class="home-related-copy">
+      <h3><a href="{{ topic_url | relative_url }}">{{ topic_copy.title }}</a></h3>
+      <p>{{ topic_copy.summary }}</p>
+      <a class="home-topic-link" href="{{ topic_url | relative_url }}">{{ home_copy.topic_link }} <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+{% endfor %}
 
 {% include section.html %}
 

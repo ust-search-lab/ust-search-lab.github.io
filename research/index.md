@@ -13,67 +13,41 @@ SEARCH Lab은 우주비행역학과 우주탐사 임무설계를 기반으로 �
 {: .page-intro }
 
 <nav class="research-nav" aria-label="연구분야 바로가기">
-  <a href="#areas">주요 연구분야</a>
-  <a href="#methods">핵심 이론과 방법론</a>
-  <a href="#planetary">달·행성·심우주 탐사</a>
-  <a href="#entry-systems">진입·하강·착륙과 열방호</a>
-  <a href="#optical-communications">우주 통신·중계</a>
-  <a href="#solar-sail">태양돛</a>
-  <a href="#cubesat">초소형위성과 우주실증</a>
-  <a href="#earth-orbit">지구궤도 임무설계</a>
+  <div class="research-nav-group">
+    <span class="research-nav-label">주요 연구분야</span>
+    <div class="research-nav-links">
+      {% for area in site.data.research-topics.areas %}<a href="#{{ area.id }}">{{ area.ko.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% assign nav_topics = site.data.research-topics.applications | where: "tier", "expansion" %}
+  <div class="research-nav-group">
+    <span class="research-nav-label">확장 연구분야</span>
+    <div class="research-nav-links">
+      {% for topic in nav_topics %}<a href="#{{ topic.id }}">{{ topic.ko.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% assign nav_topics = site.data.research-topics.applications | where: "tier", "related" %}
+  <div class="research-nav-group">
+    <span class="research-nav-label">관련 연구</span>
+    <div class="research-nav-links">
+      {% for topic in nav_topics %}<a href="#{{ topic.id }}">{{ topic.ko.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
 </nav>
 
 {% include section.html %}
 
 ## 주요 연구분야 {#areas}
 
-<div class="research-methods" markdown="1">
+<div id="methods" aria-hidden="true"></div>
+<div id="applications" aria-hidden="true"></div>
 
-{% for area in site.data.research-topics.areas %}
-<div class="research-method" markdown="1">
+### <span class="research-area-number" id="planetary" aria-hidden="true">01</span>{% include research-title.html group="areas" id="area-architecture" %} {#area-architecture}
 
-<div class="research-method-number" aria-hidden="true">0{{ forloop.index }}</div>
-
-### {{ area.ko.title }} {#{{ area.id }}}
-
-{{ area.ko.summary }}
-
-</div>
-{% endfor %}
-
-</div>
-
-{% include section.html %}
-
-## 핵심 이론과 방법론 {#methods}
-
-<div class="research-methods" markdown="1">
-
-{% for method in site.data.research-topics.methods %}
-<div class="research-method" markdown="1">
-
-{% for alias in method.aliases %}<div id="{{ alias }}" aria-hidden="true"></div>{% endfor %}
-
-<div class="research-method-number" aria-hidden="true">0{{ forloop.index }}</div>
-
-### {{ method.ko.title }} {#{{ method.id }}}
-
-{{ method.ko.summary }}
-
-</div>
-{% endfor %}
-
-</div>
-
-{% include research-figure.html topic="architecture" caption="임무 목표와 제약조건을 바탕으로 궤도와 궤적, 시스템, 통신 운용을 연계해 분석하고 최적화하며, 실현 가능성을 평가해 설계를 다듬습니다." alt="임무 목표와 제약조건에서 출발해 궤도·궤적과 기동, 위성·탐사선과 탑재체, 통신과 운용의 연계 모델을 구성하고, 성능, 실현 가능성, 민감도, 위험 평가를 설계에 반영하는 개념도." %}
-
-{% include section.html %}
-
-## 탐사임무 연구 {#applications}
-
-주요 연구분야와 핵심 이론을 달·행성 및 심우주 탐사임무와 행성 진입·하강·착륙 문제에 적용합니다.
-
-### {% include icon.html icon="fa-solid fa-moon" %}{% include research-title.html id="planetary" %} {#planetary}
+{% include research-summary.html group="areas" id="area-architecture" %}
 
 달과 화성 등 태양계 천체를 탐사하는 임무를 설계합니다. 지구 출발부터 전이궤도, 목적지 도착 이후의 운용까지 임무 전체를 다룹니다.
 
@@ -82,19 +56,45 @@ SEARCH Lab은 우주비행역학과 우주탐사 임무설계를 기반으로 �
 - 탐사선, 표면 관측 대상, 지구 사이의 관측과 통신 기하 분석
 - 관측과 통신 가능 시간을 고려한 탐사선 운용 시나리오 설계
 
+#### {% include research-title.html group="methods" id="architecture" %} {#architecture}
+
+{% include research-summary.html id="architecture" %}
+
+{% include research-figure.html topic="architecture" caption="임무 목표와 제약조건을 바탕으로 궤도와 궤적, 시스템, 통신 운용을 연계해 분석하고 최적화하며, 실현 가능성을 평가해 설계를 다듬습니다." alt="임무 목표와 제약조건에서 출발해 궤도·궤적과 기동, 위성·탐사선과 탑재체, 통신과 운용의 연계 모델을 구성하고, 성능, 실현 가능성, 민감도, 위험 평가를 설계에 반영하는 개념도." %}
+
+{% include section.html %}
+
+### <span class="research-area-number" aria-hidden="true">02</span>{% include research-title.html group="areas" id="area-mission-analysis" %} {#area-mission-analysis}
+
+{% include research-summary.html group="areas" id="area-mission-analysis" %}
+
+#### {% include research-title.html group="methods" id="astrodynamics" %} {#astrodynamics}
+
+{% include research-summary.html id="astrodynamics" %}
+
 #### 행성 간 임무설계 {#interplanetary}
 
 지구에서 화성 같은 다른 행성으로 가는 전이궤도를 설계합니다. 출발일과 비행시간에 따른 발사에너지, 도착 조건, 발사장 제약을 함께 분석해 발사 기회를 찾고 궤적 보정 기동을 계획합니다.
 
 {% include research-figure.html image="mars-transfer-porkchop-trajectory.jpg" width="2600" height="1167" caption="2035년 지구–화성 전이궤도 설계 예. (a) 출발일과 비행시간에 따른 발사에너지(C3) 분포와 나로우주센터 발사 가능 범위를 나타낸 포크찹 플롯, (b) 2035년 5월 출발해 12월 화성 대기권에 진입하는 전이궤도와 궤적 보정 기동(TCM)." alt="(a) 2035년 출발일을 가로축, 비행시간을 세로축으로 한 발사에너지 C3 등고선 도표에 기준 해, 최소 C3 대안, 나로우주센터 발사 가능 범위, 진입 속도 조건을 만족하는 해를 표시한 그림. (b) 태양을 중심으로 지구와 화성 궤도, 2035년 5월 26일 지구 출발부터 12월 12일 화성 진입까지의 200일 전이궤도와 네 차례의 궤적 보정 기동 지점을 표시한 그림." credit="한국항공우주연구원, 우주항공청 스페이스챌린지사업 화성 EDL 핵심기술 개발 과제" %}
 
-#### 동역학계 이론과 다체 궤도역학 {#multi-body-dynamics}
+{% include section.html %}
+
+### <span class="research-area-number" aria-hidden="true">03</span>{% include research-title.html group="areas" id="area-trajectory" %} {#area-trajectory}
+
+{% include research-summary.html group="areas" id="area-trajectory" %}
+
+<div id="multi-body-dynamics" aria-hidden="true"></div>
+
+#### {% include research-title.html group="methods" id="dynamical-systems" %} {#dynamical-systems}
+
+{% include research-summary.html id="dynamical-systems" %}
 
 삼체문제의 라그랑주점, 주기궤도, 불변다양체 같은 동역학 구조를 달과 행성 탐사 궤도 설계에 활용합니다.
 
 {% include research-figure.html image="cr3bp-manifolds.png" width="2400" height="990" caption="지구–달 원형제한삼체문제의 동역학 구조. (a) 회전좌표계의 다섯 라그랑주점(L1–L5)과 주어진 에너지에서 탐사선이 들어갈 수 없는 금지영역(회색). 큰 점은 지구, 작은 점은 달입니다. (b) 달 부근 확대. L1과 L2 주위의 주기궤도(검은색)에 접근하는 안정 다양체(파란색)와 멀어지는 불안정 다양체(주황색)가 지구 영역에서 달 영역을 거쳐 바깥으로 이어지는 통로를 만듭니다. 이러한 구조가 저에너지 전이 설계의 바탕이 됩니다." alt="(a) 지구–달 회전좌표계에서 지구와 달, 라그랑주점 L1부터 L5의 위치와 고리 모양의 회색 금지영역을 나타낸 그림. 달 부근에 확대 영역이 점선 상자로 표시되어 있습니다. (b) 달 부근 확대 그림. L1과 L2 주위의 검은색 주기궤도, 왼쪽 지구 영역에서 L1 주기궤도로 들어오는 파란색 관, L1 주기궤도에서 달 쪽으로 뻗는 주황색 관, 달 쪽에서 L2 주기궤도로 들어가는 파란색 관, L2 주기궤도에서 바깥으로 나가는 주황색 관을 나타냅니다." credit="SEARCH Lab" %}
 
-##### 지구–달 사이클러 궤도 {#cycler}
+#### 지구–달 사이클러 궤도 {#cycler}
 
 사이클러는 지구와 달 사이를 주기적으로 오가며 두 천체를 반복해서 지나가는 궤도입니다. 이상적인 모델에서는 추진 없이 왕복을 반복하므로, 지구와 달 사이의 정기 수송이나 반복 관측에 쓸 수 있는 후보 궤도가 됩니다.
 
@@ -116,7 +116,27 @@ SEARCH Lab은 이상적인 모델에서 안정한 사이클러가 실제 환경�
 
 {% include section.html %}
 
-### {% include icon.html icon="fa-solid fa-parachute-box" %}{% include research-title.html id="entry-systems" %} {#entry-systems}
+### <span class="research-area-number" aria-hidden="true">04</span>{% include research-title.html group="areas" id="area-optimal-control" %} {#area-optimal-control}
+
+{% include research-summary.html group="areas" id="area-optimal-control" %}
+
+<div id="guidance-control" aria-hidden="true"></div>
+
+#### {% include research-title.html group="methods" id="optimization" %} {#optimization}
+
+{% include research-summary.html id="optimization" %}
+
+#### {% include research-title.html group="methods" id="ai-machine-learning" %} {#ai-machine-learning}
+
+{% include research-summary.html id="ai-machine-learning" %}
+
+태양돛의 화성 전이궤도에 적용한 연구는 [자세와 궤도 통합 제어](#integrated-attitude-orbit-control)에서 소개합니다.
+
+{% include section.html %}
+
+### <span class="research-area-number" id="entry-systems" aria-hidden="true">05</span>{% include research-title.html group="areas" id="area-edl" %} {#area-edl}
+
+{% include research-summary.html group="areas" id="area-edl" %}
 
 화성 진입·하강·착륙은 SEARCH Lab이 가장 집중하는 연구분야입니다. 지구 재진입과 열방호시스템도 함께 다룹니다.
 
@@ -178,6 +198,18 @@ SEARCH Lab은 화성 탐사선이 대기권에 진입해 속도를 줄이고 지
 {% include research-figure.html image="reentry-trajectory-heating.png" width="2400" height="840" caption="시료귀환 캡슐의 탄도 재진입 해석 예. (a) 진입 비행경로각(γ)에 따른 고도–속도 궤적과 최대 가열, 최대 감속 지점. (b) 정체점 열유속의 시간 이력과 총 가열량(Q). 실선은 대류 가열과 복사 가열의 합, 점선은 복사 가열입니다. (c) 진입각에 따른 최대 열유속과 총 가열량. 진입각이 깊으면 최대 열유속이 커지고, 얕으면 가열 시간이 길어져 총 가열량이 커집니다. 회색 영역은 캡슐이 대기를 스치고 다시 벗어나는 구간입니다. 고도 120 km에서 진입속도 12 km/s, 탄도계수 100 kg/m², 노즈 반경 0.2 m인 대표 조건과 미국 표준대기 1976을 가정했고, 지구 자전은 고려하지 않았습니다. 대류 가열은 Detra–Kemp–Riddell 식, 복사 가열은 Tauber–Sutton 식으로 계산했습니다. 같은 방법으로 계산한 하야부사 귀환 캡슐의 최대 열유속은 공개된 해석값(Ishii 외, 2008)과 진입각 −11°~−14°에서 6% 이내로 일치합니다." alt="(a) 진입 비행경로각 −8°, −10°, −12°에 대한 고도–속도 궤적. 세 궤적 모두 고도 약 56~60 km에서 최대 가열, 약 43~49 km에서 최대 감속 지점이 표시되어 있습니다. (b) 진입 후 시간에 따른 정체점 열유속. 대류와 복사를 합한 최대값은 −8°에서 약 1,180 W/cm², −10°에서 약 1,450 W/cm², −12°에서 약 1,690 W/cm²이고, 이 가운데 복사 가열은 각각 약 150, 240, 330 W/cm²입니다. 총 가열량은 각각 33.1, 28.5, 25.9 kJ/cm²입니다. (c) 진입각 4°~16°에 대한 최대 열유속(증가하는 실선)과 총 가열량(감소하는 점선), 약 5.4°보다 얕은 대기 이탈 영역을 회색으로 나타낸 그림." credit="SEARCH Lab" %}
 
 {% include research-figure.html topic="reentry" caption="시료귀환 캡슐의 단면 개념도. 이탈 충격파와 고온 충격층, 정체점 가열, 전방동체 삭마재와 후방동체 열방호재의 구성을 나타내며, 오른쪽 확대도는 삭마재 내부의 온도 분포와 두께 산정 기준인 접합면 온도 한계를 보여줍니다. 형상과 두께는 축척을 따르지 않습니다." alt="극초음속 유동과 이탈 충격파를 마주한 시료귀환 캡슐의 단면. 정체점, 전방동체 삭마재, 후방동체 열방호재, 구조체, 시료 용기를 구분하고, 확대도에 탄화층, 열분해층, 미반응층, 접합층, 구조체의 적층과 온도 분포를, 아래에 재진입 궤적부터 공력가열 환경, 열방호시스템 두께 산정, 아크젯 시험과 비행시험까지의 해석 흐름을 나타낸 개념도." %}
+
+{% include section.html %}
+
+### <span class="research-area-number" aria-hidden="true">06</span>{% include research-title.html group="areas" id="area-gnc" %} {#area-gnc}
+
+{% include research-summary.html group="areas" id="area-gnc" %}
+
+#### {% include research-title.html group="methods" id="attitude-dynamics-control" %} {#attitude-dynamics-control}
+
+{% include research-summary.html id="attitude-dynamics-control" %}
+
+착륙 단계의 항법과 유도·제어는 [화성 진입·하강·착륙](#edl)에서, 태양돛의 자세와 궤도를 함께 제어하는 연구는 [자세와 궤도 통합 제어](#integrated-attitude-orbit-control)에서 소개합니다.
 
 {% include section.html %}
 
