@@ -166,7 +166,7 @@ main[data-page=home] .home-area-list {
 }
 main[data-page=home] .home-area {
   display: grid;
-  grid-template-columns: 32px minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 0 14px;
   align-items: center;
   padding: 22px var(--card-padding);
@@ -183,9 +183,16 @@ main[data-page=home] .home-area:hover, main[data-page=home] .home-area:focus-vis
 main[data-page=home] .home-area:hover h3 {
   color: var(--primary);
 }
-main[data-page=home] .home-area > .home-number {
-  align-self: start;
-  padding-top: 6px;
+main[data-page=home] .home-area-copy {
+  position: relative;
+  min-width: 0;
+  padding-left: 44px;
+}
+main[data-page=home] .home-area-copy .home-number {
+  position: absolute;
+  top: 6px;
+  left: 0;
+  line-height: 1.55;
 }
 main[data-page=home] .home-area h3 {
   font-size: var(--card-title-size);
@@ -327,6 +334,7 @@ main[data-page=home] .home-related-copy p {
   line-height: 1.7;
 }
 main[data-page=home] .home-related-copy .home-topic-link {
+  align-self: start;
   margin-top: 6px;
 }
 main[data-page=home] .home-join {
@@ -451,8 +459,10 @@ main[data-page=home] .home-advisory .text-link {
   }
   main[data-page=home] .home-area {
     padding: 18px 16px;
-    grid-template-columns: 24px minmax(0, 1fr) auto;
     gap: 0 10px;
+  }
+  main[data-page=home] .home-area-copy {
+    padding-left: 34px;
   }
   main[data-page=home] .home-topic-image {
     display: block;
