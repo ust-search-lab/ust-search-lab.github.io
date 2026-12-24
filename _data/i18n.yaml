@@ -30,7 +30,6 @@ ko:
   news-page: /news/
   post-date-format: "%Y년 %-m월 %-d일"
   post-author: 작성자
-  post-new: 새 글
   post-published: 게시일
   post-updated: 수정일
   post-previous: 이전 글
@@ -67,7 +66,6 @@ en:
   news-page: /en/news/
   post-date-format: "%B %-d, %Y"
   post-author: Author
-  post-new: New post
   post-published: Published on
   post-updated: Updated on
   post-previous: Previous post
