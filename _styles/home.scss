@@ -83,7 +83,7 @@ main[data-page="home"] {
     .home-advisory { grid-template-columns: minmax(0, 1fr); }
     .home-news { margin-top: 30px; }
     .home-news-item { grid-template-columns: minmax(0, 1fr); gap: 8px; }
-    .home-news-item time { padding-top: 0; }
+    .home-news-item time { padding-top: 0; text-align: left; }
     .home-section-heading { margin-bottom: 24px; }
     .home-topic-grid { grid-template-columns: 1fr; gap: var(--card-gap); }
     .home-topic, .home-topic:nth-last-child(3) { display: flex; flex-direction: column; grid-row: auto; margin-bottom: 0; }

@@ -14,3 +14,19 @@
   source: Owner-provided manuscript and peer-review information, 2026-10-08
   citation: Jae-ik Park. Assessment of Attitude Assumptions in Three-Degree-of-Freedom InSight Mars EDL Simulation. Journal of Astronomy and Space Sciences. Peer review in progress.
   search: 박재익 JASS InSight 화성 EDL 3DOF 3-DOF 자세 가정 peer review under review 심사 중
+
+- id: under-review:mars-earth-optical-downlink-receiver-model-sensitivity
+  title: 'Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models'
+  authors:
+    - Jae-ik Park
+  researcher_ids:
+    - jae-ik-park
+  category: journal
+  status: under_review
+  scope: international
+  indexing: SCIE
+  details: Optical and Quantum Electronics
+  journal_source: https://link.springer.com/journal/11082
+  source: Journal submission status (revision requested), 2026-12-24
+  citation: 'Jae-ik Park. Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models. Optical and Quantum Electronics. Peer review in progress.'
+  search: 박재익 OQE Optical and Quantum Electronics 화성 지구 광통신 M-PPM APD peer review under review 심사 중

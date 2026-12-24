@@ -109,8 +109,6 @@ the consultation and quotation process, and a project inquiry action. This
 replaces the earlier concept-stage wording without changing publication status.
 Use the existing professional record without inventing clients, commercial
 results, prices, or institutional endorsement.
-The research and business rationale is in `_guides/consulting-strategy.md`, which
-is excluded from the published site with the rest of `_guides/`.
 
 ## Content manager and public resources
 
