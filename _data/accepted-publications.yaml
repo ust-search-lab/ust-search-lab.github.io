@@ -19,19 +19,27 @@
   search: 박재익 JASE 항공우주시스템공학회지 화성 대기 진입-감속-착륙 기술 개발을 위한 통합 시뮬레이션 기반 시스템 설계 절차 게재 승인 출판 대기 accepted awaiting publication
 
 - id: accepted:martian-edl-communication-architecture
-  title: Comparative Analysis of Mars EDL Communication Architecture
+  title: Comparative Analysis of Martian Atmospheric Entry-Descent-Landing Communication Architectures
+  title_aliases:
+    - Comparative Analysis of Mars EDL Communication Architecture
   authors:
     - Jae-ik Park
     - Sangil Ahn
   category: journal
-  status: accepted
+  status: published
   accepted_date: '2026-05-11'
+  date: '2026-12'
+  year: 2026
   scope: domestic
-  details: The Journal of Korean Institute of Communications and Information Sciences (J-KICS)
+  doi: 10.7840/kics.2026.51.12.2355
+  link: https://doi.org/10.7840/kics.2026.51.12.2355
+  details: The Journal of Korean Institute of Communications and Information Sciences (J-KICS), 51(12), 2355-2366
   journal_source: https://journal.kics.or.kr/static/aim
-  source: Owner-provided acceptance information, 2026-10-03
-  citation: Jae-ik Park, Sangil Ahn. Comparative Analysis of Mars EDL Communication Architecture. The Journal of Korean Institute of Communications and Information Sciences. Accepted 2026-05-11; awaiting publication.
-  search: 박재익 안상일 JKICS J-KICS 한국통신학회논문지 게재 승인 출판 대기 accepted awaiting publication
+  source: Owner-provided acceptance information, 2026-10-03; owner-provided publication notice, 2026-12-24
+  verification_source: https://journal.kics.or.kr/digital-library/109651
+  note: 게재지 공식 논문 페이지에서 제목, 권호, 쪽수, DOI, 발행월을 확인했습니다 (2026-12-24).
+  citation: Jae-ik Park, Sangil Ahn. Comparative Analysis of Martian Atmospheric Entry-Descent-Landing Communication Architectures. The Journal of Korean Institute of Communications and Information Sciences, 51(12), 2355-2366, 2026.
+  search: 박재익 안상일 JKICS J-KICS 한국통신학회논문지 화성 EDL 통신 아키텍처
 
 - id: accepted:mars-edl-atmospheric-representations
   title: Design-Metric Bias Assessment of Atmospheric Representations for Mars Entry, Descent, and Landing
@@ -52,18 +60,25 @@
   title: Assessment of Korean Technology Gaps and a Stepwise Verification Strategy for Thermal Protection Systems in Mars Entry, Descent, and Landing
   title_aliases:
     - 'Mars EDL Thermal Protection Systems: Technology Gap Analysis and Phased Verification Strategy for Korea'
+    - 화성 대기 진입-감속-착륙 열보호시스템의 국내 기술 공백 분석과 단계적 검증 전략
   authors:
     - Jae-ik Park
     - Seongwon Kim
   category: journal
-  status: accepted
+  status: published
   accepted_date: '2026-09-18'
+  date: '2026-12'
+  year: 2026
   scope: domestic
-  details: Journal of the Korean Society for Aeronautical and Space Sciences (JKSAS)
+  doi: 10.5139/jksas.2026.54.12.1375
+  link: https://doi.org/10.5139/JKSAS.2026.54.12.1375
+  details: Journal of the Korean Society for Aeronautical and Space Sciences (JKSAS), 54(12), 1375-1388
   journal_source: https://journal2.ksas.or.kr/
   source: Owner-provided acceptance information, 2026-10-03
-  citation: 'Jae-ik Park, Seongwon Kim. Assessment of Korean Technology Gaps and a Stepwise Verification Strategy for Thermal Protection Systems in Mars Entry, Descent, and Landing. Journal of the Korean Society for Aeronautical and Space Sciences. Accepted 2026-09-18; awaiting publication.'
-  search: 박재익 JKSAS 한국항공우주학회지 게재 승인 출판 대기 accepted awaiting publication
+  verification_source: https://journal2.ksas.or.kr/
+  note: 게재지 공식 사이트의 2026년 12월호 목차에서 제목, 권호, 쪽수, DOI를 확인했습니다 (2026-12-24).
+  citation: 'Jae-ik Park, Seongwon Kim. Assessment of Korean Technology Gaps and a Stepwise Verification Strategy for Thermal Protection Systems in Mars Entry, Descent, and Landing. Journal of the Korean Society for Aeronautical and Space Sciences, 54(12), 1375-1388, 2026.'
+  search: 박재익 김성원 JKSAS 한국항공우주학회지 화성 대기 진입-감속-착륙 열보호시스템의 국내 기술 공백 분석과 단계적 검증 전략
 
 - id: accepted:orbital-data-center-altitude
   title: Mass-Penalty-Based Altitude Selection for Orbital Data Centers
