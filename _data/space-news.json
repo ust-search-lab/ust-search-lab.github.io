@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:42:31+09:00",
+  "updated_at": "2026-12-24T16:52:55+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-24T04:42:31+09:00",
-      "last_success_at": "2026-12-24T04:42:31+09:00",
+      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
+      "last_success_at": "2026-12-24T16:52:55+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-24T04:42:31+09:00",
-      "last_success_at": "2026-12-24T04:42:31+09:00",
+      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
+      "last_success_at": "2026-12-24T16:52:55+09:00",
       "items": [
         {
           "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -280,8 +280,8 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-24T04:42:31+09:00",
-      "last_success_at": "2026-12-24T04:42:31+09:00",
+      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
+      "last_success_at": "2026-12-24T16:52:55+09:00",
       "items": [
         {
           "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -319,6 +319,18 @@
           "language": "en",
           "topics": [
             "mission"
+          ]
+        },
+        {
+          "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+          "date": "2026-12-23",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
           ]
         },
         {
@@ -406,7 +418,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -420,18 +433,6 @@
             "demonstration"
           ],
           "stale": false
-        },
-        {
-          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-          "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-          "date": "2026-12-18",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ]
         }
       ]
     },
@@ -545,13 +546,13 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-24T04:42:31+09:00",
+      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
-          "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
-          "date": "2026-12-14",
+          "title": "Latest updates: BepiColombo's arrival at Mercury",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+          "date": "2026-12-23",
           "source_id": "esa",
           "source": "ESA",
           "region": "international",
@@ -561,9 +562,9 @@
           ]
         },
         {
-          "title": "Latest updates: BepiColombo's arrival at Mercury",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-          "date": "2026-12-10",
+          "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+          "date": "2026-12-14",
           "source_id": "esa",
           "source": "ESA",
           "region": "international",
@@ -707,8 +708,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-24T04:42:31+09:00",
-      "last_success_at": "2026-12-24T04:42:31+09:00",
+      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
+      "last_success_at": "2026-12-24T16:52:55+09:00",
       "items": [
         {
           "title": "Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
@@ -841,6 +842,30 @@
       ]
     },
     {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "date": "2026-12-23",
+      "source_id": "esa",
+      "source": "ESA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "date": "2026-12-23",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
       "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
       "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
       "date": "2026-12-22",
@@ -938,7 +963,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "Scientific Findings from the Smart Lander for Investigating Moon (SLIM) Published in Science and Science Advances (Japanese Only)",
@@ -965,18 +991,6 @@
         "demonstration"
       ],
       "stale": false
-    },
-    {
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "date": "2026-12-18",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ]
     },
     {
       "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -1051,18 +1065,6 @@
         "mission",
         "satellites",
         "demonstration"
-      ]
-    },
-    {
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "date": "2026-12-10",
-      "source_id": "esa",
-      "source": "ESA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
       ]
     },
     {
