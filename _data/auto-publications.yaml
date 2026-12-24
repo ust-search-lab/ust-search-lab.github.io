@@ -84,6 +84,24 @@
     Lunar Orbiter Flight Operation
   researcher_ids:
   - jae-ik-park
+- doi: 10.5140/jass.2026.43.4.227
+  date: '2026-12-15'
+  year: 2026
+  publisher: Journal of Astronomy and Space Sciences
+  status: published
+  details: Journal of Astronomy and Space Sciences, 43, No. 4, 227-243, 2026-12-15
+  details_en: Journal of Astronomy and Space Sciences, 43, No. 4, 227-243, 2026-12-15
+  link: https://doi.org/10.5140/jass.2026.43.4.227
+  id: doi:10.5140/jass.2026.43.4.227
+  _target: accepted:orbital-data-center-altitude
+  _source_id: doi:10.5140/jass.2026.43.4.227
+  _source: crossref
+  verification_source: https://api.crossref.org/works/10.5140%2Fjass.2026.43.4.227
+  _identity: confirmed
+  category: journal
+  title: Mass-Penalty-Based Altitude Selection for Orbital Data Centers
+  researcher_ids:
+  - jae-ik-park
 - year_basis: application_year
   country: KR
   _target: legacy-078
@@ -108,6 +126,17 @@
   - jae-ik-park
 - year_basis: application_year
   country: KR
+  _target: legacy-076
+  _source_id: patent:KR101414146B1
+  _source: patents
+  verification_source: https://patents.google.com/patent/KR101414146B1/en
+  _identity: confirmed
+  category: patent
+  title: Antenna platform
+  researcher_ids:
+  - jae-ik-park
+- year_basis: application_year
+  country: KR
   _target: legacy-075
   _source_id: patent:KR102091031B1
   _source: patents
@@ -127,17 +156,6 @@
   _identity: confirmed
   category: patent
   title: Method for detecting error gps carrier phase measurements
-  researcher_ids:
-  - jae-ik-park
-- year_basis: application_year
-  country: KR
-  _target: legacy-076
-  _source_id: patent:KR20140058136A
-  _source: patents
-  verification_source: https://patents.google.com/patent/KR20140058136A/en
-  _identity: confirmed
-  category: patent
-  title: Antenna platform
   researcher_ids:
   - jae-ik-park
 - year_basis: application_year
