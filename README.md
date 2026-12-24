@@ -4,7 +4,7 @@
 
 # SEARCH Lab Website
 
-Official website of SEARCH Lab (Space Exploration ARCHitecture Laboratory) at UST.
+Official website of SEARCH Lab (Space Exploration Architecture Lab) at UST.
 
 Visit **[ust-search-lab.github.io](https://ust-search-lab.github.io)**
 
@@ -158,13 +158,15 @@ Content cards use 24px padding/gaps on desktop and 20px padding/16px gaps at
 700px and below. Use `--card-title-size` for card headings and `--meta-size`
 for dates and authors instead of defining slightly different sizes per page.
 
-Use `SEARCH Lab` in running text. General introductions and recruitment copy
-cover space mission design and technology demonstration from Earth orbit to
-deep space. Keep the six application areas in the same order across both
+Use `SEARCH Lab` in running text. General introductions describe
+exploration missions to the Moon, Mars and deep space, matching the lab
+introduction on the UST site; recruitment copy covers space mission design and
+technology demonstration. Keep the six application areas in the same order across both
 languages, with constellation design under Earth-Orbit Mission Design.
 
 In current Korean research copy, use `궤도·궤적`, `지구궤도`, `궤도해석`,
-`궤도삽입`, and `우주임무 설계` consistently. Preserve official titles and
+`궤도삽입`, and `우주임무 설계` consistently. Write CubeSat as `초소형위성` in Korean
+copy, and `CubeSat` on English pages. Preserve official titles and
 historical source wording. About, Research, and For Students describe research
 linked to national R&D programs, with participation scope and responsibilities
 determined by research topics and project schedules; keep this principle

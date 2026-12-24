@@ -9,7 +9,7 @@ nav:
 # {% include icon.html icon="fa-solid fa-rocket" %}Research
 {: .page-title }
 
-SEARCH Lab builds on astrodynamics and dynamical systems theory to design **space mission architectures** spanning Earth orbit and deep-space exploration. We combine orbit and trajectory analysis, guidance and attitude control, numerical optimization, AI and machine learning, and systems analysis to assess mission feasibility and study approaches to in-space demonstration.
+Building on astrodynamics and space exploration mission design, SEARCH Lab studies the **architecture** of exploration missions to the Moon, Mars, and deep space. We analyze how trajectories and systems interact from the perspective of the whole mission, assess feasibility, and seek better designs and operations.
 {: .page-intro }
 
 <nav class="research-nav" aria-label="Research areas">
@@ -266,6 +266,10 @@ Deep-space optical communications uses lasers to exchange data between spacecraf
 - Combined radio-frequency (RF) and optical operations, transmission scheduling, and technology demonstration scenarios
 
 {% include research-figure.html topic="optical-communications" caption="A conceptual laser downlink from a spacecraft to a ground telescope. Distance, pointing error, atmospheric conditions, and contact time affect data transmission performance." alt="A laser downlink from a spacecraft terminal through the atmosphere to a ground telescope, showing range, beam spread, pointing loss, power and optics, weather and link availability, and contact time and data return." %}
+
+Related publications:
+
+- Jae-ik Park, Sangil Ahn, "[Comparative Analysis of Martian Atmospheric Entry-Descent-Landing Communication Architectures](https://doi.org/10.7840/kics.2026.51.12.2355)," *The Journal of Korean Institute of Communications and Information Sciences* (2026).
 
 #### Receiver-model analysis of Mars–Earth optical links {#mars-optical-downlink}
 

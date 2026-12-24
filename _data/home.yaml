@@ -2,7 +2,7 @@ ko:
   identity: UST 우주탐사 아키텍처 연구실
   headline: 우주비행역학에서
   headline_accent: 우주탐사 아키텍처까지
-  intro_description: SEARCH Lab은 실현 가능한 우주임무를 설계하고 실증합니다.
+  intro_description: SEARCH Lab은 달과 화성, 그리고 심우주를 향한 탐사임무를 구상하고 설계합니다.
   research_path: research/
   news_title: 공지사항
   news_all: 공지사항 전체 보기
@@ -25,10 +25,10 @@ ko:
   contact_link: 연락처
   contact_path: contact/
 en:
-  identity: UST SPACE EXPLORATION ARCHITECTURE LABORATORY
+  identity: UST SPACE EXPLORATION ARCHITECTURE LAB
   headline: From astrodynamics
   headline_accent: to space exploration architecture
-  intro_description: SEARCH Lab designs feasible space missions and demonstrates enabling technologies.
+  intro_description: SEARCH Lab conceives and designs exploration missions to the Moon, Mars, and deep space.
   research_path: en/research/
   news_title: Latest news
   news_all: View all news

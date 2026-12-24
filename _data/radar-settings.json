@@ -14,6 +14,6 @@
     {"id": "entry", "ko": "진입·하강·착륙·열방호", "en": "Entry, descent, landing & thermal protection", "keywords": ["entry descent", "powered descent", "aerocapture", "aerobraking", "thermal protection", "atmospheric entry", "reentry", "re entry", "planetary landing"]},
     {"id": "sail", "ko": "태양돛", "en": "Solar sails", "keywords": ["solar sail", "solar sails", "solar sailing", "solar radiation pressure"]},
     {"id": "optical", "ko": "우주 광통신", "en": "Space optical communications", "requires_space_context": true, "keywords": ["optical communication", "optical communications", "laser communication", "laser communications", "laser link"]},
-    {"id": "cubesat", "ko": "큐브샛·소형위성", "en": "CubeSats & small satellites", "keywords": ["cubesat", "cubesats", "small satellite", "small satellites", "nanosatellite", "nanosatellites"]}
+    {"id": "cubesat", "ko": "초소형위성·소형위성", "en": "CubeSats & small satellites", "keywords": ["cubesat", "cubesats", "small satellite", "small satellites", "nanosatellite", "nanosatellites"]}
   ]
 }
