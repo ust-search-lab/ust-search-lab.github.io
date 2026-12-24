@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:52:55+09:00",
+  "updated_at": "2026-12-25T04:40:15+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
-      "last_success_at": "2026-12-24T16:52:55+09:00",
+      "last_retrieved_at": "2026-12-25T04:40:15+09:00",
+      "last_success_at": "2026-12-25T04:40:15+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
-      "last_success_at": "2026-12-24T16:52:55+09:00",
+      "last_retrieved_at": "2026-12-25T04:40:15+09:00",
+      "last_success_at": "2026-12-25T04:40:15+09:00",
       "items": [
         {
           "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -279,8 +279,8 @@
       "name": "NASA",
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
-      "status": "ok",
-      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
+      "status": "partial",
+      "last_retrieved_at": "2026-12-25T04:40:15+09:00",
       "last_success_at": "2026-12-24T16:52:55+09:00",
       "items": [
         {
@@ -294,7 +294,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -307,7 +308,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Christmas in Low Earth Orbit",
@@ -319,7 +321,8 @@
           "language": "en",
           "topics": [
             "mission"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -331,7 +334,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
@@ -343,7 +347,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -368,7 +373,8 @@
           "topics": [
             "exploration",
             "satellites"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
@@ -406,7 +412,7 @@
             "mission",
             "exploration"
           ],
-          "stale": false
+          "stale": true
         },
         {
           "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
@@ -419,7 +425,7 @@
           "topics": [
             "exploration"
           ],
-          "stale": false
+          "stale": true
         },
         {
           "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -432,7 +438,7 @@
           "topics": [
             "demonstration"
           ],
-          "stale": false
+          "stale": true
         }
       ]
     },
@@ -546,7 +552,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
+      "last_retrieved_at": "2026-12-25T04:40:15+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -707,8 +713,7 @@
       "name": "JAXA",
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
-      "status": "ok",
-      "last_retrieved_at": "2026-12-24T16:52:55+09:00",
+      "status": "stale",
       "last_success_at": "2026-12-24T16:52:55+09:00",
       "items": [
         {
@@ -722,7 +727,8 @@
           "topics": [
             "satellites",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Scientific Findings from the Smart Lander for Investigating Moon (SLIM) Published in Science and Science Advances (Japanese Only)",
@@ -735,7 +741,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Images captured by the Super Hi-Vision Camera onboard the Martian Moons eXploration (MMX) spacecraft",
@@ -747,7 +754,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "JAXA and DigiOn, Inc. Begin Co-Creation Activities for a Cognitive Support Service Business Leveraging SAR Satellite Data and Generative AI (Japanese Only)",
@@ -759,7 +767,8 @@
           "language": "en",
           "topics": [
             "satellites"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Completion of the Initial Critical Operations Phase of the Martian Moons eXploration (MMX) Spacecraft",
@@ -771,7 +780,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Launch result of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle flight No.10",
@@ -784,7 +794,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "Launch time of the Martian Moons eXploration (MMX) spacecraft aboard H3 Launch Vehicle Flight No.10",
@@ -797,7 +808,8 @@
           "topics": [
             "exploration",
             "demonstration"
-          ]
+          ],
+          "stale": true
         }
       ]
     }
@@ -814,7 +826,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -827,7 +840,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Christmas in Low Earth Orbit",
@@ -839,7 +853,8 @@
       "language": "en",
       "topics": [
         "mission"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Latest updates: BepiColombo's arrival at Mercury",
@@ -863,7 +878,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
@@ -875,7 +891,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -900,7 +917,8 @@
       "topics": [
         "exploration",
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
@@ -913,7 +931,8 @@
       "topics": [
         "satellites",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
@@ -951,7 +970,7 @@
         "mission",
         "exploration"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
@@ -964,7 +983,7 @@
       "topics": [
         "exploration"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "Scientific Findings from the Smart Lander for Investigating Moon (SLIM) Published in Science and Science Advances (Japanese Only)",
@@ -977,7 +996,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -990,7 +1010,7 @@
       "topics": [
         "demonstration"
       ],
-      "stale": false
+      "stale": true
     },
     {
       "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -1039,7 +1059,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
@@ -1126,7 +1147,8 @@
       "language": "en",
       "topics": [
         "satellites"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "누리호 발사환경 반영한 '한국형 인공위성 환경시험 규격' 제정",
@@ -1370,7 +1392,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "MMX lifts off to Mars’s moon Phobos",
@@ -1396,7 +1419,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "항우연, 누리호 단조립 치공구 대여... 체계종합기업 지원 본격화",
@@ -1421,7 +1445,8 @@
       "topics": [
         "exploration",
         "demonstration"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "NASA Satellites Observe Historic 2026 El Niño",
