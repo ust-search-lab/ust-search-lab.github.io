@@ -1,72 +1,3 @@
-# Main research areas, in the order and wording of the lab introduction on the UST site.
-# photo: the _data/home-images.yaml entry shown beside the area on the home page.
-areas:
-  - id: area-architecture
-    photo: planetary
-    icon: fa-solid fa-diagram-project
-    ko:
-      title: 달·행성 및 심우주 탐사 아키텍처
-      summary: >-
-        탐사의 과학적·기술적 목표를 실현하기 위한 임무 구성과 시스템 요구조건, 운용개념을 하나의 탐사임무라는 관점에서 연구합니다.
-    en:
-      title: Lunar, planetary, and deep-space exploration architectures
-      summary: >-
-        We study the mission configurations, system requirements, and concepts of operations needed to achieve scientific and technical exploration goals, treating them as parts of a single exploration mission.
-  - id: area-mission-analysis
-    photo: planetary
-    icon: fa-solid fa-moon
-    ko:
-      title: 우주임무설계 및 임무분석
-      summary: >-
-        추진, 유도·항법·제어, 구조·열, 전력, 통신, 탑재체, 지상운용 사이의 관계를 분석하고, 여러 요구조건과 제약을 고려해 적절한 임무 구성을 찾습니다.
-    en:
-      title: Space mission design and analysis
-      summary: >-
-        We analyze how propulsion, guidance, navigation and control, structures and thermal design, power, communications, payloads, and ground operations interact, and identify suitable mission configurations under multiple requirements and constraints.
-  - id: area-trajectory
-    photo: planetary
-    icon: fa-solid fa-route
-    ko:
-      title: 심우주 비행경로 설계 및 최적화
-      summary: >-
-        탐사선의 궤도와 비행경로, 기동과 관측·통신 시점을 분석하고, 추진제와 전력, 통신, 임무 일정에 맞는 비행경로를 설계합니다.
-    en:
-      title: Deep-space trajectory design and optimization
-      summary: >-
-        We analyze spacecraft orbits and flight paths and the timing of maneuvers, observations, and communications, and design trajectories that fit propellant, power, communications, and schedule constraints.
-  - id: area-optimal-control
-    photo: entry-systems
-    icon: fa-solid fa-chart-line
-    ko:
-      title: 최적제어 기반 궤적설계
-      summary: >-
-        최적제어와 수치최적화를 이용해 임무 제약을 만족하는 궤적과 기동을 설계합니다.
-    en:
-      title: Trajectory design based on optimal control
-      summary: >-
-        We use optimal control and numerical optimization to design trajectories and maneuvers that satisfy mission constraints.
-  - id: area-edl
-    photo: entry-systems
-    icon: fa-solid fa-parachute-box
-    ko:
-      title: 행성 진입·하강·착륙
-      summary: >-
-        대기환경의 불확실성 속에서 탐사선이 목표 지점에 안전하게 도달하도록 진입 조건, 비행궤적, 유도·제어, 열 및 감속 요구조건을 함께 연구합니다.
-    en:
-      title: Planetary entry, descent, and landing
-      summary: >-
-        We study entry conditions, trajectories, guidance and control, and thermal and deceleration requirements together so that a spacecraft can reach its target safely despite atmospheric uncertainty.
-  - id: area-gnc
-    photo: entry-systems
-    icon: fa-solid fa-compass
-    ko:
-      title: 자율항법 및 유도·제어
-      summary: >-
-        탐사선이 스스로 위치와 속도를 추정하고, 계획한 궤적과 자세를 따라 비행하도록 하는 항법과 유도·제어를 연구합니다.
-    en:
-      title: Autonomous navigation, guidance, and control
-      summary: >-
-        We study navigation, guidance, and control that allow a spacecraft to estimate its own position and velocity and follow its planned trajectory and attitude.
 methods:
   - id: astrodynamics
     icon: fa-solid fa-route
@@ -153,38 +84,46 @@ methods:
       summary: >-
         We translate mission objectives into system requirements and concepts of operations, integrating orbital, attitude, propulsion, communications, and operational constraints.
         From Earth orbit to deep space, we compare design alternatives in terms of performance, resources, and risk and assess overall feasibility and approaches to technology demonstration.
-# Topics beyond the main research areas.
-# tier: expansion (directions the lab is extending into) or related.
 applications:
-  - id: optical-communications
-    tier: expansion
-    ko:
-      title: 우주 통신·중계와 심우주 광통신
-      summary: 탐사임무의 통신·중계 구성을 비교하고, 탐사선의 궤적과 자세, 지상국 환경을 고려해 광통신 성능과 시스템 요구조건, 운용 방안을 연구합니다.
-    en:
-      title: Space communications, relay, and deep-space optical links
-      summary: We compare communications and relay configurations for exploration missions and study optical link performance, system requirements, and operations under spacecraft trajectory, attitude, and ground station environmental constraints.
-  - id: solar-sail
-    tier: expansion
-    ko:
-      title: 태양돛과 심우주 탐사
-      summary: 태양복사압에 의한 추력과 돛 자세의 관계를 분석해 장기 궤적과 미래 심우주 탐사 및 우주실증 임무를 설계합니다.
-    en:
-      title: Solar sails and deep-space exploration
-      summary: We study solar radiation pressure and sail attitude to design long-duration trajectories and plan future deep-space exploration and in-space demonstration missions.
-  - id: cubesat
-    tier: expansion
-    ko:
-      title: 초소형위성 개발과 우주실증
-      summary: 임무설계부터 지상시험과 궤도상 운용까지의 개발 과정을 다루며 초소형위성을 통한 기술 검증 방법을 연구합니다.
-    en:
-      title: CubeSat development and in-space demonstration
-      summary: We study CubeSat technology demonstration methods across the development process, from mission design and ground testing to in-orbit operations.
   - id: earth-orbit
-    tier: related
     ko:
       title: 지구궤도 임무설계
       summary: 지구관측 및 통신 군집위성과 우주데이터센터의 궤도 구성과 운용개념을 연구합니다.
     en:
       title: Earth-orbit mission design
       summary: We study orbital configurations and concepts of operations for observation and communications constellations and orbital datacenters.
+  - id: planetary
+    ko:
+      title: 달과 행성 탐사 임무설계
+      summary: 달과 행성 탐사의 목표에 맞는 궤도와 착륙지를 검토하고 관측과 통신 조건을 반영한 임무와 운용 시나리오를 설계합니다.
+    en:
+      title: Lunar and planetary mission design
+      summary: We design lunar and planetary missions by assessing orbits, landing sites, observation opportunities, and communications geometry to develop operations scenarios.
+  - id: entry-systems
+    ko:
+      title: 대기권 진입, 하강, 착륙과 열방호
+      summary: 화성 진입·하강·착륙(EDL)을 중심으로 지구 재진입까지 다루며 궤적, 감속하중, 열환경, 열방호시스템을 연구합니다.
+    en:
+      title: Atmospheric entry, descent, landing, and thermal protection
+      summary: We focus on Mars entry, descent, and landing (EDL) and also study Earth re-entry, examining trajectories, deceleration loads, thermal environments, and thermal protection systems.
+  - id: solar-sail
+    ko:
+      title: 태양돛과 심우주 탐사
+      summary: 태양복사압에 의한 추력과 돛 자세의 관계를 분석해 장기 궤적과 미래 심우주 탐사 및 우주실증 임무를 설계합니다.
+    en:
+      title: Solar sails and deep-space exploration
+      summary: We study solar radiation pressure and sail attitude to design long-duration trajectories and plan future deep-space exploration and in-space demonstration missions.
+  - id: optical-communications
+    ko:
+      title: 심우주 광통신
+      summary: 탐사선의 궤적과 자세, 지상국 환경을 고려해 광통신 성능, 시스템 요구조건, 운용 방안을 연구합니다.
+    en:
+      title: Deep-space optical communications
+      summary: We study optical link performance, system requirements, and operations under spacecraft trajectory, attitude, and ground station environmental constraints.
+  - id: cubesat
+    ko:
+      title: 초소형위성 개발과 우주실증
+      summary: 임무설계부터 지상시험과 궤도상 운용까지의 개발 과정을 다루며 초소형위성을 통한 기술 검증 방법을 연구합니다.
+    en:
+      title: CubeSat development and in-space demonstration
+      summary: We study CubeSat technology demonstration methods across the development process, from mission design and ground testing to in-orbit operations.

@@ -6,11 +6,10 @@ ko:
   research_path: research/
   news_title: 공지사항
   news_all: 공지사항 전체 보기
-  areas_eyebrow: CORE RESEARCH
-  areas_title: 주요 연구분야
-  expansion_eyebrow: EXPANDING RESEARCH
-  expansion_title: 확장 연구분야
-  related_title: 관련 연구
+  methods_eyebrow: THEORY & METHODS
+  methods_title: 우주임무 설계의 이론과 방법
+  applications_eyebrow: RESEARCH AREAS
+  applications_title: 우주임무 설계와 기술실증
   topic_link: 연구내용 보기
   advisory_eyebrow: INDUSTRY COLLABORATION
   advisory_title: 우주임무 기술자문
@@ -20,7 +19,7 @@ ko:
   advisory_path: consulting/
   join_eyebrow: JOIN SEARCH Lab
   join_title: 우주임무 설계를 함께 연구할 학생연구원을 모집합니다
-  join_description: 달과 화성, 그리고 그 너머를 향한 임무를 함께 구상하고 설계할 석사 및 박사과정 학생을 기다립니다.
+  join_description: 우주임무 설계와 기술실증에 관심이 있는 석사 및 박사과정 학생을 기다립니다.
   students_link: 학생연구원 안내
   students_path: students/
   contact_link: 연락처
@@ -33,11 +32,10 @@ en:
   research_path: en/research/
   news_title: Latest news
   news_all: View all news
-  areas_eyebrow: CORE RESEARCH
-  areas_title: Main research areas
-  expansion_eyebrow: EXPANDING RESEARCH
-  expansion_title: Expanding research
-  related_title: Related research
+  methods_eyebrow: THEORY & METHODS
+  methods_title: Theories and methods for space mission design
+  applications_eyebrow: RESEARCH AREAS
+  applications_title: Space mission design and technology demonstration
   topic_link: Explore this area
   advisory_eyebrow: INDUSTRY COLLABORATION
   advisory_title: Space Mission Advisory
@@ -47,7 +45,7 @@ en:
   advisory_path: en/consulting/
   join_eyebrow: JOIN SEARCH Lab
   join_title: Join us in space mission design research
-  join_description: We welcome prospective master's and doctoral students who want to conceive and design missions to the Moon, Mars, and beyond.
+  join_description: We welcome prospective master's and doctoral students interested in space mission design and technology demonstration.
   students_link: For Students
   students_path: en/students/
   contact_link: Contact

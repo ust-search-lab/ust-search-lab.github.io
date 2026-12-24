@@ -25,20 +25,20 @@ _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-tem
   Links appears between News and Contact.
 - Both home pages use `_includes/home.html`, with bilingual copy in
   `_data/home.yaml` and styles scoped to `main[data-page="home"]` in
-  `_styles/home.scss`. `_data/research-topics.yaml` holds three
-  lists. `areas` gives the six main research areas in the order and wording of
-  the lab introduction on the UST site; Home, About, Research and For Students
-  render this list. `methods` gives the core theories and methods; Research
-  places each one under the main area it supports, and For Students lists them
-  as study topics. `applications` gives the topics beyond the main areas with a
-  `tier`: `expansion` (communications and relay, solar sails, CubeSat
-  demonstration) or `related` (Earth orbit). Both Home and Research proceed
-  from main areas to expanding research to related research, and show each
-  topic once under the same name. On Home, the main areas appear in two photo
-  groups set by each area's `photo` value.
-  `_includes/research-title.html` and `_includes/research-summary.html` resolve
-  text by ID rather than array position. Keep each ID aligned with its Research
-  anchor; empty elements with earlier IDs preserve older links. Constellation design
+  `_styles/home.scss`. `_data/research-topics.yaml` provides the six core
+  theories and methods in this presentation order: astrodynamics and orbit
+  analysis, dynamical systems, guidance/control and numerical optimization,
+  attitude dynamics and control, AI/machine learning, and mission architecture
+  and systems analysis. Home and Research render this same
+  ordered list; Research uses its bilingual summaries, and For Students uses
+  the same titles with each method's bilingual `study` topics. About's inline
+  method/application lists use `_includes/research-topic-names.html` to keep
+  the names aligned. The six application
+  areas start with Earth-Orbit Mission Design. Home cards, Research headings,
+  and student research-area links share these application titles and ordering.
+  `_includes/research-title.html` resolves application headings by topic ID
+  rather than array position. Keep each topic ID aligned with its Research
+  anchor; optional method aliases preserve earlier anchors. Constellation design
   and orbital datacenters are subsections
   of `earth-orbit`, and integrated attitude/orbit control is
   detailed within `solar-sail` as an application of the shared methods.
@@ -57,7 +57,7 @@ _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-tem
   moves to the next new post when the site is rebuilt, with no time-based expiry.
   It pulses three times, then stays still; reduced motion preferences disable
   the animation. NEW identifies the latest post, not a visitor's read status.
-  The home page proceeds from the research topics to Research Radar, Space News and the student invitation;
+  The home page proceeds from research areas to Research Radar, Space News and the student invitation;
   KARI ground-test videos appear on the Research pages.
 - Publications combine citations generated from `_data/orcid.yaml` and
   `_data/sources.yaml` with the curated historical records described below.
@@ -158,11 +158,11 @@ Content cards use 24px padding/gaps on desktop and 20px padding/16px gaps at
 700px and below. Use `--card-title-size` for card headings and `--meta-size`
 for dates and authors instead of defining slightly different sizes per page.
 
-Use `SEARCH Lab` in running text. General introductions and recruitment copy
-describe exploration missions to the Moon, Mars and deep space, matching the
-lab introduction on the UST site. Keep the main research areas and the
-application topics in the same order across both languages, with constellation
-design under Earth-Orbit Mission Design.
+Use `SEARCH Lab` in running text. General introductions describe
+exploration missions to the Moon, Mars and deep space, matching the lab
+introduction on the UST site; recruitment copy covers space mission design and
+technology demonstration. Keep the six application areas in the same order across both
+languages, with constellation design under Earth-Orbit Mission Design.
 
 In current Korean research copy, use `궤도·궤적`, `지구궤도`, `궤도해석`,
 `궤도삽입`, and `우주임무 설계` consistently. Write CubeSat as `초소형위성` in Korean

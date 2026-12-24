@@ -13,41 +13,78 @@ SEARCH Lab은 우주비행역학과 우주탐사 임무설계를 기반으로 �
 {: .page-intro }
 
 <nav class="research-nav" aria-label="연구분야 바로가기">
-  <div class="research-nav-group">
-    <span class="research-nav-label">주요 연구분야</span>
-    <div class="research-nav-links">
-      {% for area in site.data.research-topics.areas %}<a href="#{{ area.id }}">{{ area.ko.title }}</a>
-      {% endfor %}
-    </div>
-  </div>
-  {% assign nav_topics = site.data.research-topics.applications | where: "tier", "expansion" %}
-  <div class="research-nav-group">
-    <span class="research-nav-label">확장 연구분야</span>
-    <div class="research-nav-links">
-      {% for topic in nav_topics %}<a href="#{{ topic.id }}">{{ topic.ko.title }}</a>
-      {% endfor %}
-    </div>
-  </div>
-  {% assign nav_topics = site.data.research-topics.applications | where: "tier", "related" %}
-  <div class="research-nav-group">
-    <span class="research-nav-label">관련 연구</span>
-    <div class="research-nav-links">
-      {% for topic in nav_topics %}<a href="#{{ topic.id }}">{{ topic.ko.title }}</a>
-      {% endfor %}
-    </div>
-  </div>
+  <a href="#methods">핵심 이론과 방법론</a>
+  <a href="#earth-orbit">지구궤도 임무설계</a>
+  <a href="#planetary">달과 행성 탐사</a>
+  <a href="#entry-systems">진입, 하강, 착륙과 열방호</a>
+  <a href="#solar-sail">태양돛</a>
+  <a href="#optical-communications">심우주 광통신</a>
+  <a href="#cubesat">초소형위성과 우주실증</a>
 </nav>
 
 {% include section.html %}
 
-## 주요 연구분야 {#areas}
+## 핵심 이론과 방법론 {#methods}
 
-<div id="methods" aria-hidden="true"></div>
-<div id="applications" aria-hidden="true"></div>
+<div class="research-methods" markdown="1">
 
-### <span class="research-area-number" id="planetary" aria-hidden="true">01</span>{% include research-title.html group="areas" id="area-architecture" %} {#area-architecture}
+{% for method in site.data.research-topics.methods %}
+<div class="research-method" markdown="1">
 
-{% include research-summary.html group="areas" id="area-architecture" %}
+{% for alias in method.aliases %}<div id="{{ alias }}" aria-hidden="true"></div>{% endfor %}
+
+<div class="research-method-number" aria-hidden="true">0{{ forloop.index }}</div>
+
+### {{ method.ko.title }} {#{{ method.id }}}
+
+{{ method.ko.summary }}
+
+</div>
+{% endfor %}
+
+</div>
+
+{% include research-figure.html topic="architecture" caption="임무 목표와 제약조건을 바탕으로 궤도와 궤적, 시스템, 통신 운용을 연계해 분석하고 최적화하며, 실현 가능성을 평가해 설계를 다듬습니다." alt="임무 목표와 제약조건에서 출발해 궤도·궤적과 기동, 위성·탐사선과 탑재체, 통신과 운용의 연계 모델을 구성하고, 성능, 실현 가능성, 민감도, 위험 평가를 설계에 반영하는 개념도." %}
+
+{% include section.html %}
+
+## 적용 연구분야 {#applications}
+
+핵심 이론과 방법론을 다음 여섯 분야에 적용하며, 각 분야의 임무 환경과 기술 요구조건에 맞는 문제를 다룹니다.
+
+### {% include icon.html icon="fa-solid fa-globe" %}{% include research-title.html id="earth-orbit" %} {#earth-orbit}
+
+임무 목적에 맞는 궤도와 운용개념을 수립합니다. 지구 비구면 중력과 대기저항을 반영해 장기 궤도 변화를 예측하고, 임무 기간에 필요한 궤도유지 전략을 검토합니다.
+
+#### 군집위성 궤도설계 {#earth-constellation}
+
+지구관측, 통신, 기술실증을 위한 위성 수, 궤도 고도와 경사각, 궤도면과 위상 배치를 설계합니다. 관측 범위와 재방문 주기, 통신 가능 시간, 추진제 소모, 운용 부담을 비교해 임무에 적합한 구성을 찾습니다.
+
+정밀한 상대 위치 유지가 필요한 편대비행에서는 상대궤도 동역학과 항법 오차를 반영한 [유도·제어](#optimization)를 다룹니다.
+
+{% include research-figure.html topic="earth-constellation" caption="세 궤도면에 위성을 나누어 배치한 군집위성 개념도. 색상은 서로 다른 궤도면을 구분합니다. 설명을 위한 예시로, 크기와 거리는 축척을 따르지 않습니다." alt="지구를 둘러싼 세 원궤도에 여러 위성을 배치하고, 궤도 고도와 경사각, 궤도면, 위성 간 위상을 설계변수로 표시한 개념도." %}
+
+#### 우주데이터센터 {#orbital-datacenter}
+
+궤도상 데이터 저장과 처리에 필요한 전력, 열관리, 통신 조건을 통합해 실현 가능성을 검토합니다. 일조 구간과 식 구간, 위성 간 통신 및 지상 통신 기회를 바탕으로 후보 궤도와 데이터 처리 및 전송 계획을 비교합니다.
+
+##### 질량 페널티 기반 최적 고도 선정 {#odc-altitude}
+
+우주데이터센터는 전력을 끊김 없이 공급받고 연산에서 나오는 열을 계속 방출해야 합니다. SEARCH Lab은 새벽-황혼 태양동기궤도에서 배터리, 방사선 차폐, 추진제, 방열기처럼 고도에 따라 달라지는 질량을 컴퓨팅 부하 1 kW당 질량(kg/kW)으로 합산해 유리한 고도를 찾았습니다.
+
+- 새벽-황혼 태양동기궤도는 고도 약 1,400 km부터 연중 식(지구 그림자에 가리는 구간)이 없습니다.
+- 합계 질량은 이 고도에서 약 14.0 kg/kW로 가장 작고, 1,500 km까지 증가 폭은 5% 미만입니다.
+- 이에 따라 1,400~1,500 km를 초기 후보 구간으로 제시했습니다. 전자장비의 방사선 허용 한계가 낮으면 더 낮은 고도가 유리해집니다.
+
+{% include research-figure.html image="odc-altitude-mass-penalty.png" width="2400" height="930" caption="새벽-황혼 태양동기궤도의 고도에 따른 (a) 궤도당 최대 식 시간과 (b) 컴퓨팅 부하 1 kW당 추가 질량의 구성. (a)의 파선은 비교를 위한 정오-자정 궤도, 점은 1년 수치 궤도전파 결과입니다. (b)의 검은 선은 합계, 옅은 회색 구간은 후보 구간인 1,400~1,500 km입니다." alt="(a) 가로축은 고도 500~1,500 km, 세로축은 궤도당 최대 식 시간(분)인 그래프. 새벽-황혼 궤도의 실선은 500 km의 약 23분에서 고도가 높아질수록 줄어 약 1,400 km에서 0이 되고, 600, 1,000, 1,300, 1,400, 1,500 km의 수치 궤도전파 점이 실선과 겹칩니다. 정오-자정 궤도의 파선은 전 고도에서 약 35분으로 거의 일정합니다. (b) 같은 고도 범위에서 1 kW당 질량 페널티를 쌓은 면적 그래프. 방열기는 약 12 kg/kW로 거의 일정하고, 식 대응 전력계는 500 km의 약 11 kg/kW에서 줄어 약 1,400 km에서 0이 되며, 방사선 대응과 추진제는 고고도에서 각각 약 1~2 kg/kW입니다. 합계는 500 km의 24.4 kg/kW에서 약 1,400 km의 14.0 kg/kW까지 줄었다가 1,500 km에서 14.7 kg/kW로 늘어납니다." credit="SEARCH Lab" %}
+
+관련 논문:
+
+- Jae-ik Park, Jeongheum Im, Choon Woo Lee, "[Mass-Penalty-Based Altitude Selection for Orbital Data Centers](https://doi.org/10.5140/JASS.2026.43.4.227)," *Journal of Astronomy and Space Sciences* (2026).
+
+{% include section.html %}
+
+### {% include icon.html icon="fa-solid fa-moon" %}{% include research-title.html id="planetary" %} {#planetary}
 
 달과 화성 등 태양계 천체를 탐사하는 임무를 설계합니다. 지구 출발부터 전이궤도, 목적지 도착 이후의 운용까지 임무 전체를 다룹니다.
 
@@ -56,45 +93,19 @@ SEARCH Lab은 우주비행역학과 우주탐사 임무설계를 기반으로 �
 - 탐사선, 표면 관측 대상, 지구 사이의 관측과 통신 기하 분석
 - 관측과 통신 가능 시간을 고려한 탐사선 운용 시나리오 설계
 
-#### {% include research-title.html group="methods" id="architecture" %} {#architecture}
-
-{% include research-summary.html id="architecture" %}
-
-{% include research-figure.html topic="architecture" caption="임무 목표와 제약조건을 바탕으로 궤도와 궤적, 시스템, 통신 운용을 연계해 분석하고 최적화하며, 실현 가능성을 평가해 설계를 다듬습니다." alt="임무 목표와 제약조건에서 출발해 궤도·궤적과 기동, 위성·탐사선과 탑재체, 통신과 운용의 연계 모델을 구성하고, 성능, 실현 가능성, 민감도, 위험 평가를 설계에 반영하는 개념도." %}
-
-{% include section.html %}
-
-### <span class="research-area-number" aria-hidden="true">02</span>{% include research-title.html group="areas" id="area-mission-analysis" %} {#area-mission-analysis}
-
-{% include research-summary.html group="areas" id="area-mission-analysis" %}
-
-#### {% include research-title.html group="methods" id="astrodynamics" %} {#astrodynamics}
-
-{% include research-summary.html id="astrodynamics" %}
-
 #### 행성 간 임무설계 {#interplanetary}
 
 지구에서 화성 같은 다른 행성으로 가는 전이궤도를 설계합니다. 출발일과 비행시간에 따른 발사에너지, 도착 조건, 발사장 제약을 함께 분석해 발사 기회를 찾고 궤적 보정 기동을 계획합니다.
 
 {% include research-figure.html image="mars-transfer-porkchop-trajectory.jpg" width="2600" height="1167" caption="2035년 지구–화성 전이궤도 설계 예. (a) 출발일과 비행시간에 따른 발사에너지(C3) 분포와 나로우주센터 발사 가능 범위를 나타낸 포크찹 플롯, (b) 2035년 5월 출발해 12월 화성 대기권에 진입하는 전이궤도와 궤적 보정 기동(TCM)." alt="(a) 2035년 출발일을 가로축, 비행시간을 세로축으로 한 발사에너지 C3 등고선 도표에 기준 해, 최소 C3 대안, 나로우주센터 발사 가능 범위, 진입 속도 조건을 만족하는 해를 표시한 그림. (b) 태양을 중심으로 지구와 화성 궤도, 2035년 5월 26일 지구 출발부터 12월 12일 화성 진입까지의 200일 전이궤도와 네 차례의 궤적 보정 기동 지점을 표시한 그림." credit="한국항공우주연구원, 우주항공청 스페이스챌린지사업 화성 EDL 핵심기술 개발 과제" %}
 
-{% include section.html %}
-
-### <span class="research-area-number" aria-hidden="true">03</span>{% include research-title.html group="areas" id="area-trajectory" %} {#area-trajectory}
-
-{% include research-summary.html group="areas" id="area-trajectory" %}
-
-<div id="multi-body-dynamics" aria-hidden="true"></div>
-
-#### {% include research-title.html group="methods" id="dynamical-systems" %} {#dynamical-systems}
-
-{% include research-summary.html id="dynamical-systems" %}
+#### 동역학계 이론과 다체 궤도역학 {#multi-body-dynamics}
 
 삼체문제의 라그랑주점, 주기궤도, 불변다양체 같은 동역학 구조를 달과 행성 탐사 궤도 설계에 활용합니다.
 
 {% include research-figure.html image="cr3bp-manifolds.png" width="2400" height="990" caption="지구–달 원형제한삼체문제의 동역학 구조. (a) 회전좌표계의 다섯 라그랑주점(L1–L5)과 주어진 에너지에서 탐사선이 들어갈 수 없는 금지영역(회색). 큰 점은 지구, 작은 점은 달입니다. (b) 달 부근 확대. L1과 L2 주위의 주기궤도(검은색)에 접근하는 안정 다양체(파란색)와 멀어지는 불안정 다양체(주황색)가 지구 영역에서 달 영역을 거쳐 바깥으로 이어지는 통로를 만듭니다. 이러한 구조가 저에너지 전이 설계의 바탕이 됩니다." alt="(a) 지구–달 회전좌표계에서 지구와 달, 라그랑주점 L1부터 L5의 위치와 고리 모양의 회색 금지영역을 나타낸 그림. 달 부근에 확대 영역이 점선 상자로 표시되어 있습니다. (b) 달 부근 확대 그림. L1과 L2 주위의 검은색 주기궤도, 왼쪽 지구 영역에서 L1 주기궤도로 들어오는 파란색 관, L1 주기궤도에서 달 쪽으로 뻗는 주황색 관, 달 쪽에서 L2 주기궤도로 들어가는 파란색 관, L2 주기궤도에서 바깥으로 나가는 주황색 관을 나타냅니다." credit="SEARCH Lab" %}
 
-#### 지구–달 사이클러 궤도 {#cycler}
+##### 지구–달 사이클러 궤도 {#cycler}
 
 사이클러는 지구와 달 사이를 주기적으로 오가며 두 천체를 반복해서 지나가는 궤도입니다. 이상적인 모델에서는 추진 없이 왕복을 반복하므로, 지구와 달 사이의 정기 수송이나 반복 관측에 쓸 수 있는 후보 궤도가 됩니다.
 
@@ -116,27 +127,7 @@ SEARCH Lab은 이상적인 모델에서 안정한 사이클러가 실제 환경�
 
 {% include section.html %}
 
-### <span class="research-area-number" aria-hidden="true">04</span>{% include research-title.html group="areas" id="area-optimal-control" %} {#area-optimal-control}
-
-{% include research-summary.html group="areas" id="area-optimal-control" %}
-
-<div id="guidance-control" aria-hidden="true"></div>
-
-#### {% include research-title.html group="methods" id="optimization" %} {#optimization}
-
-{% include research-summary.html id="optimization" %}
-
-#### {% include research-title.html group="methods" id="ai-machine-learning" %} {#ai-machine-learning}
-
-{% include research-summary.html id="ai-machine-learning" %}
-
-태양돛의 화성 전이궤도에 적용한 연구는 [자세와 궤도 통합 제어](#integrated-attitude-orbit-control)에서 소개합니다.
-
-{% include section.html %}
-
-### <span class="research-area-number" id="entry-systems" aria-hidden="true">05</span>{% include research-title.html group="areas" id="area-edl" %} {#area-edl}
-
-{% include research-summary.html group="areas" id="area-edl" %}
+### {% include icon.html icon="fa-solid fa-parachute-box" %}{% include research-title.html id="entry-systems" %} {#entry-systems}
 
 화성 진입·하강·착륙은 SEARCH Lab이 가장 집중하는 연구분야입니다. 지구 재진입과 열방호시스템도 함께 다룹니다.
 
@@ -198,53 +189,6 @@ SEARCH Lab은 화성 탐사선이 대기권에 진입해 속도를 줄이고 지
 {% include research-figure.html image="reentry-trajectory-heating.png" width="2400" height="840" caption="시료귀환 캡슐의 탄도 재진입 해석 예. (a) 진입 비행경로각(γ)에 따른 고도–속도 궤적과 최대 가열, 최대 감속 지점. (b) 정체점 열유속의 시간 이력과 총 가열량(Q). 실선은 대류 가열과 복사 가열의 합, 점선은 복사 가열입니다. (c) 진입각에 따른 최대 열유속과 총 가열량. 진입각이 깊으면 최대 열유속이 커지고, 얕으면 가열 시간이 길어져 총 가열량이 커집니다. 회색 영역은 캡슐이 대기를 스치고 다시 벗어나는 구간입니다. 고도 120 km에서 진입속도 12 km/s, 탄도계수 100 kg/m², 노즈 반경 0.2 m인 대표 조건과 미국 표준대기 1976을 가정했고, 지구 자전은 고려하지 않았습니다. 대류 가열은 Detra–Kemp–Riddell 식, 복사 가열은 Tauber–Sutton 식으로 계산했습니다. 같은 방법으로 계산한 하야부사 귀환 캡슐의 최대 열유속은 공개된 해석값(Ishii 외, 2008)과 진입각 −11°~−14°에서 6% 이내로 일치합니다." alt="(a) 진입 비행경로각 −8°, −10°, −12°에 대한 고도–속도 궤적. 세 궤적 모두 고도 약 56~60 km에서 최대 가열, 약 43~49 km에서 최대 감속 지점이 표시되어 있습니다. (b) 진입 후 시간에 따른 정체점 열유속. 대류와 복사를 합한 최대값은 −8°에서 약 1,180 W/cm², −10°에서 약 1,450 W/cm², −12°에서 약 1,690 W/cm²이고, 이 가운데 복사 가열은 각각 약 150, 240, 330 W/cm²입니다. 총 가열량은 각각 33.1, 28.5, 25.9 kJ/cm²입니다. (c) 진입각 4°~16°에 대한 최대 열유속(증가하는 실선)과 총 가열량(감소하는 점선), 약 5.4°보다 얕은 대기 이탈 영역을 회색으로 나타낸 그림." credit="SEARCH Lab" %}
 
 {% include research-figure.html topic="reentry" caption="시료귀환 캡슐의 단면 개념도. 이탈 충격파와 고온 충격층, 정체점 가열, 전방동체 삭마재와 후방동체 열방호재의 구성을 나타내며, 오른쪽 확대도는 삭마재 내부의 온도 분포와 두께 산정 기준인 접합면 온도 한계를 보여줍니다. 형상과 두께는 축척을 따르지 않습니다." alt="극초음속 유동과 이탈 충격파를 마주한 시료귀환 캡슐의 단면. 정체점, 전방동체 삭마재, 후방동체 열방호재, 구조체, 시료 용기를 구분하고, 확대도에 탄화층, 열분해층, 미반응층, 접합층, 구조체의 적층과 온도 분포를, 아래에 재진입 궤적부터 공력가열 환경, 열방호시스템 두께 산정, 아크젯 시험과 비행시험까지의 해석 흐름을 나타낸 개념도." %}
-
-{% include section.html %}
-
-### <span class="research-area-number" aria-hidden="true">06</span>{% include research-title.html group="areas" id="area-gnc" %} {#area-gnc}
-
-{% include research-summary.html group="areas" id="area-gnc" %}
-
-#### {% include research-title.html group="methods" id="attitude-dynamics-control" %} {#attitude-dynamics-control}
-
-{% include research-summary.html id="attitude-dynamics-control" %}
-
-착륙 단계의 항법과 유도·제어는 [화성 진입·하강·착륙](#edl)에서, 태양돛의 자세와 궤도를 함께 제어하는 연구는 [자세와 궤도 통합 제어](#integrated-attitude-orbit-control)에서 소개합니다.
-
-{% include section.html %}
-
-## 확장 연구분야 {#expansion}
-
-주요 연구를 기반으로 우주 통신·중계, 태양돛, 초소형위성 우주실증 임무로 연구를 확장합니다. 새로운 기술이 어떤 임무를 가능하게 하는지, 실제 적용에 어떤 조건과 검증이 필요한지도 함께 연구합니다.
-
-### {% include icon.html icon="fa-solid fa-satellite-dish" %}{% include research-title.html id="optical-communications" %} {#optical-communications}
-
-탐사선이 얻은 자료를 지구로 보내려면 임무에 맞는 통신과 중계 구성이 필요합니다. 심우주 광통신은 레이저를 이용해 탐사선과 지구 사이에 데이터를 주고받는 기술입니다. SEARCH Lab은 궤적과 탐사선 자세, 지구와의 거리, 지상국의 대기와 기상 조건이 통신 성능에 미치는 영향을 분석합니다. 통신 가능 시간과 데이터 전송량을 평가하고, 질량, 전력, 열 제약을 고려한 시스템 요구조건과 운용 및 기술실증 방안을 연구합니다.
-
-- 거리, 광학계, 전력, 손실을 고려한 링크 버짓과 데이터 전송 성능 분석
-- 정밀 지향, 포착 및 추적(PAT) 요구조건과 탐사선 자세 안정성 분석
-- 대기와 기상 조건, 가시성을 고려한 광학 지상국 배치와 통신 가용성 분석
-- 전파(RF)와 광통신 병행 운용, 데이터 전송 일정 및 기술실증 시나리오 설계
-
-{% include research-figure.html topic="optical-communications" caption="탐사선에서 지상 망원경으로 보내는 레이저 링크의 개념도. 거리, 지향 오차, 대기 조건, 통신 가능 시간이 데이터 전송 성능에 영향을 미칩니다." alt="탐사선 레이저 터미널에서 대기를 거쳐 지상 망원경으로 이어지는 하향 링크와 거리, 빔 확산과 지향 손실, 전력과 광학계, 기상 조건과 통신 가용성, 통신 시간과 데이터 전송량의 관계를 나타낸 개념도." %}
-
-#### 화성 EDL 통신 아키텍처 비교 {#mars-edl-communications}
-
-한국형 화성 착륙 임무의 진입·하강·착륙 구간을 대상으로 X-대역, Ka-대역, 광통신을 아우르는 일곱 가지 통신 아키텍처의 데이터 전송률과 누적 데이터양을 비교했습니다.
-
-관련 논문:
-
-- Jae-ik Park, Sangil Ahn, "[Comparative Analysis of Martian Atmospheric Entry-Descent-Landing Communication Architectures](https://doi.org/10.7840/kics.2026.51.12.2355)," *The Journal of Korean Institute of Communications and Information Sciences* (2026).
-
-#### 화성–지구 광통신 링크의 수신기 모델 분석 {#mars-optical-downlink}
-
-화성과 지구 사이의 광통신 하향링크는 펄스 하나에 도달하는 광자가 매우 적어, 수신기를 어떤 통계 모델로 나타내는지에 따라 링크 버짓의 결론이 달라질 수 있습니다. SEARCH Lab은 펄스위치변조(M-PPM)를 쓰는 화성–지구 하향링크에서 광학 링크 조건을 고정하고, 애벌란시 광다이오드(APD) 가우시안 모델과 이상적인 포아송 광자계수 모델을 비교했습니다. 같은 조건에서 필요한 신호 광자 수는 모델에 따라 4.7~6.2배 달라졌고, 그 차이는 확률분포의 모양보다 검출기 잡음 모델에서 비롯했습니다. 이 값은 모델 선택에 따른 민감도이며, 실제 검출기의 성능 차이를 뜻하지 않습니다.
-
-{% include research-figure.html image="mars-optical-receiver-models.png" width="2000" height="1428" caption="펄스당 신호 광자 수에 따른 부호화 전 비트오류율. 실선은 APD 가우시안 수신기 모델, 점선은 이상적인 포아송 광자계수 모델이고 M은 PPM 차수입니다. 같은 오류율에 필요한 광자 수가 수신기 모델에 따라 달라집니다." alt="가로축은 펄스당 신호 광자 수, 세로축은 부호화 전 비트오류율인 로그 그래프. PPM 차수 16, 64, 256에 대해 APD 가우시안 모델의 실선 세 개와 이상적인 포아송 모델의 점선 세 개가 그려져 있으며, 점선이 실선보다 더 적은 광자 수에서 오류율이 떨어집니다." credit="SEARCH Lab" %}
-
-관련 논문:
-
-- Jae-ik Park, "[Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models]({{ '/publications/' | relative_url }})," *Optical and Quantum Electronics*, 심사 중.
 
 {% include section.html %}
 
@@ -312,6 +256,33 @@ SEARCH Lab은 화성, 소행성, 태양 극궤도 등 여러 목적지로 가는
 
 {% include section.html %}
 
+### {% include icon.html icon="fa-solid fa-satellite-dish" %}{% include research-title.html id="optical-communications" %} {#optical-communications}
+
+심우주 광통신은 레이저를 이용해 탐사선과 지구 사이에 데이터를 주고받는 기술입니다. SEARCH Lab은 궤적과 탐사선 자세, 지구와의 거리, 지상국의 대기와 기상 조건이 통신 성능에 미치는 영향을 분석합니다. 통신 가능 시간과 데이터 전송량을 평가하고, 질량, 전력, 열 제약을 고려한 시스템 요구조건과 운용 및 기술실증 방안을 연구합니다.
+
+- 거리, 광학계, 전력, 손실을 고려한 링크 버짓과 데이터 전송 성능 분석
+- 정밀 지향, 포착 및 추적(PAT) 요구조건과 탐사선 자세 안정성 분석
+- 대기와 기상 조건, 가시성을 고려한 광학 지상국 배치와 통신 가용성 분석
+- 전파(RF)와 광통신 병행 운용, 데이터 전송 일정 및 기술실증 시나리오 설계
+
+{% include research-figure.html topic="optical-communications" caption="탐사선에서 지상 망원경으로 보내는 레이저 링크의 개념도. 거리, 지향 오차, 대기 조건, 통신 가능 시간이 데이터 전송 성능에 영향을 미칩니다." alt="탐사선 레이저 터미널에서 대기를 거쳐 지상 망원경으로 이어지는 하향 링크와 거리, 빔 확산과 지향 손실, 전력과 광학계, 기상 조건과 통신 가용성, 통신 시간과 데이터 전송량의 관계를 나타낸 개념도." %}
+
+관련 논문:
+
+- Jae-ik Park, Sangil Ahn, "[Comparative Analysis of Martian Atmospheric Entry-Descent-Landing Communication Architectures](https://doi.org/10.7840/kics.2026.51.12.2355)," *The Journal of Korean Institute of Communications and Information Sciences* (2026).
+
+#### 화성–지구 광통신 링크의 수신기 모델 분석 {#mars-optical-downlink}
+
+화성과 지구 사이의 광통신 하향링크는 펄스 하나에 도달하는 광자가 매우 적어, 수신기를 어떤 통계 모델로 나타내는지에 따라 링크 버짓의 결론이 달라질 수 있습니다. SEARCH Lab은 펄스위치변조(M-PPM)를 쓰는 화성–지구 하향링크에서 광학 링크 조건을 고정하고, 애벌란시 광다이오드(APD) 가우시안 모델과 이상적인 포아송 광자계수 모델을 비교했습니다. 같은 조건에서 필요한 신호 광자 수는 모델에 따라 4.7~6.2배 달라졌고, 그 차이는 확률분포의 모양보다 검출기 잡음 모델에서 비롯했습니다. 이 값은 모델 선택에 따른 민감도이며, 실제 검출기의 성능 차이를 뜻하지 않습니다.
+
+{% include research-figure.html image="mars-optical-receiver-models.png" width="2000" height="1428" caption="펄스당 신호 광자 수에 따른 부호화 전 비트오류율. 실선은 APD 가우시안 수신기 모델, 점선은 이상적인 포아송 광자계수 모델이고 M은 PPM 차수입니다. 같은 오류율에 필요한 광자 수가 수신기 모델에 따라 달라집니다." alt="가로축은 펄스당 신호 광자 수, 세로축은 부호화 전 비트오류율인 로그 그래프. PPM 차수 16, 64, 256에 대해 APD 가우시안 모델의 실선 세 개와 이상적인 포아송 모델의 점선 세 개가 그려져 있으며, 점선이 실선보다 더 적은 광자 수에서 오류율이 떨어집니다." credit="SEARCH Lab" %}
+
+관련 논문:
+
+- Jae-ik Park, "[Decomposing Receiver-Model Sensitivity in M-PPM Mars–Earth Optical Downlinks: APD Gaussian and Ideal Poisson Models]({{ '/publications/' | relative_url }})," *Optical and Quantum Electronics*, 심사 중.
+
+{% include section.html %}
+
 ### {% include icon.html icon="fa-solid fa-satellite" %}{% include research-title.html id="cubesat" %} {#cubesat}
 
 초소형위성을 활용해 임무 개념과 기술을 우주에서 검증하는 방법을 연구합니다. 임무설계부터 시스템 요구조건, 지상시험, 궤도상 운용까지 이어지는 개발 과정을 다룹니다. 학생연구원은 관련 국가연구개발사업과 연계해 연구를 수행하며, 참여 범위와 담당 업무는 연구주제와 과제 일정에 따라 정합니다.
@@ -324,39 +295,3 @@ SEARCH Lab은 화성, 소행성, 태양 극궤도 등 여러 목적지로 가는
 [자세 제어](#attitude-dynamics-control)와 자율제어 알고리즘은 수치 시뮬레이션에서 시작해 탑재 컴퓨터, 센서, 구동기를 연계한 지상시험으로 검증 범위를 넓히고, 과제 여건에 맞춰 궤도상 실증 가능성을 검토합니다.
 
 {% include research-figure.html topic="cubesat" caption="초소형위성 임무 개념을 시스템 요구조건으로 구체화하고, 설계, 제작, 지상시험을 거쳐 궤도상 운용에서 기술을 검증하는 개발 과정." alt="초소형위성 임무 개념, 시스템 설계와 제작, 지상시험, 궤도상 운용과 실증으로 이어지는 개발과 검증 과정의 개념도." %}
-
-{% include section.html %}
-
-## 관련 연구 {#related}
-
-우주비행역학과 임무설계 방법을 지구궤도 임무에도 적용합니다.
-
-### {% include icon.html icon="fa-solid fa-globe" %}{% include research-title.html id="earth-orbit" %} {#earth-orbit}
-
-임무 목적에 맞는 궤도와 운용개념을 수립합니다. 지구 비구면 중력과 대기저항을 반영해 장기 궤도 변화를 예측하고, 임무 기간에 필요한 궤도유지 전략을 검토합니다.
-
-#### 군집위성 궤도설계 {#earth-constellation}
-
-지구관측, 통신, 기술실증을 위한 위성 수, 궤도 고도와 경사각, 궤도면과 위상 배치를 설계합니다. 관측 범위와 재방문 주기, 통신 가능 시간, 추진제 소모, 운용 부담을 비교해 임무에 적합한 구성을 찾습니다.
-
-정밀한 상대 위치 유지가 필요한 편대비행에서는 상대궤도 동역학과 항법 오차를 반영한 [유도·제어](#optimization)를 다룹니다.
-
-{% include research-figure.html topic="earth-constellation" caption="세 궤도면에 위성을 나누어 배치한 군집위성 개념도. 색상은 서로 다른 궤도면을 구분합니다. 설명을 위한 예시로, 크기와 거리는 축척을 따르지 않습니다." alt="지구를 둘러싼 세 원궤도에 여러 위성을 배치하고, 궤도 고도와 경사각, 궤도면, 위성 간 위상을 설계변수로 표시한 개념도." %}
-
-#### 우주데이터센터 {#orbital-datacenter}
-
-궤도상 데이터 저장과 처리에 필요한 전력, 열관리, 통신 조건을 통합해 실현 가능성을 검토합니다. 일조 구간과 식 구간, 위성 간 통신 및 지상 통신 기회를 바탕으로 후보 궤도와 데이터 처리 및 전송 계획을 비교합니다.
-
-##### 질량 페널티 기반 최적 고도 선정 {#odc-altitude}
-
-우주데이터센터는 전력을 끊김 없이 공급받고 연산에서 나오는 열을 계속 방출해야 합니다. SEARCH Lab은 새벽-황혼 태양동기궤도에서 배터리, 방사선 차폐, 추진제, 방열기처럼 고도에 따라 달라지는 질량을 컴퓨팅 부하 1 kW당 질량(kg/kW)으로 합산해 유리한 고도를 찾았습니다.
-
-- 새벽-황혼 태양동기궤도는 고도 약 1,400 km부터 연중 식(지구 그림자에 가리는 구간)이 없습니다.
-- 합계 질량은 이 고도에서 약 14.0 kg/kW로 가장 작고, 1,500 km까지 증가 폭은 5% 미만입니다.
-- 이에 따라 1,400~1,500 km를 초기 후보 구간으로 제시했습니다. 전자장비의 방사선 허용 한계가 낮으면 더 낮은 고도가 유리해집니다.
-
-{% include research-figure.html image="odc-altitude-mass-penalty.png" width="2400" height="930" caption="새벽-황혼 태양동기궤도의 고도에 따른 (a) 궤도당 최대 식 시간과 (b) 컴퓨팅 부하 1 kW당 추가 질량의 구성. (a)의 파선은 비교를 위한 정오-자정 궤도, 점은 1년 수치 궤도전파 결과입니다. (b)의 검은 선은 합계, 옅은 회색 구간은 후보 구간인 1,400~1,500 km입니다." alt="(a) 가로축은 고도 500~1,500 km, 세로축은 궤도당 최대 식 시간(분)인 그래프. 새벽-황혼 궤도의 실선은 500 km의 약 23분에서 고도가 높아질수록 줄어 약 1,400 km에서 0이 되고, 600, 1,000, 1,300, 1,400, 1,500 km의 수치 궤도전파 점이 실선과 겹칩니다. 정오-자정 궤도의 파선은 전 고도에서 약 35분으로 거의 일정합니다. (b) 같은 고도 범위에서 1 kW당 질량 페널티를 쌓은 면적 그래프. 방열기는 약 12 kg/kW로 거의 일정하고, 식 대응 전력계는 500 km의 약 11 kg/kW에서 줄어 약 1,400 km에서 0이 되며, 방사선 대응과 추진제는 고고도에서 각각 약 1~2 kg/kW입니다. 합계는 500 km의 24.4 kg/kW에서 약 1,400 km의 14.0 kg/kW까지 줄었다가 1,500 km에서 14.7 kg/kW로 늘어납니다." credit="SEARCH Lab" %}
-
-관련 논문:
-
-- Jae-ik Park, Jeongheum Im, Choon Woo Lee, "[Mass-Penalty-Based Altitude Selection for Orbital Data Centers](https://doi.org/10.5140/JASS.2026.43.4.227)," *Journal of Astronomy and Space Sciences* (2026).
