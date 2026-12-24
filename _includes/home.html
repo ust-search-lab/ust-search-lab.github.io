@@ -61,8 +61,8 @@
           {% assign area_url = home_copy.research_path | append: '#' | append: area.id %}
           {% assign area_number = area_number | plus: 1 %}
           <a class="home-area" href="{{ area_url | relative_url }}">
-            <span class="home-number" aria-hidden="true">0{{ area_number }}</span>
             <div class="home-area-copy">
+              <span class="home-number" aria-hidden="true">0{{ area_number }}</span>
               <h3>{{ area_copy.title }}</h3>
               <p>{{ area_copy.summary }}</p>
             </div>

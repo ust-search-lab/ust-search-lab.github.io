@@ -1,6 +1,12 @@
 ---
 ---
 
+// Set each research area apart from the topics inside it.
+main[data-page="research"] h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
 .research-area-number {
   margin-right: 12px;
   color: var(--primary);
