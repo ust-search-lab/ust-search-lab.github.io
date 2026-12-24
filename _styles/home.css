@@ -360,6 +360,7 @@ main[data-page=home] .home-advisory .text-link {
   }
   main[data-page=home] .home-news-item time {
     padding-top: 0;
+    text-align: left;
   }
   main[data-page=home] .home-section-heading {
     margin-bottom: 24px;
