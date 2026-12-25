@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:06:35+09:00",
+  "updated_at": "2026-12-26T04:27:57+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-25T17:06:35+09:00",
-      "last_success_at": "2026-12-25T17:06:35+09:00",
+      "last_retrieved_at": "2026-12-26T04:27:57+09:00",
+      "last_success_at": "2026-12-26T04:27:57+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -117,8 +117,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-25T17:06:35+09:00",
-      "last_success_at": "2026-12-25T17:06:35+09:00",
+      "last_retrieved_at": "2026-12-26T04:27:57+09:00",
+      "last_success_at": "2026-12-26T04:27:57+09:00",
       "items": [
         {
           "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
@@ -280,7 +280,7 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "partial",
-      "last_retrieved_at": "2026-12-25T17:06:35+09:00",
+      "last_retrieved_at": "2026-12-26T04:27:57+09:00",
       "last_success_at": "2026-12-24T16:52:55+09:00",
       "items": [
         {
@@ -552,7 +552,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-25T17:06:35+09:00",
+      "last_retrieved_at": "2026-12-26T04:27:57+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -714,8 +714,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-25T17:06:35+09:00",
-      "last_success_at": "2026-12-25T17:06:35+09:00",
+      "last_retrieved_at": "2026-12-26T04:27:57+09:00",
+      "last_success_at": "2026-12-26T04:27:57+09:00",
       "items": [
         {
           "title": "Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
