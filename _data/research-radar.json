@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-26T16:18:15+09:00",
+  "updated_at": "2026-12-27T03:06:42+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-26T16:18:15+09:00",
+      "last_success_at": "2026-12-27T03:06:42+09:00",
       "status": "ok",
       "items": [
         {
@@ -275,7 +275,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-26T16:18:15+09:00",
+      "last_success_at": "2026-12-27T03:06:42+09:00",
       "status": "ok",
       "items": [
         {
@@ -515,7 +515,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-26T16:18:15+09:00",
+      "last_success_at": "2026-12-27T03:06:42+09:00",
       "status": "ok",
       "items": [
         {
@@ -540,13 +540,15 @@
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.12.043",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.12.043",
-          "title": "Coupled SPH simulation and neural network-based slosh-torque estimation for spacecraft model predictive control",
+          "doi": "10.1016/j.actaastro.2026.12.050",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.12.050",
+          "title": "Aerothermodynamic optimization of the wing leading edge for a Blended Wing Body re-entry vehicle",
           "authors": [
-            "Luca De Angeli",
-            "Daniele Severi",
-            "Andrea Colagrossi"
+            "Maria Maione",
+            "Andrea Aprovitola",
+            "Luigi Iuspa",
+            "Giuseppe Pezzella",
+            "Antonio Viviani"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
@@ -554,7 +556,7 @@
           "date": "2026-12",
           "date_type": "published-print",
           "topics": [
-            "control"
+            "entry"
           ]
         },
         {
@@ -1085,13 +1087,15 @@
       ]
     },
     {
-      "doi": "10.1016/j.actaastro.2026.12.043",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.12.043",
-      "title": "Coupled SPH simulation and neural network-based slosh-torque estimation for spacecraft model predictive control",
+      "doi": "10.1016/j.actaastro.2026.12.050",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.12.050",
+      "title": "Aerothermodynamic optimization of the wing leading edge for a Blended Wing Body re-entry vehicle",
       "authors": [
-        "Luca De Angeli",
-        "Daniele Severi",
-        "Andrea Colagrossi"
+        "Maria Maione",
+        "Andrea Aprovitola",
+        "Luigi Iuspa",
+        "Giuseppe Pezzella",
+        "Antonio Viviani"
       ],
       "journal_id": "acta-astronautica",
       "journal": "Acta Astronautica",
@@ -1099,7 +1103,7 @@
       "date": "2026-12",
       "date_type": "published-print",
       "topics": [
-        "control"
+        "entry"
       ]
     },
     {
