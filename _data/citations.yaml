@@ -13,31 +13,6 @@
   orcid: 0000-0001-6227-0442
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.2514/1.a36820
-  title: Design-Metric Bias Assessment of Atmospheric Representations for Mars Entry,
-    Descent, and Landing
-  authors:
-  - Jae-ik Park
-  publisher: Journal of Spacecraft and Rockets
-  date: '2026-11-23'
-  link: https://doi.org/hct67b
-  category: journal
-  orcid: 0000-0001-6227-0442
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.5139/jksas.2018.46.5.402
-  title: Analysis of Optimal Landing Trajectory in Attitude Angular Velocity Influence
-    at Powered Descent Phase of Robotic Lunar Lander
-  authors:
-  - Jae-ik Park
-  - Dong-Young Rew
-  publisher: Journal of the Korean Society for Aeronautical &amp; Space Sciences
-  date: '2018-05-31'
-  link: https://doi.org/hcnztt
-  category: journal
-  orcid: 0000-0001-6227-0442
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1016/j.asr.2010.08.012
   title: Hardware-in-the-loop simulations of GPS-based navigation and control for
     satellite formation flying
@@ -49,22 +24,6 @@
   publisher: Advances in Space Research
   date: '2010-12-01'
   link: https://doi.org/fj482b
-  category: journal
-  orcid: 0000-0001-6227-0442
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.5140/jass.2009.26.1.099
-  title: A Preliminary Development of Real-Time Hardware-in-the-Loop Simulation Testbed
-    for the Satellite Formation Flying Navigation and Orbit Control
-  authors:
-  - Jae-Ik Park
-  - Han-Earl Park
-  - Sun-Hwa Shim
-  - Sang-Young Park
-  - Kyu-Hong Choi
-  publisher: Journal of Astronomy and Space Sciences
-  date: '2009-03-15'
-  link: https://doi.org/c89kb2
   category: journal
   orcid: 0000-0001-6227-0442
   plugin: orcid.py
