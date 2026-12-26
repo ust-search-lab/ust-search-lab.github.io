@@ -65,6 +65,14 @@
       en:
         name: Ansys STK
         description: Commercial software for analyzing orbits, trajectories, coverage, and communications in mission scenarios.
+    - id: freeflyer
+      url: https://ai-solutions.com/freeflyer-features/
+      ko:
+        name: FreeFlyer
+        description: 궤도 해석과 임무설계부터 위성 운용까지 지원하는 a.i. solutions의 상용 소프트웨어입니다.
+      en:
+        name: FreeFlyer
+        description: Commercial software from a.i. solutions for orbit analysis, mission design, and satellite operations.
     - id: spice
       url: https://naif.jpl.nasa.gov/naif/
       ko:
