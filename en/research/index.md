@@ -44,8 +44,6 @@ Building on astrodynamics and space exploration mission design, SEARCH Lab studi
 
 </div>
 
-{% include research-figure.html topic="architecture" caption="Starting from mission objectives and constraints, we analyze and optimize a coupled model of trajectories, systems, and communications operations, then assess feasibility to refine the design." alt="Mission objectives and constraints feed a coupled model of trajectories and maneuvers, spacecraft and payload, and links and operations. Performance, feasibility, sensitivity, and risk assessments feed back into the design." %}
-
 {% include section.html %}
 
 ## Research applications {#applications}
@@ -61,8 +59,6 @@ We develop orbits and concepts of operations to meet mission objectives. We pred
 For Earth observation, communications, and technology demonstration, we design satellite count, orbital altitude and inclination, orbital planes, and phasing. We compare coverage, revisit intervals, and contact opportunities alongside propellant use and operational effort to identify suitable configurations.
 
 For formation flying that requires precise relative positioning, we address [guidance and control](#optimization) using relative orbit dynamics and accounting for navigation errors.
-
-{% include research-figure.html topic="earth-constellation" caption="Illustrative constellation with satellites distributed across three orbital planes. Colors distinguish the planes; satellite sizes and orbital altitudes are not to scale." alt="A schematic of satellites distributed across three circular orbits around Earth, with altitude, inclination, orbital planes, and satellite phasing identified as design variables." %}
 
 #### Orbital datacenters {#orbital-datacenter}
 
@@ -188,8 +184,6 @@ We analyze aerodynamic heating and deceleration loads as spacecraft and sample r
 
 {% include research-figure.html image="reentry-trajectory-heating.png" width="2400" height="840" caption="Example ballistic re-entry analysis of a sample-return capsule. (a) Altitude–velocity trajectories for three entry flight-path angles (γ), with the points of peak heating and peak deceleration. (b) Stagnation-point heat flux history and total heat load (Q). Solid lines are the sum of convective and radiative heating, and dashed lines are the radiative part. (c) Peak heat flux and total heat load versus entry angle. A steeper entry raises the peak heat flux, while a shallower entry lengthens the heating and raises the total heat load. In the gray region the capsule skips back out of the atmosphere. The analysis assumes representative conditions (entry speed of 12 km/s at 120 km altitude, ballistic coefficient of 100 kg/m², nose radius of 0.2 m) and the US Standard Atmosphere 1976, and neglects Earth rotation. Convective heating uses the Detra–Kemp–Riddell correlation and radiative heating the Tauber–Sutton correlation. The same method reproduces the published peak heat flux of the Hayabusa sample-return capsule analysis (Ishii et al., 2008) within 6% for entry angles of −11° to −14°." alt="(a) Altitude–velocity trajectories for entry flight-path angles of −8°, −10°, and −12°, with peak heating marked at about 56–60 km altitude and peak deceleration at about 43–49 km. (b) Stagnation heat flux against time from entry; the peaks of convective plus radiative heating are about 1,180 W/cm² at −8°, 1,450 W/cm² at −10°, and 1,690 W/cm² at −12°, of which radiative heating is about 150, 240, and 330 W/cm², and the total heat loads are 33.1, 28.5, and 25.9 kJ/cm². (c) Peak heat flux (rising solid line) and total heat load (falling dashed line) for entry angles from 4° to 16°, with the skip-out region shallower than about 5.4° shaded gray." credit="SEARCH Lab" %}
 
-{% include research-figure.html topic="reentry" caption="A conceptual cross-section of a sample-return capsule showing the detached bow shock, the hot shock layer, stagnation-point heating, and the forebody ablator and backshell thermal protection. The enlarged stack-up shows the temperature profile through the ablator and the bondline temperature limit that sizes its thickness. Shapes and thicknesses are not to scale." alt="A sample-return capsule facing hypersonic flow and a detached bow shock, with the stagnation point, forebody ablator, backshell thermal protection, structure, and sample canister identified. An enlarged stack-up shows the char, pyrolysis, and virgin ablator zones, the bondline, and the temperature profile, and a band below shows the analysis flow from entry trajectory to aerothermal environment, thermal protection sizing, and arc-jet and flight testing." %}
-
 {% include section.html %}
 
 ### {% include icon.html icon="fa-solid fa-sun" %}{% include research-title.html id="solar-sail" %} {#solar-sail}
@@ -265,8 +259,6 @@ Deep-space optical communications uses lasers to exchange data between spacecraf
 - Ground station placement and link availability under atmospheric, weather, and visibility constraints
 - Combined radio-frequency (RF) and optical operations, transmission scheduling, and technology demonstration scenarios
 
-{% include research-figure.html topic="optical-communications" caption="A conceptual laser downlink from a spacecraft to a ground telescope. Distance, pointing error, atmospheric conditions, and contact time affect data transmission performance." alt="A laser downlink from a spacecraft terminal through the atmosphere to a ground telescope, showing range, beam spread, pointing loss, power and optics, weather and link availability, and contact time and data return." %}
-
 Related publications:
 
 - Jae-ik Park, Sangil Ahn, "[Comparative Analysis of Martian Atmospheric Entry-Descent-Landing Communication Architectures](https://doi.org/10.7840/kics.2026.51.12.2355)," *The Journal of Korean Institute of Communications and Information Sciences* (2026).
@@ -293,5 +285,3 @@ We study how CubeSats can demonstrate mission concepts and technologies in space
 - In-space demonstration mission planning linked to national R&D programs
 
 For [attitude control](#attitude-dynamics-control) and autonomous control algorithms, we consider verification from numerical simulation to ground tests integrating onboard computers, sensors, and actuators, and assess opportunities for in-orbit demonstration according to project scope and resources.
-
-{% include research-figure.html topic="cubesat" caption="CubeSat development translates a mission concept into system requirements, progresses through design, fabrication, and ground testing, and verifies technologies during in-orbit operations." alt="A conceptual CubeSat development and verification sequence from mission concept through system design, fabrication, ground testing, and in-orbit operations and demonstration." %}
