@@ -13,6 +13,8 @@ $big-shade-height: 120px;
 // home banner: below this width the nav overlaps the KARI/UST logos
 $collapse-big: 1000px;
 $big-menu-background: rgba(0, 0, 0, 0.75);
+// home banner: phones get a portrait image so its lettering stays readable
+$phone-big: 540px;
 
 @mixin collapse-nav {
   justify-content: flex-end;
@@ -210,4 +212,15 @@ header[data-big].background:before {
   background-image:
     linear-gradient(var(--header-shade, #{$big-shade}), transparent $big-shade-height),
     var(--image);
+}
+
+@media (max-width: $phone-big) {
+  header[data-big] {
+    aspect-ratio: 1206 / 1333; // pixel size of images/header-moon-mobile.webp
+  }
+
+  // only the menu button sits on this image, so no shade over the logos
+  header[data-big].background:before {
+    background-image: var(--image-mobile, var(--image));
+  }
 }

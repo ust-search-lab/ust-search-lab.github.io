@@ -16,7 +16,7 @@
 
 <header
   class="background"
-  style="--image: url('{{ image | relative_url | uri_escape }}')"
+  style="--image: url('{{ image | relative_url | uri_escape }}'){% if page.header-mobile %}; --image-mobile: url('{{ page.header-mobile | relative_url | uri_escape }}'){% endif %}"
   {% if dark == true or dark == false %}
     data-dark="{{ dark }}"
   {% endif %}
