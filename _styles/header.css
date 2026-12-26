@@ -186,4 +186,13 @@ header[data-big].background:before {
   background-image: linear-gradient(var(--header-shade, rgba(0, 0, 0, 0.5)), transparent 120px), var(--image);
 }
 
+@media (max-width: 540px) {
+  header[data-big] {
+    aspect-ratio: 1206/1333;
+  }
+  header[data-big].background:before {
+    background-image: var(--image-mobile, var(--image));
+  }
+}
+
 /*# sourceMappingURL=header.css.map */
