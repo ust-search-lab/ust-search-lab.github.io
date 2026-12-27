@@ -43,11 +43,11 @@ description: 맥, 리눅스, 윈도에서 AI 코딩 환경을 구성하고, Pyth
 | 편집기 | 파일을 열고 수정하는 작업 공간 | VS Code 또는 Cursor |
 | Git | 변경 이력과 돌아갈 지점 저장 | 모든 운영체제에서 사용 |
 | Python + uv | 계산 실행, 프로젝트별 Python 환경 관리 | Python 3.12 계열로 실습 |
-| AI 코딩 도구 | 코드 설명, 작성과 수정 지원 | Codex, Claude Code, Copilot, Cursor 중 하나 |
+| AI 코딩 도구 | 코드 설명, 작성, 수정 지원 | Codex, Claude Code, Copilot, Cursor 중 하나 |
 
 **처음이라면 VS Code + Git + uv를 설치하고, 사용 가능한 계정에 맞춰 AI 도구 하나를 선택하세요.** Cursor를 선택하면 편집기로 Cursor를 사용해도 됩니다. 아래의 파일 만들기와 터미널 실습은 두 편집기에서 같은 방식으로 진행할 수 있습니다.
 
-GitHub 계정은 Copilot을 사용하거나 실습 결과를 GitHub에 공유할 때 필요합니다. AI 기능의 이용 가능 여부, 사용량과 비용은 선택한 서비스와 계정에 따라 달라지므로 로그인 화면에서 확인합니다. 기본 Python 실습에는 Node.js, Docker, GPU가 필요하지 않습니다.
+GitHub 계정은 Copilot을 사용하거나 실습 결과를 GitHub에 공유할 때 필요합니다. AI 기능의 이용 가능 여부, 사용량, 비용은 선택한 서비스와 계정에 따라 달라지므로 로그인 화면에서 확인합니다. 기본 Python 실습에는 Node.js, Docker, GPU가 필요하지 않습니다.
 
 명령어는 **터미널**에, AI에게 할 요청은 **AI 채팅창**에 입력합니다. 코드 블록은 위에서부터 한 줄씩 실행하고, 오류가 나면 그 줄에서 해결한 뒤 진행하세요. 이 실습에는 공개된 수치와 자체 작성한 예제만 사용합니다.
 
@@ -204,7 +204,7 @@ wsl --install
 4. **Ubuntu 터미널**에서 위 Linux 절차의 Git, curl과 uv만 설치합니다. 프로젝트는 `~/projects` 아래에 만들고 `code .`로 엽니다. 편집기 왼쪽 아래에 WSL 연결 상태가 표시되는지 확인합니다.
 5. 이후 Python과 uv 명령은 WSL에 연결된 편집기의 터미널에서 실행합니다. AI 확장은 해당 확장의 WSL 안내와 **Install in WSL** 표시를 따릅니다. CLI 도구는 Ubuntu 쪽에 설치합니다.
 
-윈도와 WSL의 Python, 가상환경과 경로는 서로 다릅니다. Windows에서 만든 `.venv`를 WSL에 복사하지 말고, 해당 환경에서 `uv sync`로 다시 만듭니다.
+윈도와 WSL의 Python, 가상환경, 경로는 서로 다릅니다. Windows에서 만든 `.venv`를 WSL에 복사하지 말고, 해당 환경에서 `uv sync`로 다시 만듭니다.
 
 공식 안내: [WSL 설치](https://learn.microsoft.com/ko-kr/windows/wsl/install) / [WSL 개발 환경](https://learn.microsoft.com/ko-kr/windows/wsl/setup/environment) / [VS Code와 WSL](https://code.visualstudio.com/docs/remote/wsl)
 </details>
@@ -367,7 +367,7 @@ irm https://claude.ai/install.ps1 | iex
 ## 05. 첫 실습: 원궤도 속도와 주기 계산
 {: #exercise }
 
-지구 중심의 원궤도를 가정하고 고도에 따른 속도와 주기를 계산합니다. 아래 상수는 **실습을 위해 고정한 값**입니다. 구형 지구의 2체 문제로 단순화하며, 대기저항, 지구 비구형 중력과 제3체 섭동은 포함하지 않습니다.
+지구 중심의 원궤도를 가정하고 고도에 따른 속도와 주기를 계산합니다. 아래 상수는 **실습을 위해 고정한 값**입니다. 구형 지구의 2체 문제로 단순화하며, 대기저항, 지구 비구형 중력, 제3체 섭동은 포함하지 않습니다.
 
 | 입력과 출력 | 정의 |
 |---|---|
@@ -384,7 +384,7 @@ irm https://claude.ai/install.ps1 | iex
 
 ```text
 이 폴더에서 Python 원궤도 계산 실습을 하려고 합니다.
-먼저 파일 구성, 사용할 식, 입력과 출력 단위와 검증 방법을 설명하세요.
+먼저 파일 구성, 사용할 식, 입력과 출력 단위, 검증 방법을 설명하세요.
 아직 파일은 수정하지 마세요.
 
 실습 조건:
@@ -463,11 +463,11 @@ h=800 km | v=7.451831 km/s | T=100.873559 min
 ```text
 기존 계산 함수와 테스트를 유지하세요.
 200~2000 km 고도를 100 km 간격으로 계산하는 별도 스크립트를 만들고,
-고도, 속도와 주기를 CSV로 저장하세요. 열 이름에 단위를 포함하세요.
+고도, 속도, 주기를 CSV로 저장하세요. 열 이름에 단위를 포함하세요.
 기존 테스트를 다시 실행하고, CSV의 400 km 행을 기준값과 비교하세요.
 ```
 
-그래프를 그리고 싶다면 `uv add matplotlib`으로 의존성을 기록한 뒤, AI에게 축 이름, 단위와 모델 가정을 표시하도록 요청합니다. `pyproject.toml`과 `uv.lock`도 함께 변경되는지 확인하세요. [uv 프로젝트와 의존성 관리](https://docs.astral.sh/uv/guides/projects/)
+그래프를 그리고 싶다면 `uv add matplotlib`으로 의존성을 기록한 뒤, AI에게 축 이름, 단위, 모델 가정을 표시하도록 요청합니다. `pyproject.toml`과 `uv.lock`도 함께 변경되는지 확인하세요. [uv 프로젝트와 의존성 관리](https://docs.astral.sh/uv/guides/projects/)
 
 {% include section.html %}
 
@@ -476,7 +476,7 @@ h=800 km | v=7.451831 km/s | T=100.873559 min
 
 ### 7-1. README에 실습 기록 남기기
 
-`README.md`에 목적, 가정과 상수, 실행 명령, 기준 결과, 테스트 결과, 사용한 AI 도구, 주요 요청과 직접 수정한 내용을 적습니다. `uv --version`과 `uv run python --version`의 출력도 기록하면 이후 환경 차이를 비교하기 쉽습니다.
+`README.md`에 목적, 가정과 상수, 실행 명령, 기준 결과, 테스트 결과, 사용한 AI 도구, 주요 요청, 직접 수정한 내용을 적습니다. `uv --version`과 `uv run python --version`의 출력도 기록하면 이후 환경 차이를 비교하기 쉽습니다.
 
 ### 7-2. 변경 내역 확인 후 커밋
 
@@ -504,7 +504,7 @@ uv run python orbit.py
 uv run python -m unittest -v
 ```
 
-`.venv`는 복사하지 않고 컴퓨터마다 다시 만듭니다. `.python-version`의 `3.12`는 같은 계열을 선택하며 패치 버전까지 같게 고정하지는 않습니다. 엄밀한 연구 재현에는 실제 Python 패치 버전, 운영체제, 입력 데이터, 난수 시드와 수치해석 설정도 기록합니다. [uv 환경 동기화](https://docs.astral.sh/uv/concepts/projects/sync/)
+`.venv`는 복사하지 않고 컴퓨터마다 다시 만듭니다. `.python-version`의 `3.12`는 같은 계열을 선택하며 패치 버전까지 같게 고정하지는 않습니다. 엄밀한 연구 재현에는 실제 Python 패치 버전, 운영체제, 입력 데이터, 난수 시드, 수치해석 설정도 기록합니다. [uv 환경 동기화](https://docs.astral.sh/uv/concepts/projects/sync/)
 
 **실습 완료 기준:** 궤도 계산과 테스트를 다시 실행할 수 있고, 계산 가정과 결과를 설명하며, Git에 검증된 상태가 남아 있습니다.
 
@@ -523,7 +523,7 @@ uv run python -m unittest -v
 | `orbit.py`를 찾을 수 없음 | 파일을 저장했는지, 터미널의 현재 위치가 `orbit-lab`인지 확인합니다. 윈도의 숨겨진 확장자 때문에 `.py.txt`가 되지 않았는지도 봅니다. |
 | `ModuleNotFoundError` | `uv run`으로 실행하고 있는지 확인합니다. 추가 라이브러리는 `uv add 패키지명`으로 현재 프로젝트에 설치합니다. |
 | AI가 다른 프로젝트를 설명함 | 편집기와 AI가 참조하는 작업 폴더를 `orbit-lab`으로 맞춥니다. |
-| AI 로그인 또는 사용량 오류 | 계정, 선택 모델과 이용 한도를 확인합니다. 기본 실습은 참고 코드로 계속할 수 있습니다. |
+| AI 로그인 또는 사용량 오류 | 계정, 선택 모델, 이용 한도를 확인합니다. 기본 실습은 참고 코드로 계속할 수 있습니다. |
 | 테스트가 `Ran 0 tests`라고 나옴 | 파일명을 `test_orbit.py`, 메서드명을 `test_`로 시작하도록 확인합니다. 0개 통과는 검증 완료가 아닙니다. |
 | Git에서 작성자 정보 오류 | 현재 저장소의 `git config user.name`과 `git config user.email`을 설정합니다. |
 | WSL에서만 도구를 찾지 못함 | 윈도에 설치한 도구와 WSL 안의 도구를 구분합니다. Ubuntu 터미널에서 Git, uv와 Python을 다시 확인합니다. |
@@ -535,7 +535,7 @@ uv run python -m unittest -v
 ## 09. 공식 문서 모음
 {: #references }
 
-이 가이드는 아래 문서의 설치, 프로젝트, 실행과 검증 관련 내용을 참고해 학생 실습 순서로 재구성했습니다. 공식 문서를 그대로 번역한 문서는 아니며, 궤도 계산과 검증 코드는 SEARCH Lab용으로 작성한 교육 예제입니다. 설치 화면과 명령은 바뀔 수 있으므로 문제가 생기면 해당 공식 안내를 확인하세요.
+이 가이드는 아래 문서의 설치, 프로젝트, 실행, 검증 관련 내용을 참고해 학생 실습 순서로 재구성했습니다. 공식 문서를 그대로 번역한 문서는 아니며, 궤도 계산과 검증 코드는 SEARCH Lab용으로 작성한 교육 예제입니다. 설치 화면과 명령은 바뀔 수 있으므로 문제가 생기면 해당 공식 안내를 확인하세요.
 
 | 구분 | 공식 자료 |
 |---|---|

@@ -93,7 +93,7 @@ SEARCH Lab은 우주비행역학과 우주탐사 임무설계를 기반으로 �
 
 지구에서 화성 같은 다른 행성으로 가는 전이궤도를 설계합니다. 출발일과 비행시간에 따른 발사에너지, 도착 조건, 발사장 제약을 함께 분석해 발사 기회를 찾고 궤적 보정 기동을 계획합니다.
 
-{% include research-figure.html image="mars-transfer-porkchop-trajectory.jpg" width="2600" height="1167" caption="2035년 지구–화성 전이궤도 설계 예. (a) 출발일과 비행시간에 따른 발사에너지(C3) 분포와 나로우주센터 발사 가능 범위를 나타낸 포크찹 플롯, (b) 2035년 5월 출발해 12월 화성 대기권에 진입하는 전이궤도와 궤적 보정 기동(TCM)." alt="(a) 2035년 출발일을 가로축, 비행시간을 세로축으로 한 발사에너지 C3 등고선 도표에 기준 해, 최소 C3 대안, 나로우주센터 발사 가능 범위, 진입 속도 조건을 만족하는 해를 표시한 그림. (b) 태양을 중심으로 지구와 화성 궤도, 2035년 5월 26일 지구 출발부터 12월 12일 화성 진입까지의 200일 전이궤도와 네 차례의 궤적 보정 기동 지점을 표시한 그림." credit="한국항공우주연구원, 우주항공청 스페이스챌린지사업 화성 EDL 핵심기술 개발 과제" %}
+{% include research-figure.html image="mars-transfer-porkchop-trajectory.jpg" width="2600" height="1167" caption="2035년 지구–화성 전이궤도 설계 예. (a) 출발일과 비행시간에 따른 발사에너지(C3) 분포와 나로우주센터 발사 가능 범위를 나타낸 포크찹 플롯, (b) 2035년 5월 출발해 12월 화성 대기권에 진입하는 전이궤도와 궤적 보정 기동(TCM)." alt="(a) 2035년 출발일을 가로축, 비행시간을 세로축으로 한 발사에너지 C3 등고선 도표에 기준 해, 최소 C3 대안, 나로우주센터 발사 가능 범위, 진입 속도 조건을 만족하는 해를 표시한 그림. (b) 태양을 중심으로 지구와 화성 궤도, 2035년 5월 26일 지구 출발부터 12월 12일 화성 진입까지의 200일 전이궤도와 네 차례의 궤적 보정 기동 지점을 표시한 그림." credit="한국항공우주연구원, 우주항공청 스페이스챌린지사업 화성 대기 진입·하강·착륙(EDL) 핵심기술 개발과제" %}
 
 #### 동역학계 이론과 다체 궤도역학 {#multi-body-dynamics}
 
@@ -137,13 +137,17 @@ SEARCH Lab은 화성 탐사선이 대기권에 진입해 속도를 줄이고 지
 - 정밀하고 안전한 착륙을 위한 항법·위험 회피·착륙 제어 기술 연구
 - 진입부터 착륙까지 전 과정을 연계한 통합 시뮬레이션과 임무 성능 분석
 
-{% include research-figure.html image="mars-edl-korean-lander-sequence.jpg" width="2058" height="1138" caption="한국형 화성 착륙 임무안의 EDL 시퀀스. 대기 진입부터 낙하산 전개, 동력 하강, 착지, 표면 대기 관측까지의 단계를 나타냅니다." alt="01 진입 경계점부터 02 최대 가열, 03 최대 감속, 04 극초음속 유도 비행, 05 낙하산 전개, 06 열차폐체 분리와 06A 자유낙하 탐침 10개 방출, 07 착륙 다리 전개, 08 레이더 포착과 지형상대항법, 09 후방덮개 분리와 동력 하강, 10 위험 회피, 11 수직 하강, 12 착지와 엔진 정지, 13 풍선 팽창, 14 풍선 방출, 15 라디오존데 관측으로 이어지는 15단계를 영문 라벨로 표시한 그림." credit="한국항공우주연구원, 우주항공청 스페이스챌린지사업 화성 EDL 핵심기술 개발 과제" %}
+{% include research-figure.html image="mars-edl-korean-lander-sequence.jpg" width="2058" height="1138" caption="한국형 화성 착륙 임무안의 EDL 시퀀스. 대기 진입부터 낙하산 전개, 동력 하강, 착지, 표면 대기 관측까지의 단계를 나타냅니다." alt="01 진입 경계점부터 02 최대 가열, 03 최대 감속, 04 극초음속 유도 비행, 05 낙하산 전개, 06 열차폐체 분리와 06A 자유낙하 탐침 10개 방출, 07 착륙 다리 전개, 08 레이더 포착과 지형상대항법, 09 후방덮개 분리와 동력 하강, 10 위험 회피, 11 수직 하강, 12 착지와 엔진 정지, 13 풍선 팽창, 14 풍선 방출, 15 라디오존데 관측으로 이어지는 15단계를 영문 라벨로 표시한 그림." credit="한국항공우주연구원, 우주항공청 스페이스챌린지사업 화성 대기 진입·하강·착륙(EDL) 핵심기술 개발과제" %}
 
 <div class="research-video-grid research-video-grid--single">
 {% include research-video.html id="mars-edl-korean-lander-conops" file="mars-edl-korean-lander-conops.mp4" poster="mars-edl-korean-lander-conops.jpg" title="한국형 화성 착륙 임무의 운용 개념, 대기 진입부터 표면 임무까지 (3배속, 63초)" %}
 </div>
 
 <p class="research-video-credit">영상: 한국항공우주연구원(SEARCH Lab)</p>
+
+관련 논문:
+
+- Jae-ik Park, "[Design-Metric Bias Assessment of Atmospheric Representations for Mars Entry, Descent, and Landing](https://doi.org/10.2514/1.a36820)," *Journal of Spacecraft and Rockets* (2026).
 
 ##### 화성 대기 진입을 위한 열방호 소재 개발 및 시험 {#mars-tps}
 
@@ -159,6 +163,10 @@ SEARCH Lab은 화성 탐사선이 대기권에 진입해 속도를 줄이고 지
 </div>
 
 <p class="research-video-credit">영상: 한국항공우주연구원·한국세라믹기술원·(주)데크카본 아크젯 공동시험 (비츠로넥스텍, 2026년 11월 10일)</p>
+
+관련 논문:
+
+- 박재익, 김성원, "[화성 대기 진입-감속-착륙 열보호시스템의 국내 기술 공백 분석과 단계적 검증 전략](https://doi.org/10.5139/JKSAS.2026.54.12.1375)," *한국항공우주학회지* (2026).
 
 ##### 낙하산 감속 기술 연구 {#mars-parachute}
 

@@ -45,7 +45,7 @@
       url: https://www.nasa.gov/smallsat-institute/space-mission-design-tools/
       ko:
         name: NASA Space Mission Design Tools
-        description: 궤적 설계와 최적화, 군집위성 해석과 임무 운용에 활용할 도구를 모은 NASA의 안내 페이지입니다.
+        description: 궤적 설계와 최적화, 군집위성 해석, 임무 운용에 활용할 도구를 모은 NASA의 안내 페이지입니다.
       en:
         name: NASA Space Mission Design Tools
         description: NASA's directory of tools for trajectory design, optimization, constellation analysis, and mission operations.
@@ -61,7 +61,7 @@
       url: https://ansys.synopsys.com/products/missions/ansys-stk
       ko:
         name: Ansys STK
-        description: 궤도와 궤적, 관측 범위와 통신 성능을 임무 시나리오에서 분석하는 상용 소프트웨어입니다.
+        description: 궤도와 궤적, 관측 범위, 통신 성능을 임무 시나리오에서 분석하는 상용 소프트웨어입니다.
       en:
         name: Ansys STK
         description: Commercial software for analyzing orbits, trajectories, coverage, and communications in mission scenarios.
@@ -85,7 +85,7 @@
       url: https://ssd.jpl.nasa.gov/horizons/
       ko:
         name: JPL Horizons
-        description: 태양계 천체의 위치와 속도와 관측 조건을 조회하는 천체력 서비스입니다.
+        description: 태양계 천체의 위치, 속도, 관측 조건을 조회하는 천체력 서비스입니다.
       en:
         name: JPL Horizons
         description: An ephemeris service for solar system positions, velocities, and observing conditions.
@@ -101,7 +101,7 @@
       url: https://arc.aiaa.org/journal/jgcd
       ko:
         name: Journal of Guidance, Control, and Dynamics
-        description: 유도, 항법 및 제어와 비행 동역학 연구를 다루는 AIAA 학술지입니다.
+        description: 유도, 항법, 제어, 비행 동역학 연구를 다루는 AIAA 학술지입니다.
       en:
         name: Journal of Guidance, Control, and Dynamics
         description: The AIAA journal covering guidance, navigation, control, and flight dynamics.
@@ -125,7 +125,7 @@
       url: https://link.springer.com/journal/42064
       ko:
         name: Astrodynamics
-        description: 궤도역학, 궤적 최적화, 우주임무 설계와 군집위성과 편대비행 연구를 다루는 학술지입니다.
+        description: 궤도역학, 궤적 최적화, 우주임무 설계, 군집위성, 편대비행 연구를 다루는 학술지입니다.
       en:
         name: Astrodynamics
         description: Research on orbital dynamics, trajectory optimization, space mission design, satellite constellations, and formation flying.
@@ -133,7 +133,7 @@
       url: https://www.sciencedirect.com/journal/advances-in-space-research
       ko:
         name: Advances in Space Research
-        description: 궤도역학, 우주잔해와 행성탐사 등 우주과학과 기술 전반의 연구를 다루는 COSPAR 학술지입니다.
+        description: 궤도역학, 우주잔해, 행성탐사 등 우주과학과 기술 전반의 연구를 다루는 COSPAR 학술지입니다.
       en:
         name: Advances in Space Research
         description: The COSPAR journal covering orbital dynamics, space debris, planetary exploration, and broader space science and technology.
@@ -141,7 +141,7 @@
       url: https://www.sciencedirect.com/journal/aerospace-science-and-technology
       ko:
         name: Aerospace Science and Technology
-        description: 비행역학, 유도, 항법 및 제어와 우주비행체와 위성 시스템 연구를 다루는 학술지입니다.
+        description: 비행역학, 유도, 항법, 제어, 우주비행체와 위성 시스템 연구를 다루는 학술지입니다.
       en:
         name: Aerospace Science and Technology
         description: Research on flight mechanics, guidance, navigation, control, and spacecraft and satellite systems.
@@ -149,7 +149,7 @@
       url: https://www.sciopen.com/journal/1000-9361
       ko:
         name: Chinese Journal of Aeronautics
-        description: 비행역학, 비행체 설계, 제어와 재료 등 항공우주공학 전반의 연구를 다루는 학술지입니다.
+        description: 비행역학, 비행체 설계, 제어, 재료 등 항공우주공학 전반의 연구를 다루는 학술지입니다.
       en:
         name: Chinese Journal of Aeronautics
         description: Aerospace engineering research spanning flight mechanics, vehicle design, control, and materials.
@@ -157,7 +157,7 @@
       url: https://ieee-aess.org/publications/taes
       ko:
         name: IEEE Transactions on Aerospace and Electronic Systems
-        description: 군집위성, 항법과 우주시스템의 설계, 통합과 운용 연구를 다루는 IEEE 학술지입니다.
+        description: 군집위성과 항법, 우주시스템의 설계, 통합, 운용 연구를 다루는 IEEE 학술지입니다.
       en:
         name: IEEE Transactions on Aerospace and Electronic Systems
         description: The IEEE journal covering satellite constellations, navigation, and the design, integration, and operation of space systems.
@@ -165,7 +165,7 @@
       url: https://www.comsoc.org/publications/journals/ieee-transactions-communications
       ko:
         name: IEEE Transactions on Communications
-        description: 위성통신과 광통신을 포함한 통신 이론, 시스템 설계와 성능 분석 연구를 다루는 IEEE 학술지입니다.
+        description: 위성통신과 광통신을 포함한 통신 이론, 시스템 설계, 성능 분석 연구를 다루는 IEEE 학술지입니다.
       en:
         name: IEEE Transactions on Communications
         description: The IEEE journal covering communication theory, system design, and performance analysis, including satellite and optical communications.

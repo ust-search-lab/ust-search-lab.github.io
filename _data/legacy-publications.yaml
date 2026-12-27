@@ -204,8 +204,8 @@
   category: "journal"
   scope: "domestic"
   year: 2016
-  details: "한국통신학회지 논문지, 제 41권, 12호,  pp.1861-1867, 2016년 12월 31일"
-  citation: "박재익, 이은성, 허문범,  남기욱,  \"KASS 활용을 위한 위성기반 보강항법시스템(SBAS) 비규격 데이터 전송 방법 연구\", 한국통신학회지 논문지, 제 41권, 12호,  pp.1-7, 2016년 12월 1일 (DOI:http://dx.doi.org/10.7840/kics.20167.41.12.1)"
+  details: "한국통신학회논문지, 제 41권, 12호,  pp.1861-1867, 2016년 12월 31일"
+  citation: "박재익, 이은성, 허문범,  남기욱,  \"KASS 활용을 위한 위성기반 보강항법시스템(SBAS) 비규격 데이터 전송 방법 연구\", 한국통신학회논문지, 제 41권, 12호,  pp.1-7, 2016년 12월 1일 (DOI:http://dx.doi.org/10.7840/kics.20167.41.12.1)"
   id: "doi:10.7840/kics.2016.41.12.1861"
   link: "https://doi.org/10.7840/kics.2016.41.12.1861"
   note: "학술지 원문에 따라 페이지를 1861–1867로, DOI를 10.7840/kics.2016.41.12.1861로 정정했습니다. 한국통신학회 공식 PDF와 Crossref에서 국·영문 제목, 저자 4명, DOI 및 1861–1867쪽을 확인했습니다. Crossref 발행일은 2016-12-31로 원본의 12월 1일과 다릅니다. 원본 citation의 DOI 오기(20167)와 쪽수 1–7은 기존에 바로잡힌 값이 맞습니다."
@@ -492,8 +492,8 @@
   category: "conference"
   scope: "international"
   year: 2013
-  details: "Proceeding of The Satellite Formation Flying and Mission Technologies(SFFMT) 2013, Munich, German, 29-31 May, 2013"
-  citation: "Jae-ik Park, Han-Earl Park and Moon-Beom Heo, \"Validation of Formation Keeping Control for GPS-based Satellite Formation Flying\", Proceeding of The Satellite Formation Flying and Mission Technologies(SFFMT) 2013, Munich, German, 27-31 Apr., 2013"
+  details: "Proceeding of The Satellite Formation Flying and Mission Technologies(SFFMT) 2013, Munich, Germany, 29-31 May, 2013"
+  citation: "Jae-ik Park, Han-Earl Park and Moon-Beom Heo, \"Validation of Formation Keeping Control for GPS-based Satellite Formation Flying\", Proceeding of The Satellite Formation Flying and Mission Technologies(SFFMT) 2013, Munich, Germany, 27-31 Apr., 2013"
   note: "원문에는 2013년 4월 27–31일로 기재되어 있으나 공식 학회 일정에 따라 2013년 5월 29–31일로 정정했습니다."
   verification_source: "https://sffmt2013.org/"
   source: "https://sites.google.com/view/dr-space/publications"
@@ -554,8 +554,8 @@
   category: "conference"
   scope: "international"
   year: 2010
-  details: "Proceeding of The 61th International Astronautical Congress(IAC), Prague, Czech Republic, 27 Sep. - 1 Oct. 2010"
-  citation: "Jae-ik Park, Eunsung Lee, Moon-Beom Heo and Eunsup Sim, \"GNSS based Navigation and Control for Autonomous Formation Vehicles\", Proceeding of The 61th International Astronautical Congress(IAC), Prague, Czech Republic, 27 Sep. - 1 Oct. 2010"
+  details: "Proceeding of The 61st International Astronautical Congress(IAC), Prague, Czech Republic, 27 Sep. - 1 Oct. 2010"
+  citation: "Jae-ik Park, Eunsung Lee, Moon-Beom Heo and Eunsup Sim, \"GNSS based Navigation and Control for Autonomous Formation Vehicles\", Proceeding of The 61st International Astronautical Congress(IAC), Prague, Czech Republic, 27 Sep. - 1 Oct. 2010"
   source: "https://sites.google.com/view/dr-space/publications"
   search: "박재익 Jae-ik Park Park Jae-ik"
   audit_key: "legacy-029"
@@ -817,8 +817,8 @@
   category: "conference"
   scope: "domestic"
   year: 2019
-  details: "2019년 한국항공우주학회 춘계학술대회,  대명리조 변산, 변산, 4.18, 2019년"
-  citation: "박재익,  류동영, \"상용 소프트웨어를 사용한 달 착륙선 착륙궤적 설계 가능성 연구\", 2019년 한국항공우주학회 춘계학술대회,  대명리조 변산, 변산, 4.18, 2019년"
+  details: "2019년 한국항공우주학회 춘계학술대회,  대명리조트 변산, 변산, 4.18, 2019년"
+  citation: "박재익,  류동영, \"상용 소프트웨어를 사용한 달 착륙선 착륙궤적 설계 가능성 연구\", 2019년 한국항공우주학회 춘계학술대회,  대명리조트 변산, 변산, 4.18, 2019년"
   source: "https://sites.google.com/view/dr-space/publications"
   search: "박재익 Jae-ik Park Park Jae-ik"
   audit_key: "legacy-044"

@@ -1,7 +1,7 @@
 ---
 title: Links
 ref: links
-description: UST와 한국항공우주연구원, 대학원 입학지원, 우주임무 설계 도구와 주요 학술지의 공식 링크를 안내합니다.
+description: UST와 한국항공우주연구원, 대학원 입학지원, 우주임무 설계 도구, 주요 학술지의 공식 링크를 안내합니다.
 nav:
   order: 7
   tooltip: 진학과 연구에 유용한 링크

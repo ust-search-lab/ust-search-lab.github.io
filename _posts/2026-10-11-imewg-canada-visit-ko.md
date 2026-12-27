@@ -2,7 +2,7 @@
 title: 국제화성탐사실무그룹(IMEWG) 2026 연례 대면회의 참석
 ref: imewg-2026-canada-visit
 lang: ko
-date: 2026-10-11 00:00:00 +0900
+date: 2026-10-16 00:00:00 +0900
 permalink: /news/2026/10/11/imewg-canada-visit/
 author: SEARCH Lab
 photo_album: imewg-2026-canada

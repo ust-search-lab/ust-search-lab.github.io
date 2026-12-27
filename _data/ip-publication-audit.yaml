@@ -1286,6 +1286,13 @@ rows:
   verification_sources: []
   inventory_import_basis: 현황표에서 추가. 공식 출원·등록 정보는 미확인.
   public_search_audit: ip-search-audit.yaml
+  follow_up:
+    checked_on: '2026-12-27'
+    basis: 사용자 제공 출원서와 과제 실적 자료에서 공식 출원정보 확인. 명칭 변경과 동일 건임은 사용자가 확인.
+    official_title: 다층 열방호 시스템 및 이를 포함하는 우주 비행체
+    application_number: 10-2026-0085748
+    application_date: '2026-05-12'
+    displayed_status: application
 verified_metadata_updates:
 - record_key: legacy-080
   field: application_date

@@ -20,7 +20,7 @@ planetary:
   ko:
     caption: 다누리가 개기일식 때 촬영한 지구
     alt: 다누리가 촬영한 흑백 사진으로, 달 표면 너머 지구의 북미 대륙 부근에 개기일식의 그림자가 보이는 모습
-    credit: 한국항공우주연구원(KARI)
+    credit: 한국항공우주연구원
   en:
     caption: Earth during the total solar eclipse, photographed by Danuri
     alt: Black-and-white photograph from Danuri showing Earth beyond the lunar surface, with the eclipse shadow near North America
@@ -52,8 +52,8 @@ entry-systems:
     caption: 오리온 우주선의 지구 대기권 재진입 개념도
     alt: 지구를 배경으로 열차폐면이 빛나고 뒤로 플라스마가 흐르는 오리온 우주선의 대기권 재진입 개념도
   en:
-    caption: Orion atmospheric reentry · artist's concept
-    alt: Artist's concept of Orion reentering Earth's atmosphere, with a glowing heat shield and trailing plasma above Earth
+    caption: Orion atmospheric re-entry · artist's concept
+    alt: Artist's concept of Orion re-entering Earth's atmosphere, with a glowing heat shield and trailing plasma above Earth
 
 solar-sail:
   image: /images/home/solar-sail-ikaros.jpg

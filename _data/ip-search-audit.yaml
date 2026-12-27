@@ -501,6 +501,9 @@ records:
     finding: 첫 페이지 후보 검토; 전체 결과를 검토한 것으로 해석하지 않음.
   limitations:
   - 공개 검색 결과에 없다는 사실은 미출원·미등록을 뜻하지 않습니다. 내부 접수번호를 공식 출원번호와 연결하는 자료가 없어 unknown을 유지합니다.
+  follow_up:
+    checked_on: '2026-12-27'
+    finding: 공개 검색이 아니라 사용자 제공 출원서와 과제 실적 자료로 출원번호 10-2026-0085748, 출원일 2026-05-12와 변경된 공식 명칭을 확인했습니다. 위 검색은 변경 전 명칭으로 한 것이며 원래 결과를 보존합니다.
 coverage:
   trademarks:
   - provider: KIPRIS official trademark search

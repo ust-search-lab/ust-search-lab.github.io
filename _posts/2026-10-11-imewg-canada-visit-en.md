@@ -2,7 +2,7 @@
 title: Participation in the IMEWG 2026 Annual In-Person Meeting
 ref: imewg-2026-canada-visit
 lang: en
-date: 2026-10-11 00:00:00 +0900
+date: 2026-10-16 00:00:00 +0900
 permalink: /en/news/2026/10/11/imewg-canada-visit/
 author: SEARCH Lab
 photo_album: imewg-2026-canada

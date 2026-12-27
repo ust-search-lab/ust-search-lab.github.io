@@ -93,7 +93,7 @@ We design missions to explore the Moon, Mars, and other solar system bodies. Our
 
 We design transfer trajectories from the Earth to other planets such as Mars. We analyze launch energy by departure date and time of flight together with arrival conditions and launch-site constraints to identify launch opportunities and plan trajectory correction maneuvers.
 
-{% include research-figure.html image="mars-transfer-porkchop-trajectory.jpg" width="2600" height="1167" caption="Example of 2035 Earth–Mars transfer design. (a) Porkchop plot of launch energy (C3) by departure date and time of flight, with the Naro Space Center launch envelope. (b) Transfer trajectory departing in May 2035 and entering the Martian atmosphere in December, with trajectory correction maneuvers (TCMs)." alt="(a) Contours of launch energy C3 against 2035 departure date and time of flight, marking the baseline solution, the minimum-C3 alternative, the Naro Space Center launch envelope, and solutions meeting the entry-speed condition. (b) Heliocentric view of the Earth and Mars orbits and the 200-day transfer from Earth departure on May 26, 2035 to Mars entry on December 12, with four trajectory correction maneuvers." credit="KARI, KASA Space Challenge Program Mars EDL core technology project" %}
+{% include research-figure.html image="mars-transfer-porkchop-trajectory.jpg" width="2600" height="1167" caption="Example of 2035 Earth–Mars transfer design. (a) Porkchop plot of launch energy (C3) by departure date and time of flight, with the Naro Space Center launch envelope. (b) Transfer trajectory departing in May 2035 and entering the Martian atmosphere in December, with trajectory correction maneuvers (TCMs)." alt="(a) Contours of launch energy C3 against 2035 departure date and time of flight, marking the baseline solution, the minimum-C3 alternative, the Naro Space Center launch envelope, and solutions meeting the entry-speed condition. (b) Heliocentric view of the Earth and Mars orbits and the 200-day transfer from Earth departure on May 26, 2035 to Mars entry on December 12, with four trajectory correction maneuvers." credit="KARI, KASA Space Challenge Program Mars atmospheric EDL core technology development project" %}
 
 #### Dynamical systems and multi-body astrodynamics {#multi-body-dynamics}
 
@@ -137,13 +137,17 @@ SEARCH Lab studies entry, descent, and landing (EDL) technologies that allow a M
 - Navigation, hazard avoidance, and landing control technologies for precise and safe landing
 - Integrated simulation linking every phase from entry to landing, and mission performance analysis
 
-{% include research-figure.html image="mars-edl-korean-lander-sequence.jpg" width="2058" height="1138" caption="EDL sequence for a Korean Mars landing mission concept, from atmospheric entry through parachute deployment, powered descent, and touchdown to atmospheric observations on the surface." alt="A labeled 15-step sequence: 01 entry interface point, 02 peak heating, 03 peak deceleration, 04 hypersonic guided flight, 05 parachute deployment, 06 heat shield separation with 06A release of ten free-fall probes, 07 landing leg deployment, 08 radar acquisition and TRN, 09 backshell separation and powered descent, 10 hazard avoidance, 11 vertical descent, 12 touchdown and engine cutoff, 13 balloon inflation, 14 balloon release, and 15 radiosonde science." credit="KARI, KASA Space Challenge Program Mars EDL core technology project" %}
+{% include research-figure.html image="mars-edl-korean-lander-sequence.jpg" width="2058" height="1138" caption="EDL sequence for a Korean Mars landing mission concept, from atmospheric entry through parachute deployment, powered descent, and touchdown to atmospheric observations on the surface." alt="A labeled 15-step sequence: 01 entry interface point, 02 peak heating, 03 peak deceleration, 04 hypersonic guided flight, 05 parachute deployment, 06 heat shield separation with 06A release of ten free-fall probes, 07 landing leg deployment, 08 radar acquisition and TRN, 09 backshell separation and powered descent, 10 hazard avoidance, 11 vertical descent, 12 touchdown and engine cutoff, 13 balloon inflation, 14 balloon release, and 15 radiosonde science." credit="KARI, KASA Space Challenge Program Mars atmospheric EDL core technology development project" %}
 
 <div class="research-video-grid research-video-grid--single">
 {% include research-video.html id="mars-edl-korean-lander-conops" file="mars-edl-korean-lander-conops.mp4" poster="mars-edl-korean-lander-conops.jpg" title="Concept of operations for a Korean Mars landing mission, from atmospheric entry to surface operations (3× speed, 63 s; Korean labels)" %}
 </div>
 
 <p class="research-video-credit">Video: KARI (SEARCH Lab)</p>
+
+Related publications:
+
+- Jae-ik Park, "[Design-Metric Bias Assessment of Atmospheric Representations for Mars Entry, Descent, and Landing](https://doi.org/10.2514/1.a36820)," *Journal of Spacecraft and Rockets* (2026).
 
 ##### Thermal protection materials for Mars atmospheric entry: development and testing {#mars-tps}
 
@@ -159,6 +163,10 @@ On November 10, 2026, KARI, the Korea Institute of Ceramic Engineering and Techn
 </div>
 
 <p class="research-video-credit">Videos: joint arc-jet test by KARI, KICET, and DACC Carbon (Vitzro Nextech, November 10, 2026)</p>
+
+Related publications:
+
+- Jae-ik Park, Seongwon Kim, "[Assessment of Korean Technology Gaps and a Stepwise Verification Strategy for Thermal Protection Systems in Mars Entry, Descent, and Landing](https://doi.org/10.5139/JKSAS.2026.54.12.1375)," *Journal of the Korean Society for Aeronautical and Space Sciences* (2026, in Korean).
 
 ##### Parachute deceleration technology {#mars-parachute}
 

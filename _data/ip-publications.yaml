@@ -1124,23 +1124,33 @@
     evidence_pages:
     - 1
     checked_on: '2026-10-03'
-- title: 통신 블랙아웃 저감을 위한 친전자성 나노입자 함유 다층 열방호 시스템 및 그 제조 방법
+- title: 다층 열방호 시스템 및 이를 포함하는 우주 비행체
   authors:
   - 박재익
   category: patent
   scope: domestic
   year: 2026
-  year_basis: internal_reference_year
-  status: unknown
-  details: 접수연도 2026 · 내부 접수번호 2026-1-0033 · 출원·등록 정보 미확인
-  details_en: Internal report year 2026 · Internal reference 2026-1-0033 · Filing / registration details unverified
+  year_basis: application_year
+  status: application
+  details: '한국, 출원번호 10-2026-0085748 · 출원일 2026-05-12 · 출원인: 한국항공우주연구원'
+  details_en: 'Korea, application 10-2026-0085748 · Filed 2026-05-12 · Applicant: Korea Aerospace Research Institute (KARI)'
   internal_reference: 2026-1-0033
   citation: 박재익, "통신 블랙아웃 저감을 위한 친전자성 나노입자 함유 다층 열방호 시스템 및 그 제조 방법", 특허, 접수번호 2026-1-0033
   source: 지식재산권현황_20260420.xlsx
   source_sheet: ag-grid
   source_row: 45
   audit_key: ip-2026-1-0033
-  search: 박재익 Jae-ik Park Park Jae-ik
-  note: 사용자 제공 현황표의 명칭·기재 인명·접수번호를 반영했습니다. 연도는 접수번호의 연도이며 출원·등록일을 뜻하지 않습니다. 현황표의 출원번호·출원일·등록번호·등록일은 공란입니다. 2026-10-03 공개 검색에서도 대응 출원·등록번호를 확인하지 못했습니다. 미출원·미등록을 뜻하지 않으며, 조사 범위와 제외 후보는 ip-search-audit.yaml에 기록했습니다.
+  search: 박재익 Jae-ik Park Park Jae-ik 통신 블랙아웃 저감을 위한 친전자성 나노입자 함유 다층 열방호 시스템 및 그 제조 방법 Multi-layered thermal protection system and space vehicle including the same
+  note: 사용자 제공 출원서에서 공식 명칭·출원일·출원인·발명자를, 사용자 제공 과제 실적 자료에서 출원번호를 확인했습니다. 출원 과정에서 명칭이 바뀌었으며, 현황표의 항목과 같은 건임은 사용자가 확인했습니다. 현황표의 원문 citation과 내부 제목은 보존합니다. 출원 사실의 확인이며 등록 또는 현재 심사 상태를 나타내지 않습니다.
+  title_aliases:
+  - 통신 블랙아웃 저감을 위한 친전자성 나노입자 함유 다층 열방호 시스템 및 그 제조 방법
+  - Multi-layered thermal protection system and space vehicle including the same
+  application_number: 10-2026-0085748
+  application_date: '2026-05-12'
+  applicant: 한국항공우주연구원
+  inventors:
+  - 박재익
+  official_title_en: Multi-layered thermal protection system and space vehicle including the same
+  verified_on: '2026-12-27'
   public_search_checked_on: '2026-10-03'
   public_search_audit: ip-search-audit.yaml
