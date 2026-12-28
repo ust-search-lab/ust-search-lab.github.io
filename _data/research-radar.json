@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-28T03:29:16+09:00",
+  "updated_at": "2026-12-28T17:10:29+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-28T03:29:16+09:00",
+      "last_success_at": "2026-12-28T17:10:29+09:00",
       "status": "ok",
       "items": [
         {
@@ -275,7 +275,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-28T03:29:16+09:00",
+      "last_success_at": "2026-12-28T17:10:29+09:00",
       "status": "ok",
       "items": [
         {
@@ -515,7 +515,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-28T03:29:16+09:00",
+      "last_success_at": "2026-12-28T17:10:29+09:00",
       "status": "ok",
       "items": [
         {
@@ -557,24 +557,6 @@
           "date_type": "published-print",
           "topics": [
             "entry"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.12.048",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.12.048",
-          "title": "Comment on “Using asteroid early orbital data for rapid mars missions”",
-          "authors": [
-            "Filip Blaschke",
-            "Petr Blaschke",
-            "Michal Málek"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
           ]
         },
         {
@@ -759,6 +741,26 @@
           "date_type": "published-print",
           "topics": [
             "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.041",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
+          "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
+          "authors": [
+            "Minduli C. Wijayatunga",
+            "Julian Guinane",
+            "Nathan D. Wallace",
+            "Xiaofeng Wu",
+            "Salah Sukkarieh"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2026-12",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics"
           ]
         }
       ]
@@ -1105,24 +1107,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.actaastro.2026.12.048",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.12.048",
-      "title": "Comment on “Using asteroid early orbital data for rapid mars missions”",
-      "authors": [
-        "Filip Blaschke",
-        "Petr Blaschke",
-        "Michal Málek"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
       "doi": "10.1016/j.actaastro.2026.12.024",
       "url": "https://doi.org/10.1016/j.actaastro.2026.12.024",
       "title": "Reinforcement Learning-Enhanced Unscented Kalman Filtering for Reaction Wheel Actuator Fault Estimation in Satellite Attitude Control Systems",
@@ -1304,6 +1288,26 @@
       "date_type": "published-print",
       "topics": [
         "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.041",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
+      "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
+      "authors": [
+        "Minduli C. Wijayatunga",
+        "Julian Guinane",
+        "Nathan D. Wallace",
+        "Xiaofeng Wu",
+        "Salah Sukkarieh"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2026-12",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
       ]
     },
     {
