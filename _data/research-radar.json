@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-28T17:10:29+09:00",
+  "updated_at": "2026-12-29T08:23:35+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,27 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-28T17:10:29+09:00",
+      "last_success_at": "2026-12-29T08:23:35+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010208",
+          "url": "https://doi.org/10.2514/1.g010208",
+          "title": "Stochastic Differential Dynamic Programming for Trajectory Optimization Under Partial Observability",
+          "authors": [
+            "Masahiro Fujiwara",
+            "Naoya Ozaki"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2026-12-28",
+          "date_type": "published-online",
+          "topics": [
+            "astrodynamics",
+            "control"
+          ]
+        },
         {
           "doi": "10.2514/1.g010135",
           "url": "https://doi.org/10.2514/1.g010135",
@@ -244,24 +262,6 @@
             "planetary",
             "entry"
           ]
-        },
-        {
-          "doi": "10.2514/1.g010034",
-          "url": "https://doi.org/10.2514/1.g010034",
-          "title": "Physics-Informed Learning for Orbital Uncertainty Propagation with Error Bounds",
-          "authors": [
-            "Chun-Wei Kong",
-            "Morteza Lahijanian",
-            "Jay McMahon"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12-03",
-          "date_type": "published-online",
-          "topics": [
-            "astrodynamics"
-          ]
         }
       ]
     },
@@ -275,7 +275,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-28T17:10:29+09:00",
+      "last_success_at": "2026-12-29T08:23:35+09:00",
       "status": "ok",
       "items": [
         {
@@ -515,7 +515,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-28T17:10:29+09:00",
+      "last_success_at": "2026-12-29T08:23:35+09:00",
       "status": "ok",
       "items": [
         {
@@ -769,6 +769,24 @@
   "pinned": [],
   "items": [
     {
+      "doi": "10.2514/1.g010208",
+      "url": "https://doi.org/10.2514/1.g010208",
+      "title": "Stochastic Differential Dynamic Programming for Trajectory Optimization Under Partial Observability",
+      "authors": [
+        "Masahiro Fujiwara",
+        "Naoya Ozaki"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2026-12-28",
+      "date_type": "published-online",
+      "topics": [
+        "astrodynamics",
+        "control"
+      ]
+    },
+    {
       "doi": "10.2514/1.g010135",
       "url": "https://doi.org/10.2514/1.g010135",
       "title": "Efficient Unified Koopman Framework for Analytic Circular Restricted Three-Body Dynamics Approximation",
@@ -1011,24 +1029,6 @@
         "control",
         "planetary",
         "entry"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g010034",
-      "url": "https://doi.org/10.2514/1.g010034",
-      "title": "Physics-Informed Learning for Orbital Uncertainty Propagation with Error Bounds",
-      "authors": [
-        "Chun-Wei Kong",
-        "Morteza Lahijanian",
-        "Jay McMahon"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-12-03",
-      "date_type": "published-online",
-      "topics": [
-        "astrodynamics"
       ]
     },
     {
