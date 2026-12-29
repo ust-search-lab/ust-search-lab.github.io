@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:31:33+09:00",
+  "updated_at": "2026-12-29T17:50:11+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2026-12-29T08:31:33+09:00",
-      "last_success_at": "2026-12-29T08:31:33+09:00",
+      "last_retrieved_at": "2026-12-29T17:50:11+09:00",
+      "last_success_at": "2026-12-29T17:50:11+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -105,8 +105,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2026-12-29T08:31:33+09:00",
-      "last_success_at": "2026-12-29T08:31:33+09:00",
+      "last_retrieved_at": "2026-12-29T17:50:11+09:00",
+      "last_success_at": "2026-12-29T17:50:11+09:00",
       "items": [
         {
           "title": "우주환경 정보는 더 촘촘하게 정지궤도위성 운영은 더 안정적으로",
@@ -267,10 +267,34 @@
       "name": "NASA",
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
-      "status": "partial",
-      "last_retrieved_at": "2026-12-29T08:31:33+09:00",
-      "last_success_at": "2026-12-24T16:52:55+09:00",
+      "status": "ok",
+      "last_retrieved_at": "2026-12-29T17:50:11+09:00",
+      "last_success_at": "2026-12-29T17:50:11+09:00",
       "items": [
+        {
+          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+          "date": "2026-12-28",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "exploration"
+          ]
+        },
+        {
+          "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+          "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+          "date": "2026-12-28",
+          "source_id": "nasa",
+          "source": "NASA",
+          "region": "international",
+          "language": "en",
+          "topics": [
+            "satellites"
+          ]
+        },
         {
           "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
           "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
@@ -283,7 +307,7 @@
             "exploration",
             "demonstration"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -297,7 +321,7 @@
             "exploration",
             "demonstration"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "Christmas in Low Earth Orbit",
@@ -310,7 +334,7 @@
           "topics": [
             "mission"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -323,7 +347,7 @@
           "topics": [
             "exploration"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
@@ -336,7 +360,7 @@
           "topics": [
             "exploration"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -362,7 +386,7 @@
             "exploration",
             "satellites"
           ],
-          "stale": true
+          "stale": false
         },
         {
           "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
@@ -400,33 +424,7 @@
             "mission",
             "exploration"
           ],
-          "stale": true
-        },
-        {
-          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-          "date": "2026-12-21",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "exploration"
-          ],
-          "stale": true
-        },
-        {
-          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-          "date": "2026-12-19",
-          "source_id": "nasa",
-          "source": "NASA",
-          "region": "international",
-          "language": "en",
-          "topics": [
-            "demonstration"
-          ],
-          "stale": true
+          "stale": false
         }
       ]
     },
@@ -540,7 +538,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2026-12-29T08:31:33+09:00",
+      "last_retrieved_at": "2026-12-29T17:50:11+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -702,8 +700,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2026-12-29T08:31:33+09:00",
-      "last_success_at": "2026-12-29T08:31:33+09:00",
+      "last_retrieved_at": "2026-12-29T17:50:11+09:00",
+      "last_success_at": "2026-12-29T17:50:11+09:00",
       "items": [
         {
           "title": "Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
@@ -798,6 +796,18 @@
   ],
   "items": [
     {
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "date": "2026-12-28",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "exploration"
+      ]
+    },
+    {
       "title": "우주환경 정보는 더 촘촘하게 정지궤도위성 운영은 더 안정적으로",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795571",
       "date": "2026-12-28",
@@ -807,6 +817,18 @@
       "language": "ko",
       "topics": [
         "mission"
+      ]
+    },
+    {
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "date": "2026-12-28",
+      "source_id": "nasa",
+      "source": "NASA",
+      "region": "international",
+      "language": "en",
+      "topics": [
+        "satellites"
       ]
     },
     {
@@ -821,7 +843,7 @@
         "exploration",
         "demonstration"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -835,7 +857,7 @@
         "exploration",
         "demonstration"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "Christmas in Low Earth Orbit",
@@ -848,7 +870,7 @@
       "topics": [
         "mission"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "Latest updates: BepiColombo's arrival at Mercury",
@@ -873,7 +895,7 @@
       "topics": [
         "exploration"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
@@ -886,7 +908,7 @@
       "topics": [
         "exploration"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -912,7 +934,7 @@
         "exploration",
         "satellites"
       ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
@@ -963,20 +985,7 @@
         "mission",
         "exploration"
       ],
-      "stale": true
-    },
-    {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "date": "2026-12-21",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "exploration"
-      ],
-      "stale": true
+      "stale": false
     },
     {
       "title": "Scientific Findings from the Smart Lander for Investigating Moon (SLIM) Published in Science and Science Advances (Japanese Only)",
@@ -990,19 +999,6 @@
         "exploration",
         "demonstration"
       ]
-    },
-    {
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "date": "2026-12-19",
-      "source_id": "nasa",
-      "source": "NASA",
-      "region": "international",
-      "language": "en",
-      "topics": [
-        "demonstration"
-      ],
-      "stale": true
     },
     {
       "title": "산업체가 이끄는 달 탐사, 달 궤도 통신 위성 개발 방향 공개",
