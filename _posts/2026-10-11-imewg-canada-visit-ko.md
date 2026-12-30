@@ -8,8 +8,8 @@ author: SEARCH Lab
 photo_album: imewg-2026-canada
 photo_album_display: link
 photos:
-  - image: "/images/news/imewg-2026-canada/csa-canadarm-group-20261016.jpeg"
-    alt: "캐나다우주청의 캐나다암(Canadarm) 전시물 앞에서 촬영한 단체 사진."
+  - image: "/images/news/imewg-2026-canada/imewg-2026-group-photo.jpg"
+    alt: "캐나다우주청의 캐나다암(Canadarm) 전시물 앞에서 촬영한 IMEWG 2026 연례 대면회의 참석자 단체 사진."
     width: "100%"
 description: 박재익 박사가 협력연구진(김재인 박사, 배정주 박사)과 함께 한국 대표단의 일원으로 캐나다우주청(CSA)이 주최한 ‘2026 국제화성탐사실무그룹(IMEWG) 연례 대면회의’에 참석했습니다.
 excerpt: 박재익 박사가 협력연구진(김재인 박사, 배정주 박사)과 함께 한국 대표단의 일원으로 지난 10월 13일부터 16일까지 캐나다 몬트리올에서 열린 ‘2026 국제화성탐사실무그룹(IMEWG) 연례 대면회의’에 참석했습니다. 연구진은 국내 화성탐사 연구 현황을 공유하고 주요국 연구진과 협력 네트워크를 다졌습니다.
