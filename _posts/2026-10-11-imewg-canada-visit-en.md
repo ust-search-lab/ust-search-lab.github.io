@@ -8,8 +8,8 @@ author: SEARCH Lab
 photo_album: imewg-2026-canada
 photo_album_display: link
 photos:
-  - image: "/images/news/imewg-2026-canada/csa-canadarm-group-20261016.jpeg"
-    alt: "Group photo in front of the Canadarm exhibit at the Canadian Space Agency."
+  - image: "/images/news/imewg-2026-canada/imewg-2026-group-photo.jpg"
+    alt: "Group photo of IMEWG 2026 annual in-person meeting participants in front of the Canadarm exhibit at the Canadian Space Agency."
     width: "100%"
 description: Dr. Jae-ik Park and collaborators Dr. Jae-In Kim and Dr. Jungju Bae attended the IMEWG 2026 annual in-person meeting, hosted by the Canadian Space Agency, as members of the Korean delegation.
 excerpt: Dr. Jae-ik Park and collaborators Dr. Jae-In Kim and Dr. Jungju Bae attended the IMEWG 2026 annual in-person meeting in Montréal, Canada, from October 13 to 16 as members of the Korean delegation, sharing Korea's Mars exploration research.
