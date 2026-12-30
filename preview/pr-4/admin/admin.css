@@ -1,0 +1,24 @@
+body { margin: 0; background: #f3f7fb; color: #283d51; font-family: system-ui, sans-serif; }
+#cms-status { max-width: 620px; margin: 10vh auto; padding: 32px; line-height: 1.8; }
+#cms-status[hidden], #cms-setup[hidden] { display: none; }
+#cms-status h1 { color: #132c48; font-size: 1.75rem; }
+#cms-status .eyebrow { color: #526578; font-size: .8rem; letter-spacing: .06em; }
+#cms-status a { color: #1761a3; display: inline-flex; align-items: center; min-height: 44px; }
+#cms-status .back { margin-top: 24px; }
+#cms-status a:focus-visible { outline: 2px solid #1761a3; outline-offset: 4px; }
+#nc-root img[alt="Logo"] {
+  box-sizing: border-box;
+  width: 340px;
+  max-width: calc(100vw - 48px);
+  height: auto;
+  padding: 24px;
+  border-radius: 12px;
+  background: #132c48;
+}
+@media (max-width: 700px) { #cms-status { margin: 5vh 0; padding: 22px; } }
+.publication-archive { padding: 20px; background: #fff; border: 1px solid #dbe3eb; border-radius: 6px; line-height: 1.65; }
+.publication-archive-note { padding: 12px; background: #edf4fa; color: #334d67; }
+.publication-archive article { padding: 20px 0; border-top: 1px solid #dbe3eb; }
+.publication-archive h3 { margin: 6px 0; color: #183c61; font-size: 17px; }
+.publication-archive-meta { color: #526578; font-size: 13px; }
+.publication-archive a { color: #1761a3; }

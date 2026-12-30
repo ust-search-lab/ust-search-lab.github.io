@@ -1,0 +1,93 @@
+[data-dark=false] {
+  --primary: #1761a3;
+  --secondary: #e4f0fa;
+  --ink: #132c48;
+  --text: #283d51;
+  --background: #ffffff;
+  --background-alt: #f3f7fb;
+  --light-gray: #d8e3ed;
+  --gray: #627487;
+  --dark-gray: #526578;
+  --overlay: #132c480d;
+  --button-background: #1761a3;
+  --button-hover: #132c48;
+  --button-text: #ffffff;
+}
+
+[data-dark=true] {
+  --primary: #8ccaf5;
+  --secondary: #243e55;
+  --ink: #e3edf7;
+  --text: #d5e0ec;
+  --background: #101c2a;
+  --background-alt: #152333;
+  --light-gray: #33475b;
+  --gray: #9aacbf;
+  --dark-gray: #b7c7d7;
+  --overlay: #00000026;
+  --button-background: #8ccaf5;
+  --button-hover: #e3edf7;
+  --button-text: #132c48;
+}
+
+html[data-dark=true],
+html[data-dark=true] [data-dark=true] {
+  --primary: #9bc5e2;
+  --secondary: #233e51;
+  --ink: #e6eef4;
+  --text: #ccd9e3;
+  --background: #11212e;
+  --background-alt: #192c3b;
+  --light-gray: #354d60;
+  --gray: #96adbf;
+  --dark-gray: #adbfcd;
+  --overlay: #08162040;
+  --button-background: #87b3d1;
+  --button-hover: #b1cfe3;
+  --button-text: #10212f;
+  --header-shade: rgba(17, 33, 46, 0.64);
+  --footer-shade: rgba(17, 33, 46, 0.92);
+  --footer-shade-height: 260px;
+}
+
+:root {
+  --title: "Barlow", system-ui, sans-serif;
+  --heading: "Barlow", system-ui, sans-serif;
+  --body: "Barlow", system-ui, sans-serif;
+  --code: "Roboto Mono", monospace;
+  --large: 1.2rem;
+  --xl: 1.4rem;
+  --xxl: 1.6rem;
+  --thin: 200;
+  --regular: 400;
+  --semi-bold: 500;
+  --bold: 600;
+  --spacing: 1.85;
+  --compact: 1.5;
+  --page-width: 1000px;
+  --page-gutter: 40px;
+  --section-space: 48px;
+  --title-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  --section-title-size: clamp(1.25rem, 2vw, 1.5rem);
+  --card-title-size: 1.1rem;
+  --meta-size: 0.85rem;
+  --label-size: 0.8rem;
+  --card-padding: 24px;
+  --card-gap: 24px;
+  --control-height: 46px;
+  --radius-small: 6px;
+  --rounded: 8px;
+  --shadow: 0 4px 18px var(--overlay);
+  --transition: 0.2s ease;
+}
+
+@media (max-width: 700px) {
+  :root {
+    --page-gutter: 22px;
+    --section-space: 36px;
+    --card-padding: 20px;
+    --card-gap: 16px;
+  }
+}
+
+/*# sourceMappingURL=-theme.css.map */

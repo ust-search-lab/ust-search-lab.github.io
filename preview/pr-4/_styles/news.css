@@ -1,0 +1,20 @@
+.news-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin: 20px 0;
+}
+
+.news-edit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+
+.news-board-actions {
+  justify-content: flex-end;
+}
+
+/*# sourceMappingURL=news.css.map */
