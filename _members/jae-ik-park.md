@@ -50,6 +50,7 @@ links:
 
 {:.profile-timeline}
 - <span class="timeline-period">2002–현재</span> <span class="timeline-title"><a href="https://ksss.or.kr/">한국우주과학회</a></span> <span class="timeline-detail">정회원</span>
+- <span class="timeline-period">2006–현재</span> <span class="timeline-title"><a href="https://www.aiaa.org/">미국항공우주학회(AIAA)</a></span> <span class="timeline-detail">정회원</span>
 - <span class="timeline-period">2010–현재</span> <span class="timeline-title"><a href="https://ksas.or.kr/">한국항공우주학회</a></span> <span class="timeline-detail">정회원</span>
 - <span class="timeline-period">2012–현재</span> <span class="timeline-title"><a href="https://www.kics.or.kr/">한국통신학회</a></span> <span class="timeline-detail">정회원</span>
 - <span class="timeline-period">2022–현재</span> <span class="timeline-title"><a href="https://sase.or.kr/main/">항공우주시스템공학회</a></span> <span class="timeline-detail">정회원</span>

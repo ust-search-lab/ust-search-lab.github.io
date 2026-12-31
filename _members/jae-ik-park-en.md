@@ -50,6 +50,7 @@ links:
 
 {:.profile-timeline}
 - <span class="timeline-period">2002–present</span> <span class="timeline-title"><a href="https://ksss.or.kr/">The Korean Space Science Society (KSSS)</a></span> <span class="timeline-detail">Regular Member</span>
+- <span class="timeline-period">2006–present</span> <span class="timeline-title"><a href="https://www.aiaa.org/">American Institute of Aeronautics and Astronautics (AIAA)</a></span> <span class="timeline-detail">Regular Member</span>
 - <span class="timeline-period">2010–present</span> <span class="timeline-title"><a href="https://ksas.or.kr/">The Korean Society for Aeronautical and Space Sciences (KSAS)</a></span> <span class="timeline-detail">Regular Member</span>
 - <span class="timeline-period">2012–present</span> <span class="timeline-title"><a href="https://www.kics.or.kr/">The Korean Institute of Communications and Information Sciences (KICS)</a></span> <span class="timeline-detail">Regular Member</span>
 - <span class="timeline-period">2022–present</span> <span class="timeline-title"><a href="https://sase.or.kr/main/">The Society for Aerospace System Engineering (SASE)</a></span> <span class="timeline-detail">Regular Member</span>
