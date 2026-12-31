@@ -4,19 +4,27 @@
 # Do not use acceptance dates as publication dates or publication years.
 ---
 - id: accepted:mars-edl-integrated-simulation-systems-design
-  title: An Integrated Simulation-Based Systems Design Procedure for Mars Entry, Descent, and Landing Technology Development
+  title: Integrated Simulation-Based Requirement Derivation for Mars Atmospheric Entry, Descent, and Landing Systems
   title_aliases:
+    - 화성 대기 진입-감속-착륙 시스템의 요구조건 도출을 위한 통합 시뮬레이션 기반 설계 절차
+    - An Integrated Simulation-Based Systems Design Procedure for Mars Entry, Descent, and Landing Technology Development
     - 화성 대기 진입-감속-착륙 기술 개발을 위한 통합 시뮬레이션 기반 시스템 설계 절차
   authors:
     - Jae-ik Park
   category: journal
-  status: accepted
+  status: published
   accepted_date: '2026-10-19'
+  date: '2026-12'
+  year: 2026
   scope: domestic
-  details: Journal of Aerospace System Engineering (JASE)
-  source: Owner-provided acceptance information, 2026-10-19
-  citation: Jae-ik Park. An Integrated Simulation-Based Systems Design Procedure for Mars Entry, Descent, and Landing Technology Development. Journal of Aerospace System Engineering. Accepted 2026-10-19; awaiting publication.
-  search: 박재익 JASE 항공우주시스템공학회지 화성 대기 진입-감속-착륙 기술 개발을 위한 통합 시뮬레이션 기반 시스템 설계 절차 게재 승인 출판 대기 accepted awaiting publication
+  link: https://journal.sase.or.kr/
+  details: Journal of Aerospace System Engineering (JASE), 20(11), 135-150
+  journal_source: https://journal.sase.or.kr/
+  source: Owner-provided acceptance information, 2026-10-19; owner-provided publication notice, 2026-12-31
+  verification_source: https://journal.sase.or.kr/
+  note: 게재지 공식 사이트의 2026년 12월호(20권 11호)와 논문 PDF에서 제목, 권호, 쪽수를 확인했습니다 (2026-12-31). 논문에 적힌 DOI 10.20910/JASE.2026.20.11.135는 아직 등록 전이라 링크를 넣지 않았으며, Crossref에 등록되면 자동 갱신이 DOI와 링크를 채웁니다.
+  citation: Jae-ik Park. Integrated Simulation-Based Requirement Derivation for Mars Atmospheric Entry, Descent, and Landing Systems. Journal of Aerospace System Engineering, 20(11), 135-150, 2026.
+  search: 박재익 JASE 항공우주시스템공학회지 화성 대기 진입-감속-착륙 시스템의 요구조건 도출을 위한 통합 시뮬레이션 기반 설계 절차
 
 - id: accepted:martian-edl-communication-architecture
   title: Comparative Analysis of Martian Atmospheric Entry-Descent-Landing Communication Architectures
