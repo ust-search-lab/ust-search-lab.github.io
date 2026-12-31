@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2026-12-31T16:58:07+09:00",
+  "updated_at": "2027-01-01T05:33:14+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,7 +15,7 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2026-12-31T16:58:07+09:00",
+      "last_success_at": "2027-01-01T05:33:14+09:00",
       "status": "ok",
       "items": [
         {
@@ -275,7 +275,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2026-12-31T16:58:07+09:00",
+      "last_success_at": "2027-01-01T05:33:14+09:00",
       "status": "ok",
       "items": [
         {
@@ -515,250 +515,236 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2026-12-31T16:58:07+09:00",
+      "last_success_at": "2027-01-01T05:33:14+09:00",
       "status": "ok",
       "items": [
         {
-          "doi": "10.1016/j.actaastro.2026.11.041",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.11.041",
-          "title": "Exploring Space Resource Potentialities: Entrepreneurial Strategies for Sustainable Asteroid Mining and Extraction of Lunar Materials",
+          "doi": "10.1016/j.actaastro.2026.09.035",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.09.035",
+          "title": "Design and performance qualification of the liquid metal based VEKTOR-FDA technology demonstrator for satellite attitude control",
           "authors": [
-            "Linda Paul",
-            "Ravinder Rena"
+            "Huu Quan Vu",
+            "Enrico Stoll"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "planetary"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.066",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.066",
-          "title": "Academy transaction note ”two-stage automatic mass balancing and attitude control for 3-DoF spacecraft attitude simulators”",
-          "authors": [
-            "Yong-Hwan Kim",
-            "Kyungryeung Min",
-            "Yangchan Cho"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
+          "date": "2027-01",
           "date_type": "published-print",
           "topics": [
             "control"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.08.061",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.061",
-          "title": "A two-stage framework for generalized asteroid trajectory prediction with a physics-informed base solver",
+          "doi": "10.1016/j.actaastro.2026.09.033",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.09.033",
+          "title": "Regolith-based construction for lunar and martian exploration: Materials, processing strategies, and challenges",
           "authors": [
-            "Minghu Tan",
-            "Yu Lei",
-            "Yitao Chen",
-            "Jingyu Wang"
+            "Yanchen Oinam",
+            "Sukhoon Pyo"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-12",
+          "date": "2027-01",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.08.059",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.059",
-          "title": "Ballistic capture dynamics in circular restricted three-body problem via physically motivated Lagrangian descriptor",
+          "doi": "10.1016/j.actaastro.2026.09.030",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.09.030",
+          "title": "A reentry guidance method under terminal time and orientation constraints",
           "authors": [
-            "Yongjie Chen",
-            "Yue Wang",
-            "Haichao Gui"
+            "Haizhao Liang",
+            "Haodong Yang",
+            "Jingxian Zhu",
+            "Zhigang Wu",
+            "Jianying Wang"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-12",
+          "date": "2027-01",
+          "date_type": "published-print",
+          "topics": [
+            "entry"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.09.027",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.09.027",
+          "title": "Constrained low-thrust trajectory initial design with piecewise rational basis",
+          "authors": [
+            "Yasheng Zhang",
+            "Zhongtao Zhang",
+            "Yakun Zhang"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2027-01",
           "date_type": "published-print",
           "topics": [
             "astrodynamics"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.08.056",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.056",
-          "title": "The concept study of the moon electric power system",
+          "doi": "10.1016/j.actaastro.2026.09.021",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.09.021",
+          "title": "Mineralogical control of melting behavior and energy-efficient rapid consolidation of lunar regolith simulants",
           "authors": [
-            "Koichi Ijichi",
-            "Noriaki Oka",
-            "Hiroki Yanagawa",
-            "Osamu Kashimura",
-            "Atsushi Uchida",
-            "Koji Tanaka",
-            "Tomohiko Mitani",
-            "Kazuhiko Honjo",
-            "Ryo Ishikawa",
-            "Kosei Ishimura",
-            "Yoshiyuki Fujino",
-            "Kazuhisa Fujita",
-            "Kenji Itoh",
-            "Yoshihiro Kawakami",
-            "Yoji Ishikawa",
-            "Hiroshi Yamaguchi",
-            "Takunori Ishikawa",
-            "Akihito Ogawa",
-            "Emi Habuta",
-            "Yoshiyuki Chiba",
-            "Takeshi Kai"
+            "Yu Jiang",
+            "Feng Li",
+            "Siqi Zhou",
+            "Yutong Deng",
+            "Jiayuan Liu",
+            "Hao Wang"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-12",
+          "date": "2027-01",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.08.052",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.052",
-          "title": "Order-adaptive differential algebra-based uncertainty propagation for distant retrograde orbits in cislunar space",
+          "doi": "10.1016/j.actaastro.2026.09.020",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.09.020",
+          "title": "Technology prioritization and roadmapping for crewed lunar habitat construction: A Korean national planning case",
           "authors": [
-            "Wenxuan Song",
-            "Tinglei Zhu",
-            "Zhipeng Shi",
-            "Yuhui Zhao",
-            "Xin Wang",
-            "Xin Liu",
-            "Roberto Armellin"
+            "Ye Seul Eom",
+            "Jung-Woo Jang",
+            "Joon-Soo Chung"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.051",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.051",
-          "title": "A data-driven machine learning model for predicting forces required for lunar regolith excavations",
-          "authors": [
-            "Shiva dhahini Srinivasan",
-            "Chathuranga Balasooriya Arachchilage",
-            "Lindsey Westover",
-            "Wei Victor Liu"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
+          "date": "2027-01",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.08.046",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.046",
-          "title": "Reinforcement learning-based landing control of an asteroid-hopping rover",
+          "doi": "10.1016/j.actaastro.2026.09.010",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.09.010",
+          "title": "Optimal velocity tracking-based deep reinforcement learning for continuous jumping and agile steering of lunar quadruped robots",
           "authors": [
-            "Tino Train",
-            "Sajjad Keshtkar",
-            "Hirohisa Kojima"
+            "Jun Li",
+            "Hanying Sang",
+            "Yidong Ye",
+            "Yiwei Shu",
+            "Yalou Tan",
+            "Shuquan Wang"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-12",
+          "date": "2027-01",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.08.041",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
-          "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
+          "doi": "10.1016/j.actaastro.2026.08.079",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.079",
+          "title": "Additive construction for a sustained lunar presence: A systematic review of materials, processes, and environmental challenges",
           "authors": [
-            "Minduli C. Wijayatunga",
-            "Julian Guinane",
-            "Nathan D. Wallace",
-            "Xiaofeng Wu",
-            "Salah Sukkarieh"
+            "Wessam Hamid",
+            "Rafiq Ahmad"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.038",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.038",
-          "title": "A multivariate normal crossover method for pareto optimal cislunar space domain awareness constellations",
-          "authors": [
-            "Connor B. Segal",
-            "Kevin K. Schroeder"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
-          "date_type": "published-print",
-          "topics": [
-            "astrodynamics"
-          ]
-        },
-        {
-          "doi": "10.1016/j.actaastro.2026.08.035",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.035",
-          "title": "A robust blade element momentum theory solver and control authority analysis for variable-pitch quadrotors on mars",
-          "authors": [
-            "Hongming Li",
-            "Yang Zhao",
-            "Wenlai Ma",
-            "Shengyu Lin"
-          ],
-          "journal_id": "acta-astronautica",
-          "journal": "Acta Astronautica",
-          "journal_short": "Acta Astronautica",
-          "date": "2026-12",
+          "date": "2027-01",
           "date_type": "published-print",
           "topics": [
             "planetary"
           ]
         },
         {
-          "doi": "10.1016/j.actaastro.2026.08.026",
-          "url": "https://doi.org/10.1016/j.actaastro.2026.08.026",
-          "title": "Collaborative mission planning for heterogeneous lunar exploration vehicles via adaptive multi-objective optimization with orbital-guided pathfinding",
+          "doi": "10.1016/j.actaastro.2026.08.077",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.077",
+          "title": "Morphology-based quantitative characterization and automatic classification of Chang’E−5 lunar regolith particles",
           "authors": [
-            "Hang Wu",
-            "Yixin Huang",
-            "Xuelin Li",
-            "Yongchun Xie",
-            "Shufan Wu",
-            "Vladimir Yu. Razoumny"
+            "Lu Zhang",
+            "Lingxin Wang",
+            "Anton Lioznov",
+            "Shang Kaibo",
+            "Lei Guo",
+            "Yifeng Wang",
+            "Shengyuan Jiang",
+            "Xu Zhang",
+            "Wenhao Li",
+            "Zongquan Deng"
           ],
           "journal_id": "acta-astronautica",
           "journal": "Acta Astronautica",
           "journal_short": "Acta Astronautica",
-          "date": "2026-12",
+          "date": "2027-01",
           "date_type": "published-print",
           "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.073",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.073",
+          "title": "Trajectory optimization of kinetic impactors for deflecting Earth-threatening Aten-class asteroids exploiting impact-geometry maps",
+          "authors": [
+            "Kohei Yamaguchi",
+            "Jun Uchitomi",
+            "Xinbo Gu",
+            "Takaya Inamori",
+            "Ji Hyun Park",
+            "Fumitake Fujii"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2027-01",
+          "date_type": "published-print",
+          "topics": [
+            "control",
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.069",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.069",
+          "title": "Governed parasitic ISRU for secondary utility chemicals at early Mars outposts: The LOGUE-10 Ethanol example",
+          "authors": [
+            "Richard T. Logue"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2027-01",
+          "date_type": "published-print",
+          "topics": [
+            "planetary"
+          ]
+        },
+        {
+          "doi": "10.1016/j.actaastro.2026.08.067",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.08.067",
+          "title": "Multi-objective low-thrust transfer strategies from an Earth–Moon NRHO to the Sun–Earth system",
+          "authors": [
+            "Carrie G. Sandel",
+            "Rohan Sood"
+          ],
+          "journal_id": "acta-astronautica",
+          "journal": "Acta Astronautica",
+          "journal_short": "Acta Astronautica",
+          "date": "2027-01",
+          "date_type": "published-print",
+          "topics": [
+            "astrodynamics",
             "planetary"
           ]
         }
@@ -767,6 +753,236 @@
   ],
   "pinned": [],
   "items": [
+    {
+      "doi": "10.1016/j.actaastro.2026.09.035",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.09.035",
+      "title": "Design and performance qualification of the liquid metal based VEKTOR-FDA technology demonstrator for satellite attitude control",
+      "authors": [
+        "Huu Quan Vu",
+        "Enrico Stoll"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "control"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.09.033",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.09.033",
+      "title": "Regolith-based construction for lunar and martian exploration: Materials, processing strategies, and challenges",
+      "authors": [
+        "Yanchen Oinam",
+        "Sukhoon Pyo"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.09.030",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.09.030",
+      "title": "A reentry guidance method under terminal time and orientation constraints",
+      "authors": [
+        "Haizhao Liang",
+        "Haodong Yang",
+        "Jingxian Zhu",
+        "Zhigang Wu",
+        "Jianying Wang"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "entry"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.09.027",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.09.027",
+      "title": "Constrained low-thrust trajectory initial design with piecewise rational basis",
+      "authors": [
+        "Yasheng Zhang",
+        "Zhongtao Zhang",
+        "Yakun Zhang"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.09.021",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.09.021",
+      "title": "Mineralogical control of melting behavior and energy-efficient rapid consolidation of lunar regolith simulants",
+      "authors": [
+        "Yu Jiang",
+        "Feng Li",
+        "Siqi Zhou",
+        "Yutong Deng",
+        "Jiayuan Liu",
+        "Hao Wang"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.09.020",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.09.020",
+      "title": "Technology prioritization and roadmapping for crewed lunar habitat construction: A Korean national planning case",
+      "authors": [
+        "Ye Seul Eom",
+        "Jung-Woo Jang",
+        "Joon-Soo Chung"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.09.010",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.09.010",
+      "title": "Optimal velocity tracking-based deep reinforcement learning for continuous jumping and agile steering of lunar quadruped robots",
+      "authors": [
+        "Jun Li",
+        "Hanying Sang",
+        "Yidong Ye",
+        "Yiwei Shu",
+        "Yalou Tan",
+        "Shuquan Wang"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.079",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.079",
+      "title": "Additive construction for a sustained lunar presence: A systematic review of materials, processes, and environmental challenges",
+      "authors": [
+        "Wessam Hamid",
+        "Rafiq Ahmad"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.077",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.077",
+      "title": "Morphology-based quantitative characterization and automatic classification of Chang’E−5 lunar regolith particles",
+      "authors": [
+        "Lu Zhang",
+        "Lingxin Wang",
+        "Anton Lioznov",
+        "Shang Kaibo",
+        "Lei Guo",
+        "Yifeng Wang",
+        "Shengyuan Jiang",
+        "Xu Zhang",
+        "Wenhao Li",
+        "Zongquan Deng"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.073",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.073",
+      "title": "Trajectory optimization of kinetic impactors for deflecting Earth-threatening Aten-class asteroids exploiting impact-geometry maps",
+      "authors": [
+        "Kohei Yamaguchi",
+        "Jun Uchitomi",
+        "Xinbo Gu",
+        "Takaya Inamori",
+        "Ji Hyun Park",
+        "Fumitake Fujii"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "control",
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.069",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.069",
+      "title": "Governed parasitic ISRU for secondary utility chemicals at early Mars outposts: The LOGUE-10 Ethanol example",
+      "authors": [
+        "Richard T. Logue"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "planetary"
+      ]
+    },
+    {
+      "doi": "10.1016/j.actaastro.2026.08.067",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.08.067",
+      "title": "Multi-objective low-thrust transfer strategies from an Earth–Moon NRHO to the Sun–Earth system",
+      "authors": [
+        "Carrie G. Sandel",
+        "Rohan Sood"
+      ],
+      "journal_id": "acta-astronautica",
+      "journal": "Acta Astronautica",
+      "journal_short": "Acta Astronautica",
+      "date": "2027-01",
+      "date_type": "published-print",
+      "topics": [
+        "astrodynamics",
+        "planetary"
+      ]
+    },
     {
       "doi": "10.2514/1.g010208",
       "url": "https://doi.org/10.2514/1.g010208",
@@ -1062,250 +1278,6 @@
       "date_type": "published-online",
       "topics": [
         "control"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.11.041",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.11.041",
-      "title": "Exploring Space Resource Potentialities: Entrepreneurial Strategies for Sustainable Asteroid Mining and Extraction of Lunar Materials",
-      "authors": [
-        "Linda Paul",
-        "Ravinder Rena"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.066",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.066",
-      "title": "Academy transaction note ”two-stage automatic mass balancing and attitude control for 3-DoF spacecraft attitude simulators”",
-      "authors": [
-        "Yong-Hwan Kim",
-        "Kyungryeung Min",
-        "Yangchan Cho"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "control"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.061",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.061",
-      "title": "A two-stage framework for generalized asteroid trajectory prediction with a physics-informed base solver",
-      "authors": [
-        "Minghu Tan",
-        "Yu Lei",
-        "Yitao Chen",
-        "Jingyu Wang"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.059",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.059",
-      "title": "Ballistic capture dynamics in circular restricted three-body problem via physically motivated Lagrangian descriptor",
-      "authors": [
-        "Yongjie Chen",
-        "Yue Wang",
-        "Haichao Gui"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.056",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.056",
-      "title": "The concept study of the moon electric power system",
-      "authors": [
-        "Koichi Ijichi",
-        "Noriaki Oka",
-        "Hiroki Yanagawa",
-        "Osamu Kashimura",
-        "Atsushi Uchida",
-        "Koji Tanaka",
-        "Tomohiko Mitani",
-        "Kazuhiko Honjo",
-        "Ryo Ishikawa",
-        "Kosei Ishimura",
-        "Yoshiyuki Fujino",
-        "Kazuhisa Fujita",
-        "Kenji Itoh",
-        "Yoshihiro Kawakami",
-        "Yoji Ishikawa",
-        "Hiroshi Yamaguchi",
-        "Takunori Ishikawa",
-        "Akihito Ogawa",
-        "Emi Habuta",
-        "Yoshiyuki Chiba",
-        "Takeshi Kai"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.052",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.052",
-      "title": "Order-adaptive differential algebra-based uncertainty propagation for distant retrograde orbits in cislunar space",
-      "authors": [
-        "Wenxuan Song",
-        "Tinglei Zhu",
-        "Zhipeng Shi",
-        "Yuhui Zhao",
-        "Xin Wang",
-        "Xin Liu",
-        "Roberto Armellin"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.051",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.051",
-      "title": "A data-driven machine learning model for predicting forces required for lunar regolith excavations",
-      "authors": [
-        "Shiva dhahini Srinivasan",
-        "Chathuranga Balasooriya Arachchilage",
-        "Lindsey Westover",
-        "Wei Victor Liu"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.046",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.046",
-      "title": "Reinforcement learning-based landing control of an asteroid-hopping rover",
-      "authors": [
-        "Tino Train",
-        "Sajjad Keshtkar",
-        "Hirohisa Kojima"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.041",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.041",
-      "title": "CORTEX: An autonomous, end-to-end, convex-based framework for close-range rendezvous trajectory design and guidance with hardware testbed validation",
-      "authors": [
-        "Minduli C. Wijayatunga",
-        "Julian Guinane",
-        "Nathan D. Wallace",
-        "Xiaofeng Wu",
-        "Salah Sukkarieh"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.038",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.038",
-      "title": "A multivariate normal crossover method for pareto optimal cislunar space domain awareness constellations",
-      "authors": [
-        "Connor B. Segal",
-        "Kevin K. Schroeder"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "astrodynamics"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.035",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.035",
-      "title": "A robust blade element momentum theory solver and control authority analysis for variable-pitch quadrotors on mars",
-      "authors": [
-        "Hongming Li",
-        "Yang Zhao",
-        "Wenlai Ma",
-        "Shengyu Lin"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
-      ]
-    },
-    {
-      "doi": "10.1016/j.actaastro.2026.08.026",
-      "url": "https://doi.org/10.1016/j.actaastro.2026.08.026",
-      "title": "Collaborative mission planning for heterogeneous lunar exploration vehicles via adaptive multi-objective optimization with orbital-guided pathfinding",
-      "authors": [
-        "Hang Wu",
-        "Yixin Huang",
-        "Xuelin Li",
-        "Yongchun Xie",
-        "Shufan Wu",
-        "Vladimir Yu. Razoumny"
-      ],
-      "journal_id": "acta-astronautica",
-      "journal": "Acta Astronautica",
-      "journal_short": "Acta Astronautica",
-      "date": "2026-12",
-      "date_type": "published-print",
-      "topics": [
-        "planetary"
       ]
     },
     {
