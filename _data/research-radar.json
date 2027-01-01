@@ -1,6 +1,6 @@
 {
   "source": "Crossref",
-  "updated_at": "2027-01-01T17:24:08+09:00",
+  "updated_at": "2027-01-02T05:52:39+09:00",
   "lookback_days": 90,
   "partial": false,
   "missing_pins": [],
@@ -15,9 +15,30 @@
         "0731-5090"
       ],
       "url": "https://arc.aiaa.org/journal/jgcd",
-      "last_success_at": "2027-01-01T17:24:08+09:00",
+      "last_success_at": "2027-01-02T05:52:39+09:00",
       "status": "ok",
       "items": [
+        {
+          "doi": "10.2514/1.g010066",
+          "url": "https://doi.org/10.2514/1.g010066",
+          "title": "Local Integrability Reduction of Real Earth–Moon Libration Points via Hamiltonian Analysis",
+          "authors": [
+            "Chenyuan Qiao",
+            "Leping Yang",
+            "Yanwei Zhu",
+            "Xiyun Hou",
+            "Xi Long"
+          ],
+          "journal_id": "jgcd",
+          "journal": "Journal of Guidance, Control, and Dynamics",
+          "journal_short": "JGCD",
+          "date": "2027-01-01",
+          "date_type": "published-online",
+          "topics": [
+            "astrodynamics",
+            "planetary"
+          ]
+        },
         {
           "doi": "10.2514/1.g010208",
           "url": "https://doi.org/10.2514/1.g010208",
@@ -240,28 +261,6 @@
             "control",
             "entry"
           ]
-        },
-        {
-          "doi": "10.2514/1.g010170",
-          "url": "https://doi.org/10.2514/1.g010170",
-          "title": "Rapid Indirect Powered Descent Guidance via Dimensionality Reduction and Analytical Integration",
-          "authors": [
-            "Jiaxuan Yue",
-            "Zibin Sun",
-            "Di Wu",
-            "Lin Cheng",
-            "Shengping Gong"
-          ],
-          "journal_id": "jgcd",
-          "journal": "Journal of Guidance, Control, and Dynamics",
-          "journal_short": "JGCD",
-          "date": "2026-12-03",
-          "date_type": "published-online",
-          "topics": [
-            "control",
-            "planetary",
-            "entry"
-          ]
         }
       ]
     },
@@ -275,7 +274,7 @@
         "0022-4650"
       ],
       "url": "https://arc.aiaa.org/journal/jsr",
-      "last_success_at": "2027-01-01T17:24:08+09:00",
+      "last_success_at": "2027-01-02T05:52:39+09:00",
       "status": "ok",
       "items": [
         {
@@ -515,7 +514,7 @@
         "0094-5765"
       ],
       "url": "https://www.sciencedirect.com/science/journal/00945765",
-      "last_success_at": "2027-01-01T17:24:08+09:00",
+      "last_success_at": "2027-01-02T05:52:39+09:00",
       "status": "ok",
       "items": [
         {
@@ -753,6 +752,27 @@
   ],
   "pinned": [],
   "items": [
+    {
+      "doi": "10.2514/1.g010066",
+      "url": "https://doi.org/10.2514/1.g010066",
+      "title": "Local Integrability Reduction of Real Earth–Moon Libration Points via Hamiltonian Analysis",
+      "authors": [
+        "Chenyuan Qiao",
+        "Leping Yang",
+        "Yanwei Zhu",
+        "Xiyun Hou",
+        "Xi Long"
+      ],
+      "journal_id": "jgcd",
+      "journal": "Journal of Guidance, Control, and Dynamics",
+      "journal_short": "JGCD",
+      "date": "2027-01-01",
+      "date_type": "published-online",
+      "topics": [
+        "astrodynamics",
+        "planetary"
+      ]
+    },
     {
       "doi": "10.1016/j.actaastro.2026.09.035",
       "url": "https://doi.org/10.1016/j.actaastro.2026.09.035",
@@ -1221,28 +1241,6 @@
       "date_type": "published-online",
       "topics": [
         "control",
-        "entry"
-      ]
-    },
-    {
-      "doi": "10.2514/1.g010170",
-      "url": "https://doi.org/10.2514/1.g010170",
-      "title": "Rapid Indirect Powered Descent Guidance via Dimensionality Reduction and Analytical Integration",
-      "authors": [
-        "Jiaxuan Yue",
-        "Zibin Sun",
-        "Di Wu",
-        "Lin Cheng",
-        "Shengping Gong"
-      ],
-      "journal_id": "jgcd",
-      "journal": "Journal of Guidance, Control, and Dynamics",
-      "journal_short": "JGCD",
-      "date": "2026-12-03",
-      "date_type": "published-online",
-      "topics": [
-        "control",
-        "planetary",
         "entry"
       ]
     },
