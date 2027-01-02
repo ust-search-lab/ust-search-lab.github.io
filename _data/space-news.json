@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:01:22+09:00",
+  "updated_at": "2027-01-02T17:30:08+09:00",
   "lookback_days": 90,
   "partial": true,
   "sources": [
@@ -9,8 +9,8 @@
       "region": "domestic",
       "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c",
       "status": "ok",
-      "last_retrieved_at": "2027-01-02T06:01:22+09:00",
-      "last_success_at": "2027-01-02T06:01:22+09:00",
+      "last_retrieved_at": "2027-01-02T17:30:08+09:00",
+      "last_success_at": "2027-01-02T17:30:08+09:00",
       "items": [
         {
           "title": "대학(원)생 아이디어를 우주로, 제7회 초소형위성 경연대회 최종 선정",
@@ -105,8 +105,8 @@
       "region": "domestic",
       "url": "https://www.korea.kr/briefing/pressReleaseList.do?repCode=B00026",
       "status": "ok",
-      "last_retrieved_at": "2027-01-02T06:01:22+09:00",
-      "last_success_at": "2027-01-02T06:01:22+09:00",
+      "last_retrieved_at": "2027-01-02T17:30:08+09:00",
+      "last_success_at": "2027-01-02T17:30:08+09:00",
       "items": [
         {
           "title": "우주환경 정보는 더 촘촘하게 정지궤도위성 운영은 더 안정적으로",
@@ -268,8 +268,8 @@
       "region": "international",
       "url": "https://www.nasa.gov/rss-feeds/",
       "status": "ok",
-      "last_retrieved_at": "2027-01-02T06:01:22+09:00",
-      "last_success_at": "2027-01-02T06:01:22+09:00",
+      "last_retrieved_at": "2027-01-02T17:30:08+09:00",
+      "last_success_at": "2027-01-02T17:30:08+09:00",
       "items": [
         {
           "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
@@ -320,7 +320,8 @@
           "language": "en",
           "topics": [
             "exploration"
-          ]
+          ],
+          "stale": false
         },
         {
           "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
@@ -539,7 +540,7 @@
       "region": "international",
       "url": "https://www.esa.int/Services/RSS_Feeds",
       "status": "partial",
-      "last_retrieved_at": "2027-01-02T06:01:22+09:00",
+      "last_retrieved_at": "2027-01-02T17:30:08+09:00",
       "last_success_at": "2026-11-05T05:32:47+09:00",
       "items": [
         {
@@ -701,8 +702,8 @@
       "region": "international",
       "url": "https://global.jaxa.jp/press/",
       "status": "ok",
-      "last_retrieved_at": "2027-01-02T06:01:22+09:00",
-      "last_success_at": "2027-01-02T06:01:22+09:00",
+      "last_retrieved_at": "2027-01-02T17:30:08+09:00",
+      "last_success_at": "2027-01-02T17:30:08+09:00",
       "items": [
         {
           "title": "Launch schedule of Space Domain Awareness satellite (SDA satellite) aboard H3 Launch Vehicle flight No.12 (H3 F12)",
@@ -845,7 +846,8 @@
       "language": "en",
       "topics": [
         "exploration"
-      ]
+      ],
+      "stale": false
     },
     {
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
